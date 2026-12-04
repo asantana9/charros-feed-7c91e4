@@ -1,8 +1,8 @@
 {
   "feedVersion": 3,
   "purpose": "Read-only sanitized Charros league state for fantasy-football analysis",
-  "generatedAt": "2026-12-04T06:39:10.058Z",
-  "fingerprint": "16b04ac3",
+  "generatedAt": "2026-12-04T06:49:32.091Z",
+  "fingerprint": "721940bf",
   "leagueId": 1780066782,
   "seasonId": 2026,
   "selfTeamId": 3,
@@ -2312,16 +2312,16 @@
         }
       },
       "transactionCounter": {
-        "acquisitions": 34,
-        "drops": 33,
+        "acquisitions": 35,
+        "drops": 34,
         "trades": 1,
         "moveToActive": 63,
         "moveToIR": 4
       },
       "roster": [
         {
-          "lineupSlotId": 4,
-          "lineupSlot": "WR",
+          "lineupSlotId": 23,
+          "lineupSlot": "FLEX",
           "status": "ONTEAM",
           "onTeamId": 3,
           "player": {
@@ -2797,65 +2797,6 @@
           "status": "ONTEAM",
           "onTeamId": 3,
           "player": {
-            "id": "4430539",
-            "name": "Brenton Strange",
-            "position": "TE",
-            "proTeamId": 30,
-            "injuryStatus": "QUESTIONABLE",
-            "injured": false,
-            "droppable": true,
-            "stats": [
-              {
-                "seasonId": 2026,
-                "scoringPeriodId": 13,
-                "statSourceId": 1,
-                "statSplitTypeId": 1,
-                "appliedTotal": 0
-              },
-              {
-                "seasonId": 2026,
-                "scoringPeriodId": 12,
-                "statSourceId": 1,
-                "statSplitTypeId": 1,
-                "appliedTotal": 9.32806425
-              },
-              {
-                "seasonId": 2026,
-                "scoringPeriodId": 12,
-                "statSourceId": 0,
-                "statSplitTypeId": 1,
-                "appliedTotal": 10.8
-              },
-              {
-                "seasonId": 2026,
-                "scoringPeriodId": 0,
-                "statSourceId": 0,
-                "statSplitTypeId": 0,
-                "appliedTotal": 95.9
-              },
-              {
-                "seasonId": 2026,
-                "scoringPeriodId": 0,
-                "statSourceId": 1,
-                "statSplitTypeId": 2,
-                "appliedTotal": 135.65118382
-              },
-              {
-                "seasonId": 2026,
-                "scoringPeriodId": 0,
-                "statSourceId": 1,
-                "statSplitTypeId": 0,
-                "appliedTotal": 38.82257529
-              }
-            ]
-          }
-        },
-        {
-          "lineupSlotId": 20,
-          "lineupSlot": "BE",
-          "status": "ONTEAM",
-          "onTeamId": 3,
-          "player": {
             "id": "4431611",
             "name": "Caleb Williams",
             "position": "QB",
@@ -3205,8 +3146,8 @@
           }
         },
         {
-          "lineupSlotId": 23,
-          "lineupSlot": "FLEX",
+          "lineupSlotId": 4,
+          "lineupSlot": "WR",
           "status": "ONTEAM",
           "onTeamId": 3,
           "player": {
@@ -3318,6 +3259,65 @@
                 "statSourceId": 1,
                 "statSplitTypeId": 0,
                 "appliedTotal": 35.13291743
+              }
+            ]
+          }
+        },
+        {
+          "lineupSlotId": 20,
+          "lineupSlot": "BE",
+          "status": "ONTEAM",
+          "onTeamId": 3,
+          "player": {
+            "id": "3116389",
+            "name": "Samaje Perine",
+            "position": "RB",
+            "proTeamId": 4,
+            "injuryStatus": "ACTIVE",
+            "injured": false,
+            "droppable": true,
+            "stats": [
+              {
+                "seasonId": 2026,
+                "scoringPeriodId": 13,
+                "statSourceId": 1,
+                "statSplitTypeId": 1,
+                "appliedTotal": 9.02897609
+              },
+              {
+                "seasonId": 2026,
+                "scoringPeriodId": 12,
+                "statSourceId": 1,
+                "statSplitTypeId": 1,
+                "appliedTotal": 8.82763728
+              },
+              {
+                "seasonId": 2026,
+                "scoringPeriodId": 0,
+                "statSourceId": 0,
+                "statSplitTypeId": 0,
+                "appliedTotal": 78.9
+              },
+              {
+                "seasonId": 2026,
+                "scoringPeriodId": 12,
+                "statSourceId": 0,
+                "statSplitTypeId": 1,
+                "appliedTotal": 6.4
+              },
+              {
+                "seasonId": 2026,
+                "scoringPeriodId": 0,
+                "statSourceId": 1,
+                "statSplitTypeId": 2,
+                "appliedTotal": 96.49246559
+              },
+              {
+                "seasonId": 2026,
+                "scoringPeriodId": 0,
+                "statSourceId": 1,
+                "statSplitTypeId": 0,
+                "appliedTotal": 55.45507928
               }
             ]
           }
@@ -10472,30 +10472,6 @@
       ]
     },
     {
-      "status": "FAILED_INVALIDPLAYERSOURCE",
-      "type": "WAIVER",
-      "teamId": 2,
-      "scoringPeriodId": 13,
-      "processDate": 1796199705406,
-      "bidAmount": 0,
-      "items": [
-        {
-          "playerId": "-16007",
-          "playerName": "Broncos D/ST",
-          "type": "ADD",
-          "fromTeamId": 0,
-          "toTeamId": 2
-        },
-        {
-          "playerId": "-16017",
-          "playerName": "Patriots D/ST",
-          "type": "DROP",
-          "fromTeamId": 2,
-          "toTeamId": 0
-        }
-      ]
-    },
-    {
       "status": "EXECUTED",
       "type": "WAIVER",
       "teamId": 6,
@@ -10539,6 +10515,30 @@
           "playerName": "Brandon Aiyuk",
           "type": "DROP",
           "fromTeamId": 4,
+          "toTeamId": 0
+        }
+      ]
+    },
+    {
+      "status": "FAILED_INVALIDPLAYERSOURCE",
+      "type": "WAIVER",
+      "teamId": 2,
+      "scoringPeriodId": 13,
+      "processDate": 1796199705406,
+      "bidAmount": 0,
+      "items": [
+        {
+          "playerId": "-16007",
+          "playerName": "Broncos D/ST",
+          "type": "ADD",
+          "fromTeamId": 0,
+          "toTeamId": 2
+        },
+        {
+          "playerId": "-16017",
+          "playerName": "Patriots D/ST",
+          "type": "DROP",
+          "fromTeamId": 2,
           "toTeamId": 0
         }
       ]
@@ -10786,54 +10786,6 @@
     {
       "status": "EXECUTED",
       "type": "ROSTER",
-      "teamId": 1,
-      "scoringPeriodId": 13,
-      "processDate": 0,
-      "bidAmount": 0,
-      "items": [
-        {
-          "playerId": "4385690",
-          "playerName": "Dalton Kincaid",
-          "type": "LINEUP",
-          "fromTeamId": 0,
-          "toTeamId": 0
-        },
-        {
-          "playerId": "4361411",
-          "playerName": "Pat Freiermuth",
-          "type": "LINEUP",
-          "fromTeamId": 0,
-          "toTeamId": 0
-        }
-      ]
-    },
-    {
-      "status": "EXECUTED",
-      "type": "ROSTER",
-      "teamId": 3,
-      "scoringPeriodId": 13,
-      "processDate": 0,
-      "bidAmount": 0,
-      "items": [
-        {
-          "playerId": "-16034",
-          "playerName": "Texans D/ST",
-          "type": "LINEUP",
-          "fromTeamId": 0,
-          "toTeamId": 0
-        },
-        {
-          "playerId": "-16026",
-          "playerName": "Seahawks D/ST",
-          "type": "LINEUP",
-          "fromTeamId": 0,
-          "toTeamId": 0
-        }
-      ]
-    },
-    {
-      "status": "EXECUTED",
-      "type": "ROSTER",
       "teamId": 3,
       "scoringPeriodId": 13,
       "processDate": 0,
@@ -10851,30 +10803,6 @@
           "playerName": "Derrick Henry",
           "type": "LINEUP",
           "fromTeamId": 0,
-          "toTeamId": 0
-        }
-      ]
-    },
-    {
-      "status": "EXECUTED",
-      "type": "FREEAGENT",
-      "teamId": 2,
-      "scoringPeriodId": 13,
-      "processDate": 0,
-      "bidAmount": 0,
-      "items": [
-        {
-          "playerId": "-16021",
-          "playerName": "Eagles D/ST",
-          "type": "ADD",
-          "fromTeamId": 0,
-          "toTeamId": 2
-        },
-        {
-          "playerId": "-16017",
-          "playerName": "Patriots D/ST",
-          "type": "DROP",
-          "fromTeamId": 2,
           "toTeamId": 0
         }
       ]
@@ -10947,30 +10875,6 @@
           "playerName": "Brandon Aiyuk",
           "type": "DROP",
           "fromTeamId": 4,
-          "toTeamId": 0
-        }
-      ]
-    },
-    {
-      "status": "EXECUTED",
-      "type": "FREEAGENT",
-      "teamId": 3,
-      "scoringPeriodId": 13,
-      "processDate": 0,
-      "bidAmount": 0,
-      "items": [
-        {
-          "playerId": "4682648",
-          "playerName": "Malachi Fields",
-          "type": "ADD",
-          "fromTeamId": 0,
-          "toTeamId": 3
-        },
-        {
-          "playerId": "4432773",
-          "playerName": "Brian Thomas Jr.",
-          "type": "DROP",
-          "fromTeamId": 3,
           "toTeamId": 0
         }
       ]
@@ -11050,30 +10954,6 @@
     {
       "status": "EXECUTED",
       "type": "ROSTER",
-      "teamId": 5,
-      "scoringPeriodId": 13,
-      "processDate": 0,
-      "bidAmount": 0,
-      "items": [
-        {
-          "playerId": "4242335",
-          "playerName": "Jonathan Taylor",
-          "type": "LINEUP",
-          "fromTeamId": 0,
-          "toTeamId": 0
-        },
-        {
-          "playerId": "4575131",
-          "playerName": "Jacory Croskey-Merritt",
-          "type": "LINEUP",
-          "fromTeamId": 0,
-          "toTeamId": 0
-        }
-      ]
-    },
-    {
-      "status": "EXECUTED",
-      "type": "ROSTER",
       "teamId": 4,
       "scoringPeriodId": 13,
       "processDate": 0,
@@ -11106,6 +10986,345 @@
         {
           "playerId": "-16026",
           "playerName": "Seahawks D/ST",
+          "type": "LINEUP",
+          "fromTeamId": 0,
+          "toTeamId": 0
+        }
+      ]
+    },
+    {
+      "status": "EXECUTED",
+      "type": "ROSTER",
+      "teamId": 8,
+      "scoringPeriodId": 13,
+      "processDate": 0,
+      "bidAmount": 0,
+      "items": [
+        {
+          "playerId": "4683062",
+          "playerName": "Xavier Worthy",
+          "type": "LINEUP",
+          "fromTeamId": 0,
+          "toTeamId": 0
+        },
+        {
+          "playerId": "4372016",
+          "playerName": "Jaylen Waddle",
+          "type": "LINEUP",
+          "fromTeamId": 0,
+          "toTeamId": 0
+        }
+      ]
+    },
+    {
+      "status": "EXECUTED",
+      "type": "FREEAGENT",
+      "teamId": 3,
+      "scoringPeriodId": 13,
+      "processDate": 0,
+      "bidAmount": 0,
+      "items": [
+        {
+          "playerId": "4360248",
+          "playerName": "Kyle Pitts Sr.",
+          "type": "ADD",
+          "fromTeamId": 0,
+          "toTeamId": 3
+        },
+        {
+          "playerId": "3121023",
+          "playerName": "Dallas Goedert",
+          "type": "DROP",
+          "fromTeamId": 3,
+          "toTeamId": 0
+        }
+      ]
+    },
+    {
+      "status": "EXECUTED",
+      "type": "FREEAGENT",
+      "teamId": 3,
+      "scoringPeriodId": 13,
+      "processDate": 0,
+      "bidAmount": 0,
+      "items": [
+        {
+          "playerId": "3116389",
+          "playerName": "Samaje Perine",
+          "type": "ADD",
+          "fromTeamId": 0,
+          "toTeamId": 3
+        },
+        {
+          "playerId": "4430539",
+          "playerName": "Brenton Strange",
+          "type": "DROP",
+          "fromTeamId": 3,
+          "toTeamId": 0
+        }
+      ]
+    },
+    {
+      "status": "EXECUTED",
+      "type": "ROSTER",
+      "teamId": 4,
+      "scoringPeriodId": 13,
+      "processDate": 0,
+      "bidAmount": 0,
+      "items": [
+        {
+          "playerId": "3116406",
+          "playerName": "Tyreek Hill",
+          "type": "DROP",
+          "fromTeamId": 4,
+          "toTeamId": 0
+        }
+      ]
+    },
+    {
+      "status": "EXECUTED",
+      "type": "ROSTER",
+      "teamId": 4,
+      "scoringPeriodId": 13,
+      "processDate": 0,
+      "bidAmount": 0,
+      "items": [
+        {
+          "playerId": "4428331",
+          "playerName": "Rashee Rice",
+          "type": "LINEUP",
+          "fromTeamId": 0,
+          "toTeamId": 0
+        },
+        {
+          "playerId": "4373678",
+          "playerName": "Khalil Shakir",
+          "type": "LINEUP",
+          "fromTeamId": 0,
+          "toTeamId": 0
+        }
+      ]
+    },
+    {
+      "status": "EXECUTED",
+      "type": "ROSTER",
+      "teamId": 5,
+      "scoringPeriodId": 13,
+      "processDate": 0,
+      "bidAmount": 0,
+      "items": [
+        {
+          "playerId": "4575131",
+          "playerName": "Jacory Croskey-Merritt",
+          "type": "LINEUP",
+          "fromTeamId": 0,
+          "toTeamId": 0
+        },
+        {
+          "playerId": "4373626",
+          "playerName": "Tyler Allgeier",
+          "type": "LINEUP",
+          "fromTeamId": 0,
+          "toTeamId": 0
+        }
+      ]
+    },
+    {
+      "status": "EXECUTED",
+      "type": "ROSTER",
+      "teamId": 1,
+      "scoringPeriodId": 13,
+      "processDate": 0,
+      "bidAmount": 0,
+      "items": [
+        {
+          "playerId": "4571557",
+          "playerName": "Spencer Shrader",
+          "type": "LINEUP",
+          "fromTeamId": 0,
+          "toTeamId": 0
+        }
+      ]
+    },
+    {
+      "status": "EXECUTED",
+      "type": "ROSTER",
+      "teamId": 10,
+      "scoringPeriodId": 13,
+      "processDate": 0,
+      "bidAmount": 0,
+      "items": [
+        {
+          "playerId": "4431545",
+          "playerName": "Will Shipley",
+          "type": "LINEUP",
+          "fromTeamId": 0,
+          "toTeamId": 0
+        }
+      ]
+    },
+    {
+      "status": "EXECUTED",
+      "type": "FREEAGENT",
+      "teamId": 4,
+      "scoringPeriodId": 13,
+      "processDate": 0,
+      "bidAmount": 0,
+      "items": [
+        {
+          "playerId": "-16012",
+          "playerName": "Chiefs D/ST",
+          "type": "ADD",
+          "fromTeamId": 0,
+          "toTeamId": 4
+        },
+        {
+          "playerId": "-16028",
+          "playerName": "Commanders D/ST",
+          "type": "DROP",
+          "fromTeamId": 4,
+          "toTeamId": 0
+        }
+      ]
+    },
+    {
+      "status": "EXECUTED",
+      "type": "ROSTER",
+      "teamId": 1,
+      "scoringPeriodId": 13,
+      "processDate": 0,
+      "bidAmount": 0,
+      "items": [
+        {
+          "playerId": "4385690",
+          "playerName": "Dalton Kincaid",
+          "type": "LINEUP",
+          "fromTeamId": 0,
+          "toTeamId": 0
+        },
+        {
+          "playerId": "4361411",
+          "playerName": "Pat Freiermuth",
+          "type": "LINEUP",
+          "fromTeamId": 0,
+          "toTeamId": 0
+        }
+      ]
+    },
+    {
+      "status": "EXECUTED",
+      "type": "ROSTER",
+      "teamId": 3,
+      "scoringPeriodId": 13,
+      "processDate": 0,
+      "bidAmount": 0,
+      "items": [
+        {
+          "playerId": "-16034",
+          "playerName": "Texans D/ST",
+          "type": "LINEUP",
+          "fromTeamId": 0,
+          "toTeamId": 0
+        },
+        {
+          "playerId": "-16026",
+          "playerName": "Seahawks D/ST",
+          "type": "LINEUP",
+          "fromTeamId": 0,
+          "toTeamId": 0
+        }
+      ]
+    },
+    {
+      "status": "EXECUTED",
+      "type": "FREEAGENT",
+      "teamId": 2,
+      "scoringPeriodId": 13,
+      "processDate": 0,
+      "bidAmount": 0,
+      "items": [
+        {
+          "playerId": "-16021",
+          "playerName": "Eagles D/ST",
+          "type": "ADD",
+          "fromTeamId": 0,
+          "toTeamId": 2
+        },
+        {
+          "playerId": "-16017",
+          "playerName": "Patriots D/ST",
+          "type": "DROP",
+          "fromTeamId": 2,
+          "toTeamId": 0
+        }
+      ]
+    },
+    {
+      "status": "EXECUTED",
+      "type": "FREEAGENT",
+      "teamId": 3,
+      "scoringPeriodId": 13,
+      "processDate": 0,
+      "bidAmount": 0,
+      "items": [
+        {
+          "playerId": "4682648",
+          "playerName": "Malachi Fields",
+          "type": "ADD",
+          "fromTeamId": 0,
+          "toTeamId": 3
+        },
+        {
+          "playerId": "4432773",
+          "playerName": "Brian Thomas Jr.",
+          "type": "DROP",
+          "fromTeamId": 3,
+          "toTeamId": 0
+        }
+      ]
+    },
+    {
+      "status": "EXECUTED",
+      "type": "ROSTER",
+      "teamId": 3,
+      "scoringPeriodId": 13,
+      "processDate": 0,
+      "bidAmount": 0,
+      "items": [
+        {
+          "playerId": "4430878",
+          "playerName": "Jaxon Smith-Njigba",
+          "type": "LINEUP",
+          "fromTeamId": 0,
+          "toTeamId": 0
+        },
+        {
+          "playerId": "4682648",
+          "playerName": "Malachi Fields",
+          "type": "LINEUP",
+          "fromTeamId": 0,
+          "toTeamId": 0
+        }
+      ]
+    },
+    {
+      "status": "EXECUTED",
+      "type": "ROSTER",
+      "teamId": 5,
+      "scoringPeriodId": 13,
+      "processDate": 0,
+      "bidAmount": 0,
+      "items": [
+        {
+          "playerId": "4242335",
+          "playerName": "Jonathan Taylor",
+          "type": "LINEUP",
+          "fromTeamId": 0,
+          "toTeamId": 0
+        },
+        {
+          "playerId": "4575131",
+          "playerName": "Jacory Croskey-Merritt",
           "type": "LINEUP",
           "fromTeamId": 0,
           "toTeamId": 0
@@ -11252,30 +11471,6 @@
     {
       "status": "EXECUTED",
       "type": "ROSTER",
-      "teamId": 8,
-      "scoringPeriodId": 13,
-      "processDate": 0,
-      "bidAmount": 0,
-      "items": [
-        {
-          "playerId": "4683062",
-          "playerName": "Xavier Worthy",
-          "type": "LINEUP",
-          "fromTeamId": 0,
-          "toTeamId": 0
-        },
-        {
-          "playerId": "4372016",
-          "playerName": "Jaylen Waddle",
-          "type": "LINEUP",
-          "fromTeamId": 0,
-          "toTeamId": 0
-        }
-      ]
-    },
-    {
-      "status": "EXECUTED",
-      "type": "ROSTER",
       "teamId": 5,
       "scoringPeriodId": 13,
       "processDate": 0,
@@ -11293,30 +11488,6 @@
           "playerName": "Jameson Williams",
           "type": "LINEUP",
           "fromTeamId": 0,
-          "toTeamId": 0
-        }
-      ]
-    },
-    {
-      "status": "EXECUTED",
-      "type": "FREEAGENT",
-      "teamId": 3,
-      "scoringPeriodId": 13,
-      "processDate": 0,
-      "bidAmount": 0,
-      "items": [
-        {
-          "playerId": "4360248",
-          "playerName": "Kyle Pitts Sr.",
-          "type": "ADD",
-          "fromTeamId": 0,
-          "toTeamId": 3
-        },
-        {
-          "playerId": "3121023",
-          "playerName": "Dallas Goedert",
-          "type": "DROP",
-          "fromTeamId": 3,
           "toTeamId": 0
         }
       ]
@@ -11363,47 +11534,6 @@
         {
           "playerId": "4360248",
           "playerName": "Kyle Pitts Sr.",
-          "type": "LINEUP",
-          "fromTeamId": 0,
-          "toTeamId": 0
-        }
-      ]
-    },
-    {
-      "status": "EXECUTED",
-      "type": "ROSTER",
-      "teamId": 4,
-      "scoringPeriodId": 13,
-      "processDate": 0,
-      "bidAmount": 0,
-      "items": [
-        {
-          "playerId": "3116406",
-          "playerName": "Tyreek Hill",
-          "type": "DROP",
-          "fromTeamId": 4,
-          "toTeamId": 0
-        }
-      ]
-    },
-    {
-      "status": "EXECUTED",
-      "type": "ROSTER",
-      "teamId": 4,
-      "scoringPeriodId": 13,
-      "processDate": 0,
-      "bidAmount": 0,
-      "items": [
-        {
-          "playerId": "4428331",
-          "playerName": "Rashee Rice",
-          "type": "LINEUP",
-          "fromTeamId": 0,
-          "toTeamId": 0
-        },
-        {
-          "playerId": "4373678",
-          "playerName": "Khalil Shakir",
           "type": "LINEUP",
           "fromTeamId": 0,
           "toTeamId": 0
@@ -11485,30 +11615,6 @@
     {
       "status": "EXECUTED",
       "type": "ROSTER",
-      "teamId": 5,
-      "scoringPeriodId": 13,
-      "processDate": 0,
-      "bidAmount": 0,
-      "items": [
-        {
-          "playerId": "4575131",
-          "playerName": "Jacory Croskey-Merritt",
-          "type": "LINEUP",
-          "fromTeamId": 0,
-          "toTeamId": 0
-        },
-        {
-          "playerId": "4373626",
-          "playerName": "Tyler Allgeier",
-          "type": "LINEUP",
-          "fromTeamId": 0,
-          "toTeamId": 0
-        }
-      ]
-    },
-    {
-      "status": "EXECUTED",
-      "type": "ROSTER",
       "teamId": 7,
       "scoringPeriodId": 13,
       "processDate": 0,
@@ -11574,64 +11680,6 @@
           "playerName": "Mac Jones",
           "type": "DROP",
           "fromTeamId": 3,
-          "toTeamId": 0
-        }
-      ]
-    },
-    {
-      "status": "EXECUTED",
-      "type": "ROSTER",
-      "teamId": 1,
-      "scoringPeriodId": 13,
-      "processDate": 0,
-      "bidAmount": 0,
-      "items": [
-        {
-          "playerId": "4571557",
-          "playerName": "Spencer Shrader",
-          "type": "LINEUP",
-          "fromTeamId": 0,
-          "toTeamId": 0
-        }
-      ]
-    },
-    {
-      "status": "EXECUTED",
-      "type": "ROSTER",
-      "teamId": 10,
-      "scoringPeriodId": 13,
-      "processDate": 0,
-      "bidAmount": 0,
-      "items": [
-        {
-          "playerId": "4431545",
-          "playerName": "Will Shipley",
-          "type": "LINEUP",
-          "fromTeamId": 0,
-          "toTeamId": 0
-        }
-      ]
-    },
-    {
-      "status": "EXECUTED",
-      "type": "FREEAGENT",
-      "teamId": 4,
-      "scoringPeriodId": 13,
-      "processDate": 0,
-      "bidAmount": 0,
-      "items": [
-        {
-          "playerId": "-16012",
-          "playerName": "Chiefs D/ST",
-          "type": "ADD",
-          "fromTeamId": 0,
-          "toTeamId": 4
-        },
-        {
-          "playerId": "-16028",
-          "playerName": "Commanders D/ST",
-          "type": "DROP",
-          "fromTeamId": 4,
           "toTeamId": 0
         }
       ]
@@ -12718,54 +12766,6 @@
           "toTeamId": 0
         }
       ]
-    },
-    {
-      "status": "EXECUTED",
-      "type": "ROSTER",
-      "teamId": 3,
-      "scoringPeriodId": 12,
-      "processDate": 0,
-      "bidAmount": 0,
-      "items": [
-        {
-          "playerId": "4361370",
-          "playerName": "Chris Olave",
-          "type": "LINEUP",
-          "fromTeamId": 0,
-          "toTeamId": 0
-        },
-        {
-          "playerId": "4430878",
-          "playerName": "Jaxon Smith-Njigba",
-          "type": "LINEUP",
-          "fromTeamId": 0,
-          "toTeamId": 0
-        }
-      ]
-    },
-    {
-      "status": "CANCELED",
-      "type": "TRADE_PROPOSAL",
-      "teamId": 4,
-      "scoringPeriodId": 12,
-      "processDate": 0,
-      "bidAmount": 0,
-      "items": [
-        {
-          "playerId": "4567048",
-          "playerName": "Kenneth Walker III",
-          "type": "TRADE",
-          "fromTeamId": 4,
-          "toTeamId": 2
-        },
-        {
-          "playerId": "3117251",
-          "playerName": "Christian McCaffrey",
-          "type": "TRADE",
-          "fromTeamId": 2,
-          "toTeamId": 4
-        }
-      ]
     }
   ],
   "availablePlayers": [
@@ -13364,6 +13364,51 @@
             "statSourceId": 1,
             "statSplitTypeId": 0,
             "appliedTotal": 27.45769066
+          }
+        ]
+      }
+    },
+    {
+      "status": "WAIVERS",
+      "onTeamId": 0,
+      "percentOwned": 0,
+      "percentStarted": 0,
+      "player": {
+        "id": "4430539",
+        "name": "Brenton Strange",
+        "position": "TE",
+        "proTeamId": 30,
+        "injuryStatus": "QUESTIONABLE",
+        "injured": false,
+        "droppable": true,
+        "stats": [
+          {
+            "seasonId": 2026,
+            "scoringPeriodId": 13,
+            "statSourceId": 1,
+            "statSplitTypeId": 1,
+            "appliedTotal": 0
+          },
+          {
+            "seasonId": 2026,
+            "scoringPeriodId": 0,
+            "statSourceId": 0,
+            "statSplitTypeId": 0,
+            "appliedTotal": 95.9
+          },
+          {
+            "seasonId": 2026,
+            "scoringPeriodId": 0,
+            "statSourceId": 1,
+            "statSplitTypeId": 2,
+            "appliedTotal": 135.65118382
+          },
+          {
+            "seasonId": 2026,
+            "scoringPeriodId": 0,
+            "statSourceId": 1,
+            "statSplitTypeId": 0,
+            "appliedTotal": 38.82257529
           }
         ]
       }
@@ -14534,51 +14579,6 @@
             "statSourceId": 1,
             "statSplitTypeId": 0,
             "appliedTotal": 77.18595328
-          }
-        ]
-      }
-    },
-    {
-      "status": "FREEAGENT",
-      "onTeamId": 0,
-      "percentOwned": 0,
-      "percentStarted": 0,
-      "player": {
-        "id": "3116389",
-        "name": "Samaje Perine",
-        "position": "RB",
-        "proTeamId": 4,
-        "injuryStatus": "ACTIVE",
-        "injured": false,
-        "droppable": true,
-        "stats": [
-          {
-            "seasonId": 2026,
-            "scoringPeriodId": 13,
-            "statSourceId": 1,
-            "statSplitTypeId": 1,
-            "appliedTotal": 9.02897609
-          },
-          {
-            "seasonId": 2026,
-            "scoringPeriodId": 0,
-            "statSourceId": 0,
-            "statSplitTypeId": 0,
-            "appliedTotal": 78.9
-          },
-          {
-            "seasonId": 2026,
-            "scoringPeriodId": 0,
-            "statSourceId": 1,
-            "statSplitTypeId": 2,
-            "appliedTotal": 96.49246559
-          },
-          {
-            "seasonId": 2026,
-            "scoringPeriodId": 0,
-            "statSourceId": 1,
-            "statSplitTypeId": 0,
-            "appliedTotal": 55.45507928
           }
         ]
       }
