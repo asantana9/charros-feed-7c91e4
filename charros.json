@@ -1,8 +1,8 @@
 {
   "feedVersion": 3,
   "purpose": "Read-only sanitized Charros league state for fantasy-football analysis",
-  "generatedAt": "2026-12-06T19:08:29.217Z",
-  "fingerprint": "ade61299",
+  "generatedAt": "2026-12-06T19:44:35.634Z",
+  "fingerprint": "b0f5303f",
   "leagueId": 1780066782,
   "seasonId": 2026,
   "selfTeamId": 3,
@@ -405,7 +405,7 @@
                 "scoringPeriodId": 0,
                 "statSourceId": 0,
                 "statSplitTypeId": 0,
-                "appliedTotal": 146.5
+                "appliedTotal": 148.4
               },
               {
                 "seasonId": 2026,
@@ -426,7 +426,7 @@
                 "scoringPeriodId": 13,
                 "statSourceId": 0,
                 "statSplitTypeId": 1,
-                "appliedTotal": 4.2
+                "appliedTotal": 6.1
               },
               {
                 "seasonId": 2026,
@@ -471,7 +471,7 @@
                 "scoringPeriodId": 0,
                 "statSourceId": 0,
                 "statSplitTypeId": 0,
-                "appliedTotal": 62.1
+                "appliedTotal": 63.3
               },
               {
                 "seasonId": 2026,
@@ -485,7 +485,7 @@
                 "scoringPeriodId": 13,
                 "statSourceId": 0,
                 "statSplitTypeId": 1,
-                "appliedTotal": 5.3
+                "appliedTotal": 6.5
               },
               {
                 "seasonId": 2026,
@@ -537,7 +537,7 @@
                 "scoringPeriodId": 0,
                 "statSourceId": 0,
                 "statSplitTypeId": 0,
-                "appliedTotal": 116.8
+                "appliedTotal": 119.2
               },
               {
                 "seasonId": 2026,
@@ -558,7 +558,7 @@
                 "scoringPeriodId": 13,
                 "statSourceId": 0,
                 "statSplitTypeId": 1,
-                "appliedTotal": 0
+                "appliedTotal": 2.4
               },
               {
                 "seasonId": 2026,
@@ -735,14 +735,14 @@
                 "scoringPeriodId": 0,
                 "statSourceId": 0,
                 "statSplitTypeId": 0,
-                "appliedTotal": 211.52
+                "appliedTotal": 213.12
               },
               {
                 "seasonId": 2026,
                 "scoringPeriodId": 13,
                 "statSourceId": 0,
                 "statSplitTypeId": 1,
-                "appliedTotal": 7.56
+                "appliedTotal": 9.16
               },
               {
                 "seasonId": 2026,
@@ -1445,14 +1445,14 @@
                 "scoringPeriodId": 0,
                 "statSourceId": 0,
                 "statSplitTypeId": 0,
-                "appliedTotal": 225.5
+                "appliedTotal": 226.8
               },
               {
                 "seasonId": 2026,
                 "scoringPeriodId": 13,
                 "statSourceId": 0,
                 "statSplitTypeId": 1,
-                "appliedTotal": 1.5
+                "appliedTotal": 2.8
               },
               {
                 "seasonId": 2026,
@@ -1518,14 +1518,14 @@
                 "scoringPeriodId": 0,
                 "statSourceId": 0,
                 "statSplitTypeId": 0,
-                "appliedTotal": 119.7
+                "appliedTotal": 120.2
               },
               {
                 "seasonId": 2026,
                 "scoringPeriodId": 13,
                 "statSourceId": 0,
                 "statSplitTypeId": 1,
-                "appliedTotal": 3.8
+                "appliedTotal": 4.3
               },
               {
                 "seasonId": 2026,
@@ -1761,14 +1761,14 @@
                 "scoringPeriodId": 0,
                 "statSourceId": 0,
                 "statSplitTypeId": 0,
-                "appliedTotal": 211.7
+                "appliedTotal": 222.7
               },
               {
                 "seasonId": 2026,
                 "scoringPeriodId": 13,
                 "statSourceId": 0,
                 "statSplitTypeId": 1,
-                "appliedTotal": 3.9
+                "appliedTotal": 14.9
               },
               {
                 "seasonId": 2026,
@@ -1945,7 +1945,7 @@
                 "scoringPeriodId": 0,
                 "statSourceId": 0,
                 "statSplitTypeId": 0,
-                "appliedTotal": 188.7
+                "appliedTotal": 196.7
               },
               {
                 "seasonId": 2026,
@@ -1959,7 +1959,7 @@
                 "scoringPeriodId": 13,
                 "statSourceId": 0,
                 "statSplitTypeId": 1,
-                "appliedTotal": 7.9
+                "appliedTotal": 15.9
               },
               {
                 "seasonId": 2026,
@@ -2011,7 +2011,7 @@
                 "scoringPeriodId": 0,
                 "statSourceId": 0,
                 "statSplitTypeId": 0,
-                "appliedTotal": 210.56
+                "appliedTotal": 211.72
               },
               {
                 "seasonId": 2026,
@@ -2025,7 +2025,7 @@
                 "scoringPeriodId": 13,
                 "statSourceId": 0,
                 "statSplitTypeId": 1,
-                "appliedTotal": 6.12
+                "appliedTotal": 7.28
               },
               {
                 "seasonId": 2026,
@@ -2077,7 +2077,7 @@
                 "scoringPeriodId": 0,
                 "statSourceId": 0,
                 "statSplitTypeId": 0,
-                "appliedTotal": 255.7
+                "appliedTotal": 258.9
               },
               {
                 "seasonId": 2026,
@@ -2105,7 +2105,7 @@
                 "scoringPeriodId": 13,
                 "statSourceId": 0,
                 "statSplitTypeId": 1,
-                "appliedTotal": 9.4
+                "appliedTotal": 12.6
               }
             ]
           }
@@ -2150,14 +2150,14 @@
                 "scoringPeriodId": 0,
                 "statSourceId": 0,
                 "statSplitTypeId": 0,
-                "appliedTotal": 86
+                "appliedTotal": 88
               },
               {
                 "seasonId": 2026,
                 "scoringPeriodId": 13,
                 "statSourceId": 0,
                 "statSplitTypeId": 1,
-                "appliedTotal": 6
+                "appliedTotal": 8
               },
               {
                 "seasonId": 2026,
@@ -2268,14 +2268,14 @@
                 "scoringPeriodId": 0,
                 "statSourceId": 0,
                 "statSplitTypeId": 0,
-                "appliedTotal": 64.7
+                "appliedTotal": 66.7
               },
               {
                 "seasonId": 2026,
                 "scoringPeriodId": 13,
                 "statSourceId": 0,
                 "statSplitTypeId": 1,
-                "appliedTotal": 7.8
+                "appliedTotal": 9.8
               },
               {
                 "seasonId": 2026,
@@ -2978,14 +2978,14 @@
                 "scoringPeriodId": 0,
                 "statSourceId": 0,
                 "statSplitTypeId": 0,
-                "appliedTotal": 151.06
+                "appliedTotal": 158.26
               },
               {
                 "seasonId": 2026,
                 "scoringPeriodId": 13,
                 "statSourceId": 0,
                 "statSplitTypeId": 1,
-                "appliedTotal": 1.08
+                "appliedTotal": 8.28
               },
               {
                 "seasonId": 2026,
@@ -3273,14 +3273,14 @@
                 "scoringPeriodId": 0,
                 "statSourceId": 0,
                 "statSplitTypeId": 0,
-                "appliedTotal": 84.3
+                "appliedTotal": 89
               },
               {
                 "seasonId": 2026,
                 "scoringPeriodId": 13,
                 "statSourceId": 0,
                 "statSplitTypeId": 1,
-                "appliedTotal": 1.4
+                "appliedTotal": 6.1
               },
               {
                 "seasonId": 2026,
@@ -3464,7 +3464,7 @@
                 "scoringPeriodId": 0,
                 "statSourceId": 0,
                 "statSplitTypeId": 0,
-                "appliedTotal": 83.7
+                "appliedTotal": 84.3
               },
               {
                 "seasonId": 2026,
@@ -3485,7 +3485,7 @@
                 "scoringPeriodId": 13,
                 "statSourceId": 0,
                 "statSplitTypeId": 1,
-                "appliedTotal": 4.8
+                "appliedTotal": 5.4
               },
               {
                 "seasonId": 2026,
@@ -3681,7 +3681,7 @@
                 "scoringPeriodId": 0,
                 "statSourceId": 0,
                 "statSplitTypeId": 0,
-                "appliedTotal": 159.6
+                "appliedTotal": 167
               },
               {
                 "seasonId": 2026,
@@ -3709,7 +3709,7 @@
                 "scoringPeriodId": 13,
                 "statSourceId": 0,
                 "statSplitTypeId": 1,
-                "appliedTotal": 0
+                "appliedTotal": 7.4
               }
             ]
           }
@@ -3754,14 +3754,14 @@
                 "scoringPeriodId": 0,
                 "statSourceId": 0,
                 "statSplitTypeId": 0,
-                "appliedTotal": 148.5
+                "appliedTotal": 150.9
               },
               {
                 "seasonId": 2026,
                 "scoringPeriodId": 13,
                 "statSourceId": 0,
                 "statSplitTypeId": 1,
-                "appliedTotal": 1.4
+                "appliedTotal": 3.8
               },
               {
                 "seasonId": 2026,
@@ -4056,7 +4056,7 @@
                 "scoringPeriodId": 0,
                 "statSourceId": 0,
                 "statSplitTypeId": 0,
-                "appliedTotal": 277.54
+                "appliedTotal": 280.42
               },
               {
                 "seasonId": 2026,
@@ -4077,7 +4077,7 @@
                 "scoringPeriodId": 13,
                 "statSourceId": 0,
                 "statSplitTypeId": 1,
-                "appliedTotal": 6.2
+                "appliedTotal": 9.08
               },
               {
                 "seasonId": 2026,
@@ -4188,14 +4188,14 @@
                 "scoringPeriodId": 0,
                 "statSourceId": 0,
                 "statSplitTypeId": 0,
-                "appliedTotal": 106
+                "appliedTotal": 110
               },
               {
                 "seasonId": 2026,
                 "scoringPeriodId": 13,
                 "statSourceId": 0,
                 "statSplitTypeId": 1,
-                "appliedTotal": 0
+                "appliedTotal": 4
               },
               {
                 "seasonId": 2026,
@@ -4898,14 +4898,14 @@
                 "scoringPeriodId": 0,
                 "statSourceId": 0,
                 "statSplitTypeId": 0,
-                "appliedTotal": 215.44
+                "appliedTotal": 216.08
               },
               {
                 "seasonId": 2026,
                 "scoringPeriodId": 13,
                 "statSourceId": 0,
                 "statSplitTypeId": 1,
-                "appliedTotal": 12.32
+                "appliedTotal": 12.96
               },
               {
                 "seasonId": 2026,
@@ -4964,14 +4964,14 @@
                 "scoringPeriodId": 0,
                 "statSourceId": 0,
                 "statSplitTypeId": 0,
-                "appliedTotal": 134.2
+                "appliedTotal": 135.6
               },
               {
                 "seasonId": 2026,
                 "scoringPeriodId": 13,
                 "statSourceId": 0,
                 "statSplitTypeId": 1,
-                "appliedTotal": 1.5
+                "appliedTotal": 2.9
               },
               {
                 "seasonId": 2026,
@@ -5502,14 +5502,14 @@
                 "scoringPeriodId": 0,
                 "statSourceId": 0,
                 "statSplitTypeId": 0,
-                "appliedTotal": 77.2
+                "appliedTotal": 79.9
               },
               {
                 "seasonId": 2026,
                 "scoringPeriodId": 13,
                 "statSourceId": 0,
                 "statSplitTypeId": 1,
-                "appliedTotal": 0.9
+                "appliedTotal": 3.6
               },
               {
                 "seasonId": 2026,
@@ -5646,14 +5646,14 @@
                 "scoringPeriodId": 0,
                 "statSourceId": 0,
                 "statSplitTypeId": 0,
-                "appliedTotal": 224.3
+                "appliedTotal": 226.4
               },
               {
                 "seasonId": 2026,
                 "scoringPeriodId": 13,
                 "statSourceId": 0,
                 "statSplitTypeId": 1,
-                "appliedTotal": 4.6
+                "appliedTotal": 6.7
               },
               {
                 "seasonId": 2026,
@@ -5948,7 +5948,7 @@
                 "scoringPeriodId": 0,
                 "statSourceId": 0,
                 "statSplitTypeId": 0,
-                "appliedTotal": 119.8
+                "appliedTotal": 122.6
               },
               {
                 "seasonId": 2026,
@@ -5976,7 +5976,7 @@
                 "scoringPeriodId": 13,
                 "statSourceId": 0,
                 "statSplitTypeId": 1,
-                "appliedTotal": 2
+                "appliedTotal": 4.8
               }
             ]
           }
@@ -6021,14 +6021,14 @@
                 "scoringPeriodId": 0,
                 "statSourceId": 0,
                 "statSplitTypeId": 0,
-                "appliedTotal": 168.8
+                "appliedTotal": 170.2
               },
               {
                 "seasonId": 2026,
                 "scoringPeriodId": 13,
                 "statSourceId": 0,
                 "statSplitTypeId": 1,
-                "appliedTotal": 3.2
+                "appliedTotal": 4.6
               },
               {
                 "seasonId": 2026,
@@ -6205,7 +6205,7 @@
                 "scoringPeriodId": 0,
                 "statSourceId": 0,
                 "statSplitTypeId": 0,
-                "appliedTotal": 71
+                "appliedTotal": 73
               },
               {
                 "seasonId": 2026,
@@ -6226,7 +6226,7 @@
                 "scoringPeriodId": 13,
                 "statSourceId": 0,
                 "statSplitTypeId": 1,
-                "appliedTotal": 6
+                "appliedTotal": 8
               },
               {
                 "seasonId": 2026,
@@ -6448,14 +6448,14 @@
                 "scoringPeriodId": 0,
                 "statSourceId": 0,
                 "statSplitTypeId": 0,
-                "appliedTotal": 158
+                "appliedTotal": 159.6
               },
               {
                 "seasonId": 2026,
                 "scoringPeriodId": 13,
                 "statSourceId": 0,
                 "statSplitTypeId": 1,
-                "appliedTotal": 2.7
+                "appliedTotal": 4.3
               },
               {
                 "seasonId": 2026,
@@ -6587,14 +6587,14 @@
                 "scoringPeriodId": 0,
                 "statSourceId": 0,
                 "statSplitTypeId": 0,
-                "appliedTotal": 103
+                "appliedTotal": 102
               },
               {
                 "seasonId": 2026,
                 "scoringPeriodId": 13,
                 "statSourceId": 0,
                 "statSplitTypeId": 1,
-                "appliedTotal": 1
+                "appliedTotal": 0
               },
               {
                 "seasonId": 2026,
@@ -6936,14 +6936,14 @@
                 "scoringPeriodId": 0,
                 "statSourceId": 0,
                 "statSplitTypeId": 0,
-                "appliedTotal": 122.7
+                "appliedTotal": 124.6
               },
               {
                 "seasonId": 2026,
                 "scoringPeriodId": 13,
                 "statSourceId": 0,
                 "statSplitTypeId": 1,
-                "appliedTotal": 3.4
+                "appliedTotal": 5.3
               },
               {
                 "seasonId": 2026,
@@ -7120,7 +7120,7 @@
                 "scoringPeriodId": 0,
                 "statSourceId": 0,
                 "statSplitTypeId": 0,
-                "appliedTotal": 49.6
+                "appliedTotal": 50.7
               },
               {
                 "seasonId": 2026,
@@ -7134,7 +7134,7 @@
                 "scoringPeriodId": 13,
                 "statSourceId": 0,
                 "statSplitTypeId": 1,
-                "appliedTotal": 5.8
+                "appliedTotal": 6.9
               },
               {
                 "seasonId": 2026,
@@ -7311,7 +7311,7 @@
                 "scoringPeriodId": 0,
                 "statSourceId": 0,
                 "statSplitTypeId": 0,
-                "appliedTotal": 113
+                "appliedTotal": 115.5
               },
               {
                 "seasonId": 2026,
@@ -7339,7 +7339,7 @@
                 "scoringPeriodId": 13,
                 "statSourceId": 0,
                 "statSplitTypeId": 1,
-                "appliedTotal": 10.7
+                "appliedTotal": 13.2
               }
             ]
           }
@@ -7941,7 +7941,7 @@
                 "scoringPeriodId": 0,
                 "statSourceId": 0,
                 "statSplitTypeId": 0,
-                "appliedTotal": 238
+                "appliedTotal": 244.44
               },
               {
                 "seasonId": 2026,
@@ -7969,7 +7969,7 @@
                 "scoringPeriodId": 13,
                 "statSourceId": 0,
                 "statSplitTypeId": 1,
-                "appliedTotal": 12.84
+                "appliedTotal": 19.28
               }
             ]
           }
@@ -8309,7 +8309,7 @@
                 "scoringPeriodId": 0,
                 "statSourceId": 0,
                 "statSplitTypeId": 0,
-                "appliedTotal": 119.2
+                "appliedTotal": 123.4
               },
               {
                 "seasonId": 2026,
@@ -8323,7 +8323,7 @@
                 "scoringPeriodId": 13,
                 "statSourceId": 0,
                 "statSplitTypeId": 1,
-                "appliedTotal": 0
+                "appliedTotal": 4.2
               },
               {
                 "seasonId": 2026,
@@ -8441,7 +8441,7 @@
                 "scoringPeriodId": 0,
                 "statSourceId": 0,
                 "statSplitTypeId": 0,
-                "appliedTotal": 106
+                "appliedTotal": 104
               },
               {
                 "seasonId": 2026,
@@ -8469,7 +8469,7 @@
                 "scoringPeriodId": 13,
                 "statSourceId": 0,
                 "statSplitTypeId": 1,
-                "appliedTotal": 9
+                "appliedTotal": 7
               }
             ]
           }
@@ -8783,14 +8783,14 @@
                 "scoringPeriodId": 0,
                 "statSourceId": 0,
                 "statSplitTypeId": 0,
-                "appliedTotal": 334.2
+                "appliedTotal": 336.2
               },
               {
                 "seasonId": 2026,
                 "scoringPeriodId": 13,
                 "statSourceId": 0,
                 "statSplitTypeId": 1,
-                "appliedTotal": 4.8
+                "appliedTotal": 6.8
               },
               {
                 "seasonId": 2026,
@@ -8878,7 +8878,7 @@
             "name": "DeVonta Smith",
             "position": "WR",
             "proTeamId": 21,
-            "injuryStatus": "QUESTIONABLE",
+            "injuryStatus": "ACTIVE",
             "injured": false,
             "droppable": true,
             "stats": [
@@ -9033,14 +9033,14 @@
                 "scoringPeriodId": 0,
                 "statSourceId": 0,
                 "statSplitTypeId": 0,
-                "appliedTotal": 195.3
+                "appliedTotal": 196
               },
               {
                 "seasonId": 2026,
                 "scoringPeriodId": 13,
                 "statSourceId": 0,
                 "statSplitTypeId": 1,
-                "appliedTotal": 0.4
+                "appliedTotal": 1.1
               },
               {
                 "seasonId": 2026,
@@ -9099,14 +9099,14 @@
                 "scoringPeriodId": 0,
                 "statSourceId": 0,
                 "statSplitTypeId": 0,
-                "appliedTotal": 125.5
+                "appliedTotal": 139.6
               },
               {
                 "seasonId": 2026,
                 "scoringPeriodId": 13,
                 "statSourceId": 0,
                 "statSplitTypeId": 1,
-                "appliedTotal": 1.5
+                "appliedTotal": 15.6
               },
               {
                 "seasonId": 2026,
@@ -9158,7 +9158,7 @@
                 "scoringPeriodId": 0,
                 "statSourceId": 0,
                 "statSplitTypeId": 0,
-                "appliedTotal": 132.8
+                "appliedTotal": 134
               },
               {
                 "seasonId": 2026,
@@ -9179,7 +9179,7 @@
                 "scoringPeriodId": 13,
                 "statSourceId": 0,
                 "statSplitTypeId": 1,
-                "appliedTotal": 3.5
+                "appliedTotal": 4.7
               },
               {
                 "seasonId": 2026,
@@ -9724,14 +9724,14 @@
                 "scoringPeriodId": 0,
                 "statSourceId": 0,
                 "statSplitTypeId": 0,
-                "appliedTotal": 68.7
+                "appliedTotal": 70.4
               },
               {
                 "seasonId": 2026,
                 "scoringPeriodId": 13,
                 "statSourceId": 0,
                 "statSplitTypeId": 1,
-                "appliedTotal": 0
+                "appliedTotal": 1.7
               },
               {
                 "seasonId": 2026,
@@ -9809,7 +9809,7 @@
                 "scoringPeriodId": 0,
                 "statSourceId": 0,
                 "statSplitTypeId": 0,
-                "appliedTotal": 219.2
+                "appliedTotal": 225.8
               },
               {
                 "seasonId": 2026,
@@ -9830,7 +9830,7 @@
                 "scoringPeriodId": 13,
                 "statSourceId": 0,
                 "statSplitTypeId": 1,
-                "appliedTotal": 14.8
+                "appliedTotal": 21.4
               },
               {
                 "seasonId": 2026,
@@ -10095,8 +10095,8 @@
             "name": "Jayden Daniels",
             "position": "QB",
             "proTeamId": 28,
-            "injuryStatus": "QUESTIONABLE",
-            "injured": false,
+            "injuryStatus": "OUT",
+            "injured": true,
             "droppable": true,
             "stats": [
               {
@@ -10382,14 +10382,14 @@
                 "scoringPeriodId": 0,
                 "statSourceId": 0,
                 "statSplitTypeId": 0,
-                "appliedTotal": 113.8
+                "appliedTotal": 115.5
               },
               {
                 "seasonId": 2026,
                 "scoringPeriodId": 13,
                 "statSourceId": 0,
                 "statSplitTypeId": 1,
-                "appliedTotal": 7.3
+                "appliedTotal": 9
               },
               {
                 "seasonId": 2026,
@@ -10788,14 +10788,14 @@
       "home": {
         "teamId": 3,
         "totalPoints": 0,
-        "totalPointsLive": 4.9,
-        "totalProjectedPointsLive": 112.42516577
+        "totalPointsLive": 9.6,
+        "totalProjectedPointsLive": 111.2073985
       },
       "away": {
         "teamId": 9,
         "totalPoints": 0,
-        "totalPointsLive": 13.7,
-        "totalProjectedPointsLive": 100.41879348
+        "totalPointsLive": 31.7,
+        "totalProjectedPointsLive": 109.43913838
       }
     },
     {
@@ -10806,14 +10806,14 @@
       "home": {
         "teamId": 4,
         "totalPoints": 0,
-        "totalPointsLive": 53.8,
-        "totalProjectedPointsLive": 111.39860243
+        "totalPointsLive": 70.48,
+        "totalProjectedPointsLive": 116.31143745
       },
       "away": {
         "teamId": 1,
         "totalPoints": 0,
-        "totalPointsLive": 44.66,
-        "totalProjectedPointsLive": 96.3487837
+        "totalPointsLive": 51.76,
+        "totalProjectedPointsLive": 94.28251602
       }
     },
     {
@@ -10824,14 +10824,14 @@
       "home": {
         "teamId": 8,
         "totalPoints": 0,
-        "totalPointsLive": 17.5,
-        "totalProjectedPointsLive": 96.79285318
+        "totalPointsLive": 15.5,
+        "totalProjectedPointsLive": 96.06990094
       },
       "away": {
         "teamId": 2,
         "totalPoints": 0,
-        "totalPointsLive": 36.62,
-        "totalProjectedPointsLive": 125.75962435
+        "totalPointsLive": 63.28,
+        "totalProjectedPointsLive": 138.1310236
       }
     },
     {
@@ -10842,14 +10842,14 @@
       "home": {
         "teamId": 6,
         "totalPoints": 0,
-        "totalPointsLive": 26,
-        "totalProjectedPointsLive": 117.33516367
+        "totalPointsLive": 33.3,
+        "totalProjectedPointsLive": 107.42909636
       },
       "away": {
         "teamId": 10,
         "totalPoints": 0,
-        "totalPointsLive": 28.1,
-        "totalProjectedPointsLive": 130.83411851
+        "totalPointsLive": 34.7,
+        "totalProjectedPointsLive": 110.60137492
       }
     },
     {
@@ -10860,14 +10860,14 @@
       "home": {
         "teamId": 5,
         "totalPoints": 0,
-        "totalPointsLive": 2.4,
-        "totalProjectedPointsLive": 103.02595097
+        "totalPointsLive": 6.5,
+        "totalProjectedPointsLive": 101.23731147
       },
       "away": {
         "teamId": 7,
         "totalPoints": 0,
         "totalPointsLive": 36.1,
-        "totalProjectedPointsLive": 96.61269509
+        "totalProjectedPointsLive": 95.71046765
       }
     }
   ],
@@ -13413,14 +13413,14 @@
             "scoringPeriodId": 0,
             "statSourceId": 0,
             "statSplitTypeId": 0,
-            "appliedTotal": 87
+            "appliedTotal": 83
           },
           {
             "seasonId": 2026,
             "scoringPeriodId": 13,
             "statSourceId": 0,
             "statSplitTypeId": 1,
-            "appliedTotal": 10
+            "appliedTotal": 6
           },
           {
             "seasonId": 2026,
@@ -13733,7 +13733,7 @@
         "name": "RJ Harvey",
         "position": "RB",
         "proTeamId": 7,
-        "injuryStatus": "QUESTIONABLE",
+        "injuryStatus": "ACTIVE",
         "injured": false,
         "droppable": true,
         "stats": [
@@ -14175,7 +14175,7 @@
             "scoringPeriodId": 0,
             "statSourceId": 0,
             "statSplitTypeId": 0,
-            "appliedTotal": 48.4
+            "appliedTotal": 55.9
           },
           {
             "seasonId": 2026,
@@ -14196,7 +14196,7 @@
             "scoringPeriodId": 13,
             "statSourceId": 0,
             "statSplitTypeId": 1,
-            "appliedTotal": 3.8
+            "appliedTotal": 11.3
           }
         ]
       }
@@ -14227,14 +14227,14 @@
             "scoringPeriodId": 0,
             "statSourceId": 0,
             "statSplitTypeId": 0,
-            "appliedTotal": 178.92
+            "appliedTotal": 179.32
           },
           {
             "seasonId": 2026,
             "scoringPeriodId": 13,
             "statSourceId": 0,
             "statSplitTypeId": 1,
-            "appliedTotal": 12.62
+            "appliedTotal": 13.02
           },
           {
             "seasonId": 2026,
@@ -14615,14 +14615,14 @@
             "scoringPeriodId": 0,
             "statSourceId": 0,
             "statSplitTypeId": 0,
-            "appliedTotal": 110
+            "appliedTotal": 111
           },
           {
             "seasonId": 2026,
             "scoringPeriodId": 13,
             "statSourceId": 0,
             "statSplitTypeId": 1,
-            "appliedTotal": 8
+            "appliedTotal": 9
           },
           {
             "seasonId": 2026,
@@ -14764,14 +14764,14 @@
             "scoringPeriodId": 0,
             "statSourceId": 0,
             "statSplitTypeId": 0,
-            "appliedTotal": 74
+            "appliedTotal": 75
           },
           {
             "seasonId": 2026,
             "scoringPeriodId": 13,
             "statSourceId": 0,
             "statSplitTypeId": 1,
-            "appliedTotal": 5
+            "appliedTotal": 6
           },
           {
             "seasonId": 2026,
@@ -15107,7 +15107,7 @@
             "scoringPeriodId": 0,
             "statSourceId": 0,
             "statSplitTypeId": 0,
-            "appliedTotal": 81.54
+            "appliedTotal": 85.76
           },
           {
             "seasonId": 2026,
@@ -15121,7 +15121,7 @@
             "scoringPeriodId": 13,
             "statSourceId": 0,
             "statSplitTypeId": 1,
-            "appliedTotal": 3.6
+            "appliedTotal": 7.82
           }
         ]
       }
@@ -15152,14 +15152,14 @@
             "scoringPeriodId": 0,
             "statSourceId": 0,
             "statSplitTypeId": 0,
-            "appliedTotal": 118.94
+            "appliedTotal": 119.14
           },
           {
             "seasonId": 2026,
             "scoringPeriodId": 13,
             "statSourceId": 0,
             "statSplitTypeId": 1,
-            "appliedTotal": -0.4
+            "appliedTotal": -0.2
           },
           {
             "seasonId": 2026,
@@ -15204,7 +15204,7 @@
             "scoringPeriodId": 0,
             "statSourceId": 0,
             "statSplitTypeId": 0,
-            "appliedTotal": 76
+            "appliedTotal": 75
           },
           {
             "seasonId": 2026,
@@ -15218,7 +15218,7 @@
             "scoringPeriodId": 13,
             "statSourceId": 0,
             "statSplitTypeId": 1,
-            "appliedTotal": 10
+            "appliedTotal": 9
           },
           {
             "seasonId": 2026,
@@ -15256,7 +15256,7 @@
             "scoringPeriodId": 0,
             "statSourceId": 0,
             "statSplitTypeId": 0,
-            "appliedTotal": 70
+            "appliedTotal": 71
           },
           {
             "seasonId": 2026,
@@ -15277,7 +15277,7 @@
             "scoringPeriodId": 13,
             "statSourceId": 0,
             "statSplitTypeId": 1,
-            "appliedTotal": 1
+            "appliedTotal": 2
           }
         ]
       }
@@ -15360,14 +15360,14 @@
             "scoringPeriodId": 0,
             "statSourceId": 0,
             "statSplitTypeId": 0,
-            "appliedTotal": 90.7
+            "appliedTotal": 96.98
           },
           {
             "seasonId": 2026,
             "scoringPeriodId": 13,
             "statSourceId": 0,
             "statSplitTypeId": 1,
-            "appliedTotal": 5.82
+            "appliedTotal": 12.1
           },
           {
             "seasonId": 2026,
@@ -15412,14 +15412,14 @@
             "scoringPeriodId": 0,
             "statSourceId": 0,
             "statSplitTypeId": 0,
-            "appliedTotal": 95
+            "appliedTotal": 100
           },
           {
             "seasonId": 2026,
             "scoringPeriodId": 13,
             "statSourceId": 0,
             "statSplitTypeId": 1,
-            "appliedTotal": 0
+            "appliedTotal": 5
           },
           {
             "seasonId": 2026,
@@ -15741,7 +15741,7 @@
             "scoringPeriodId": 0,
             "statSourceId": 0,
             "statSplitTypeId": 0,
-            "appliedTotal": 104
+            "appliedTotal": 107
           },
           {
             "seasonId": 2026,
@@ -15755,7 +15755,7 @@
             "scoringPeriodId": 13,
             "statSourceId": 0,
             "statSplitTypeId": 1,
-            "appliedTotal": 1
+            "appliedTotal": 4
           },
           {
             "seasonId": 2026,
@@ -15793,14 +15793,14 @@
             "scoringPeriodId": 0,
             "statSourceId": 0,
             "statSplitTypeId": 0,
-            "appliedTotal": 83.7
+            "appliedTotal": 85
           },
           {
             "seasonId": 2026,
             "scoringPeriodId": 13,
             "statSourceId": 0,
             "statSplitTypeId": 1,
-            "appliedTotal": 0
+            "appliedTotal": 1.3
           },
           {
             "seasonId": 2026,
@@ -16250,14 +16250,14 @@
             "scoringPeriodId": 0,
             "statSourceId": 0,
             "statSplitTypeId": 0,
-            "appliedTotal": 52.6
+            "appliedTotal": 54.1
           },
           {
             "seasonId": 2026,
             "scoringPeriodId": 13,
             "statSourceId": 0,
             "statSplitTypeId": 1,
-            "appliedTotal": 0
+            "appliedTotal": 1.5
           },
           {
             "seasonId": 2026,
@@ -16399,14 +16399,14 @@
             "scoringPeriodId": 0,
             "statSourceId": 0,
             "statSplitTypeId": 0,
-            "appliedTotal": 42.7
+            "appliedTotal": 44.4
           },
           {
             "seasonId": 2026,
             "scoringPeriodId": 13,
             "statSourceId": 0,
             "statSplitTypeId": 1,
-            "appliedTotal": 0.1
+            "appliedTotal": 1.8
           },
           {
             "seasonId": 2026,
@@ -16489,7 +16489,7 @@
             "scoringPeriodId": 0,
             "statSourceId": 0,
             "statSplitTypeId": 0,
-            "appliedTotal": 75
+            "appliedTotal": 72
           },
           {
             "seasonId": 2026,
@@ -16510,7 +16510,7 @@
             "scoringPeriodId": 13,
             "statSourceId": 0,
             "statSplitTypeId": 1,
-            "appliedTotal": 8
+            "appliedTotal": 5
           }
         ]
       }
@@ -16715,51 +16715,6 @@
       "percentOwned": 0,
       "percentStarted": 0,
       "player": {
-        "id": "-16020",
-        "name": "Jets D/ST",
-        "position": "D/ST",
-        "proTeamId": 20,
-        "injuryStatus": "ACTIVE",
-        "injured": false,
-        "droppable": true,
-        "stats": [
-          {
-            "seasonId": 2026,
-            "scoringPeriodId": 13,
-            "statSourceId": 1,
-            "statSplitTypeId": 1,
-            "appliedTotal": 0
-          },
-          {
-            "seasonId": 2026,
-            "scoringPeriodId": 0,
-            "statSourceId": 0,
-            "statSplitTypeId": 0,
-            "appliedTotal": 65
-          },
-          {
-            "seasonId": 2026,
-            "scoringPeriodId": 0,
-            "statSourceId": 1,
-            "statSplitTypeId": 2,
-            "appliedTotal": 81.45250198
-          },
-          {
-            "seasonId": 2026,
-            "scoringPeriodId": 0,
-            "statSourceId": 1,
-            "statSplitTypeId": 0,
-            "appliedTotal": 32.64335436
-          }
-        ]
-      }
-    },
-    {
-      "status": "FREEAGENT",
-      "onTeamId": 0,
-      "percentOwned": 0,
-      "percentStarted": 0,
-      "player": {
         "id": "2991662",
         "name": "Mack Hollins",
         "position": "WR",
@@ -16795,6 +16750,51 @@
             "statSourceId": 1,
             "statSplitTypeId": 0,
             "appliedTotal": 48.22588901
+          }
+        ]
+      }
+    },
+    {
+      "status": "FREEAGENT",
+      "onTeamId": 0,
+      "percentOwned": 0,
+      "percentStarted": 0,
+      "player": {
+        "id": "-16020",
+        "name": "Jets D/ST",
+        "position": "D/ST",
+        "proTeamId": 20,
+        "injuryStatus": "ACTIVE",
+        "injured": false,
+        "droppable": true,
+        "stats": [
+          {
+            "seasonId": 2026,
+            "scoringPeriodId": 13,
+            "statSourceId": 1,
+            "statSplitTypeId": 1,
+            "appliedTotal": 0
+          },
+          {
+            "seasonId": 2026,
+            "scoringPeriodId": 0,
+            "statSourceId": 0,
+            "statSplitTypeId": 0,
+            "appliedTotal": 65
+          },
+          {
+            "seasonId": 2026,
+            "scoringPeriodId": 0,
+            "statSourceId": 1,
+            "statSplitTypeId": 2,
+            "appliedTotal": 81.45250198
+          },
+          {
+            "seasonId": 2026,
+            "scoringPeriodId": 0,
+            "statSourceId": 1,
+            "statSplitTypeId": 0,
+            "appliedTotal": 32.64335436
           }
         ]
       }
@@ -16994,6 +16994,58 @@
       }
     },
     {
+      "status": "WAIVERS",
+      "onTeamId": 0,
+      "percentOwned": 0,
+      "percentStarted": 0,
+      "player": {
+        "id": "-16024",
+        "name": "Chargers D/ST",
+        "position": "D/ST",
+        "proTeamId": 24,
+        "injuryStatus": "ACTIVE",
+        "injured": false,
+        "droppable": true,
+        "stats": [
+          {
+            "seasonId": 2026,
+            "scoringPeriodId": 13,
+            "statSourceId": 1,
+            "statSplitTypeId": 1,
+            "appliedTotal": 4.24016057
+          },
+          {
+            "seasonId": 2026,
+            "scoringPeriodId": 0,
+            "statSourceId": 0,
+            "statSplitTypeId": 0,
+            "appliedTotal": 44
+          },
+          {
+            "seasonId": 2026,
+            "scoringPeriodId": 13,
+            "statSourceId": 0,
+            "statSplitTypeId": 1,
+            "appliedTotal": 7
+          },
+          {
+            "seasonId": 2026,
+            "scoringPeriodId": 0,
+            "statSourceId": 1,
+            "statSplitTypeId": 2,
+            "appliedTotal": 83.97086047
+          },
+          {
+            "seasonId": 2026,
+            "scoringPeriodId": 0,
+            "statSourceId": 1,
+            "statSplitTypeId": 0,
+            "appliedTotal": 21.14652107
+          }
+        ]
+      }
+    },
+    {
       "status": "FREEAGENT",
       "onTeamId": 0,
       "percentOwned": 0,
@@ -17034,58 +17086,6 @@
             "statSourceId": 1,
             "statSplitTypeId": 0,
             "appliedTotal": 34.85804269
-          }
-        ]
-      }
-    },
-    {
-      "status": "WAIVERS",
-      "onTeamId": 0,
-      "percentOwned": 0,
-      "percentStarted": 0,
-      "player": {
-        "id": "-16024",
-        "name": "Chargers D/ST",
-        "position": "D/ST",
-        "proTeamId": 24,
-        "injuryStatus": "ACTIVE",
-        "injured": false,
-        "droppable": true,
-        "stats": [
-          {
-            "seasonId": 2026,
-            "scoringPeriodId": 13,
-            "statSourceId": 1,
-            "statSplitTypeId": 1,
-            "appliedTotal": 4.24016057
-          },
-          {
-            "seasonId": 2026,
-            "scoringPeriodId": 0,
-            "statSourceId": 0,
-            "statSplitTypeId": 0,
-            "appliedTotal": 46
-          },
-          {
-            "seasonId": 2026,
-            "scoringPeriodId": 13,
-            "statSourceId": 0,
-            "statSplitTypeId": 1,
-            "appliedTotal": 9
-          },
-          {
-            "seasonId": 2026,
-            "scoringPeriodId": 0,
-            "statSourceId": 1,
-            "statSplitTypeId": 2,
-            "appliedTotal": 83.97086047
-          },
-          {
-            "seasonId": 2026,
-            "scoringPeriodId": 0,
-            "statSourceId": 1,
-            "statSplitTypeId": 0,
-            "appliedTotal": 21.14652107
           }
         ]
       }
@@ -17517,6 +17517,58 @@
       }
     },
     {
+      "status": "WAIVERS",
+      "onTeamId": 0,
+      "percentOwned": 0,
+      "percentStarted": 0,
+      "player": {
+        "id": "2576336",
+        "name": "Ameer Abdullah",
+        "position": "RB",
+        "proTeamId": 30,
+        "injuryStatus": "ACTIVE",
+        "injured": false,
+        "droppable": true,
+        "stats": [
+          {
+            "seasonId": 2026,
+            "scoringPeriodId": 13,
+            "statSourceId": 1,
+            "statSplitTypeId": 1,
+            "appliedTotal": 8.43573831
+          },
+          {
+            "seasonId": 2026,
+            "scoringPeriodId": 0,
+            "statSourceId": 0,
+            "statSplitTypeId": 0,
+            "appliedTotal": 24.7
+          },
+          {
+            "seasonId": 2026,
+            "scoringPeriodId": 13,
+            "statSourceId": 0,
+            "statSplitTypeId": 1,
+            "appliedTotal": 5.2
+          },
+          {
+            "seasonId": 2026,
+            "scoringPeriodId": 0,
+            "statSourceId": 1,
+            "statSplitTypeId": 2,
+            "appliedTotal": 0.5164133
+          },
+          {
+            "seasonId": 2026,
+            "scoringPeriodId": 0,
+            "statSourceId": 1,
+            "statSplitTypeId": 0,
+            "appliedTotal": 9.20497084
+          }
+        ]
+      }
+    },
+    {
       "status": "FREEAGENT",
       "onTeamId": 0,
       "percentOwned": 0,
@@ -17557,103 +17609,6 @@
             "statSourceId": 1,
             "statSplitTypeId": 0,
             "appliedTotal": 0
-          }
-        ]
-      }
-    },
-    {
-      "status": "WAIVERS",
-      "onTeamId": 0,
-      "percentOwned": 0,
-      "percentStarted": 0,
-      "player": {
-        "id": "2576336",
-        "name": "Ameer Abdullah",
-        "position": "RB",
-        "proTeamId": 30,
-        "injuryStatus": "ACTIVE",
-        "injured": false,
-        "droppable": true,
-        "stats": [
-          {
-            "seasonId": 2026,
-            "scoringPeriodId": 13,
-            "statSourceId": 1,
-            "statSplitTypeId": 1,
-            "appliedTotal": 8.43573831
-          },
-          {
-            "seasonId": 2026,
-            "scoringPeriodId": 0,
-            "statSourceId": 0,
-            "statSplitTypeId": 0,
-            "appliedTotal": 23.5
-          },
-          {
-            "seasonId": 2026,
-            "scoringPeriodId": 13,
-            "statSourceId": 0,
-            "statSplitTypeId": 1,
-            "appliedTotal": 4
-          },
-          {
-            "seasonId": 2026,
-            "scoringPeriodId": 0,
-            "statSourceId": 1,
-            "statSplitTypeId": 2,
-            "appliedTotal": 0.5164133
-          },
-          {
-            "seasonId": 2026,
-            "scoringPeriodId": 0,
-            "statSourceId": 1,
-            "statSplitTypeId": 0,
-            "appliedTotal": 9.20497084
-          }
-        ]
-      }
-    },
-    {
-      "status": "FREEAGENT",
-      "onTeamId": 0,
-      "percentOwned": 0,
-      "percentStarted": 0,
-      "player": {
-        "id": "-16006",
-        "name": "Cowboys D/ST",
-        "position": "D/ST",
-        "proTeamId": 6,
-        "injuryStatus": "ACTIVE",
-        "injured": false,
-        "droppable": true,
-        "stats": [
-          {
-            "seasonId": 2026,
-            "scoringPeriodId": 13,
-            "statSourceId": 1,
-            "statSplitTypeId": 1,
-            "appliedTotal": 4.74991897
-          },
-          {
-            "seasonId": 2026,
-            "scoringPeriodId": 0,
-            "statSourceId": 0,
-            "statSplitTypeId": 0,
-            "appliedTotal": 21
-          },
-          {
-            "seasonId": 2026,
-            "scoringPeriodId": 0,
-            "statSourceId": 1,
-            "statSplitTypeId": 2,
-            "appliedTotal": 72.39695746
-          },
-          {
-            "seasonId": 2026,
-            "scoringPeriodId": 0,
-            "statSourceId": 1,
-            "statSplitTypeId": 0,
-            "appliedTotal": 24.23288759
           }
         ]
       }
@@ -17704,6 +17659,51 @@
       }
     },
     {
+      "status": "FREEAGENT",
+      "onTeamId": 0,
+      "percentOwned": 0,
+      "percentStarted": 0,
+      "player": {
+        "id": "-16006",
+        "name": "Cowboys D/ST",
+        "position": "D/ST",
+        "proTeamId": 6,
+        "injuryStatus": "ACTIVE",
+        "injured": false,
+        "droppable": true,
+        "stats": [
+          {
+            "seasonId": 2026,
+            "scoringPeriodId": 13,
+            "statSourceId": 1,
+            "statSplitTypeId": 1,
+            "appliedTotal": 4.74991897
+          },
+          {
+            "seasonId": 2026,
+            "scoringPeriodId": 0,
+            "statSourceId": 0,
+            "statSplitTypeId": 0,
+            "appliedTotal": 21
+          },
+          {
+            "seasonId": 2026,
+            "scoringPeriodId": 0,
+            "statSourceId": 1,
+            "statSplitTypeId": 2,
+            "appliedTotal": 72.39695746
+          },
+          {
+            "seasonId": 2026,
+            "scoringPeriodId": 0,
+            "statSourceId": 1,
+            "statSplitTypeId": 0,
+            "appliedTotal": 24.23288759
+          }
+        ]
+      }
+    },
+    {
       "status": "WAIVERS",
       "onTeamId": 0,
       "percentOwned": 0,
@@ -17729,14 +17729,14 @@
             "scoringPeriodId": 0,
             "statSourceId": 0,
             "statSplitTypeId": 0,
-            "appliedTotal": 31.1
+            "appliedTotal": 31.2
           },
           {
             "seasonId": 2026,
             "scoringPeriodId": 13,
             "statSourceId": 0,
             "statSplitTypeId": 1,
-            "appliedTotal": 4.3
+            "appliedTotal": 4.4
           },
           {
             "seasonId": 2026,
@@ -17818,51 +17818,6 @@
       }
     },
     {
-      "status": "FREEAGENT",
-      "onTeamId": 0,
-      "percentOwned": 0,
-      "percentStarted": 0,
-      "player": {
-        "id": "4428850",
-        "name": "Dontayvion Wicks",
-        "position": "WR",
-        "proTeamId": 21,
-        "injuryStatus": "INJURY_RESERVE",
-        "injured": true,
-        "droppable": true,
-        "stats": [
-          {
-            "seasonId": 2026,
-            "scoringPeriodId": 13,
-            "statSourceId": 1,
-            "statSplitTypeId": 1,
-            "appliedTotal": 0
-          },
-          {
-            "seasonId": 2026,
-            "scoringPeriodId": 0,
-            "statSourceId": 0,
-            "statSplitTypeId": 0,
-            "appliedTotal": 53.4
-          },
-          {
-            "seasonId": 2026,
-            "scoringPeriodId": 0,
-            "statSourceId": 1,
-            "statSplitTypeId": 2,
-            "appliedTotal": 0
-          },
-          {
-            "seasonId": 2026,
-            "scoringPeriodId": 0,
-            "statSourceId": 1,
-            "statSplitTypeId": 0,
-            "appliedTotal": 0
-          }
-        ]
-      }
-    },
-    {
       "status": "WAIVERS",
       "onTeamId": 0,
       "percentOwned": 0,
@@ -17910,6 +17865,51 @@
             "statSourceId": 1,
             "statSplitTypeId": 0,
             "appliedTotal": 79.26531731
+          }
+        ]
+      }
+    },
+    {
+      "status": "FREEAGENT",
+      "onTeamId": 0,
+      "percentOwned": 0,
+      "percentStarted": 0,
+      "player": {
+        "id": "4428850",
+        "name": "Dontayvion Wicks",
+        "position": "WR",
+        "proTeamId": 21,
+        "injuryStatus": "INJURY_RESERVE",
+        "injured": true,
+        "droppable": true,
+        "stats": [
+          {
+            "seasonId": 2026,
+            "scoringPeriodId": 13,
+            "statSourceId": 1,
+            "statSplitTypeId": 1,
+            "appliedTotal": 0
+          },
+          {
+            "seasonId": 2026,
+            "scoringPeriodId": 0,
+            "statSourceId": 0,
+            "statSplitTypeId": 0,
+            "appliedTotal": 53.4
+          },
+          {
+            "seasonId": 2026,
+            "scoringPeriodId": 0,
+            "statSourceId": 1,
+            "statSplitTypeId": 2,
+            "appliedTotal": 0
+          },
+          {
+            "seasonId": 2026,
+            "scoringPeriodId": 0,
+            "statSourceId": 1,
+            "statSplitTypeId": 0,
+            "appliedTotal": 0
           }
         ]
       }
@@ -18342,7 +18342,7 @@
             "scoringPeriodId": 0,
             "statSourceId": 0,
             "statSplitTypeId": 0,
-            "appliedTotal": 31.9
+            "appliedTotal": 34.46
           },
           {
             "seasonId": 2026,
@@ -18356,7 +18356,7 @@
             "scoringPeriodId": 13,
             "statSourceId": 0,
             "statSplitTypeId": 1,
-            "appliedTotal": 9.14
+            "appliedTotal": 11.7
           },
           {
             "seasonId": 2026,
@@ -18845,51 +18845,6 @@
       "percentOwned": 0,
       "percentStarted": 0,
       "player": {
-        "id": "4242512",
-        "name": "Malik Willis",
-        "position": "QB",
-        "proTeamId": 15,
-        "injuryStatus": "INJURY_RESERVE",
-        "injured": true,
-        "droppable": true,
-        "stats": [
-          {
-            "seasonId": 2026,
-            "scoringPeriodId": 13,
-            "statSourceId": 1,
-            "statSplitTypeId": 1,
-            "appliedTotal": 0
-          },
-          {
-            "seasonId": 2026,
-            "scoringPeriodId": 0,
-            "statSourceId": 0,
-            "statSplitTypeId": 0,
-            "appliedTotal": 105.04
-          },
-          {
-            "seasonId": 2026,
-            "scoringPeriodId": 0,
-            "statSourceId": 1,
-            "statSplitTypeId": 2,
-            "appliedTotal": 236.40801755
-          },
-          {
-            "seasonId": 2026,
-            "scoringPeriodId": 0,
-            "statSourceId": 1,
-            "statSplitTypeId": 0,
-            "appliedTotal": 54.7544744
-          }
-        ]
-      }
-    },
-    {
-      "status": "FREEAGENT",
-      "onTeamId": 0,
-      "percentOwned": 0,
-      "percentStarted": 0,
-      "player": {
         "id": "4568263",
         "name": "Ryan Fitzgerald",
         "position": "K",
@@ -18935,6 +18890,51 @@
       "percentOwned": 0,
       "percentStarted": 0,
       "player": {
+        "id": "4242512",
+        "name": "Malik Willis",
+        "position": "QB",
+        "proTeamId": 15,
+        "injuryStatus": "INJURY_RESERVE",
+        "injured": true,
+        "droppable": true,
+        "stats": [
+          {
+            "seasonId": 2026,
+            "scoringPeriodId": 13,
+            "statSourceId": 1,
+            "statSplitTypeId": 1,
+            "appliedTotal": 0
+          },
+          {
+            "seasonId": 2026,
+            "scoringPeriodId": 0,
+            "statSourceId": 0,
+            "statSplitTypeId": 0,
+            "appliedTotal": 105.04
+          },
+          {
+            "seasonId": 2026,
+            "scoringPeriodId": 0,
+            "statSourceId": 1,
+            "statSplitTypeId": 2,
+            "appliedTotal": 236.40801755
+          },
+          {
+            "seasonId": 2026,
+            "scoringPeriodId": 0,
+            "statSourceId": 1,
+            "statSplitTypeId": 0,
+            "appliedTotal": 54.7544744
+          }
+        ]
+      }
+    },
+    {
+      "status": "FREEAGENT",
+      "onTeamId": 0,
+      "percentOwned": 0,
+      "percentStarted": 0,
+      "player": {
         "id": "4715355",
         "name": "Darius Cooper",
         "position": "WR",
@@ -18963,51 +18963,6 @@
             "statSourceId": 1,
             "statSplitTypeId": 0,
             "appliedTotal": 44.13458819
-          }
-        ]
-      }
-    },
-    {
-      "status": "FREEAGENT",
-      "onTeamId": 0,
-      "percentOwned": 0,
-      "percentStarted": 0,
-      "player": {
-        "id": "-16011",
-        "name": "Colts D/ST",
-        "position": "D/ST",
-        "proTeamId": 11,
-        "injuryStatus": "ACTIVE",
-        "injured": false,
-        "droppable": true,
-        "stats": [
-          {
-            "seasonId": 2026,
-            "scoringPeriodId": 13,
-            "statSourceId": 1,
-            "statSplitTypeId": 1,
-            "appliedTotal": 0
-          },
-          {
-            "seasonId": 2026,
-            "scoringPeriodId": 0,
-            "statSourceId": 0,
-            "statSplitTypeId": 0,
-            "appliedTotal": 37
-          },
-          {
-            "seasonId": 2026,
-            "scoringPeriodId": 0,
-            "statSourceId": 1,
-            "statSplitTypeId": 2,
-            "appliedTotal": 73.53959112
-          },
-          {
-            "seasonId": 2026,
-            "scoringPeriodId": 0,
-            "statSourceId": 1,
-            "statSplitTypeId": 0,
-            "appliedTotal": 26.53772692
           }
         ]
       }
@@ -19122,6 +19077,51 @@
       "percentOwned": 0,
       "percentStarted": 0,
       "player": {
+        "id": "-16011",
+        "name": "Colts D/ST",
+        "position": "D/ST",
+        "proTeamId": 11,
+        "injuryStatus": "ACTIVE",
+        "injured": false,
+        "droppable": true,
+        "stats": [
+          {
+            "seasonId": 2026,
+            "scoringPeriodId": 13,
+            "statSourceId": 1,
+            "statSplitTypeId": 1,
+            "appliedTotal": 0
+          },
+          {
+            "seasonId": 2026,
+            "scoringPeriodId": 0,
+            "statSourceId": 0,
+            "statSplitTypeId": 0,
+            "appliedTotal": 37
+          },
+          {
+            "seasonId": 2026,
+            "scoringPeriodId": 0,
+            "statSourceId": 1,
+            "statSplitTypeId": 2,
+            "appliedTotal": 73.53959112
+          },
+          {
+            "seasonId": 2026,
+            "scoringPeriodId": 0,
+            "statSourceId": 1,
+            "statSplitTypeId": 0,
+            "appliedTotal": 26.53772692
+          }
+        ]
+      }
+    },
+    {
+      "status": "FREEAGENT",
+      "onTeamId": 0,
+      "percentOwned": 0,
+      "percentStarted": 0,
+      "player": {
         "id": "4427728",
         "name": "Bam Knight",
         "position": "RB",
@@ -19214,51 +19214,6 @@
       }
     },
     {
-      "status": "FREEAGENT",
-      "onTeamId": 0,
-      "percentOwned": 0,
-      "percentStarted": 0,
-      "player": {
-        "id": "4430802",
-        "name": "Darnell Washington",
-        "position": "TE",
-        "proTeamId": 23,
-        "injuryStatus": "ACTIVE",
-        "injured": false,
-        "droppable": true,
-        "stats": [
-          {
-            "seasonId": 2026,
-            "scoringPeriodId": 13,
-            "statSourceId": 1,
-            "statSplitTypeId": 1,
-            "appliedTotal": 4.93024812
-          },
-          {
-            "seasonId": 2026,
-            "scoringPeriodId": 0,
-            "statSourceId": 0,
-            "statSplitTypeId": 0,
-            "appliedTotal": 69.1
-          },
-          {
-            "seasonId": 2026,
-            "scoringPeriodId": 0,
-            "statSourceId": 1,
-            "statSplitTypeId": 2,
-            "appliedTotal": 76.49237488
-          },
-          {
-            "seasonId": 2026,
-            "scoringPeriodId": 0,
-            "statSourceId": 1,
-            "statSplitTypeId": 0,
-            "appliedTotal": 32.28207893
-          }
-        ]
-      }
-    },
-    {
       "status": "WAIVERS",
       "onTeamId": 0,
       "percentOwned": 0,
@@ -19309,9 +19264,9 @@
       "percentOwned": 0,
       "percentStarted": 0,
       "player": {
-        "id": "4431492",
-        "name": "Roman Wilson",
-        "position": "WR",
+        "id": "4430802",
+        "name": "Darnell Washington",
+        "position": "TE",
         "proTeamId": 23,
         "injuryStatus": "ACTIVE",
         "injured": false,
@@ -19322,28 +19277,28 @@
             "scoringPeriodId": 13,
             "statSourceId": 1,
             "statSplitTypeId": 1,
-            "appliedTotal": 6.10194648
+            "appliedTotal": 4.93024812
           },
           {
             "seasonId": 2026,
             "scoringPeriodId": 0,
             "statSourceId": 0,
             "statSplitTypeId": 0,
-            "appliedTotal": 56.8
+            "appliedTotal": 69.1
           },
           {
             "seasonId": 2026,
             "scoringPeriodId": 0,
             "statSourceId": 1,
             "statSplitTypeId": 2,
-            "appliedTotal": 0
+            "appliedTotal": 76.49237488
           },
           {
             "seasonId": 2026,
             "scoringPeriodId": 0,
             "statSourceId": 1,
             "statSplitTypeId": 0,
-            "appliedTotal": 39.38125798
+            "appliedTotal": 32.28207893
           }
         ]
       }
@@ -19396,6 +19351,51 @@
             "statSourceId": 1,
             "statSplitTypeId": 0,
             "appliedTotal": 17.79261871
+          }
+        ]
+      }
+    },
+    {
+      "status": "FREEAGENT",
+      "onTeamId": 0,
+      "percentOwned": 0,
+      "percentStarted": 0,
+      "player": {
+        "id": "4431492",
+        "name": "Roman Wilson",
+        "position": "WR",
+        "proTeamId": 23,
+        "injuryStatus": "ACTIVE",
+        "injured": false,
+        "droppable": true,
+        "stats": [
+          {
+            "seasonId": 2026,
+            "scoringPeriodId": 13,
+            "statSourceId": 1,
+            "statSplitTypeId": 1,
+            "appliedTotal": 6.10194648
+          },
+          {
+            "seasonId": 2026,
+            "scoringPeriodId": 0,
+            "statSourceId": 0,
+            "statSplitTypeId": 0,
+            "appliedTotal": 56.8
+          },
+          {
+            "seasonId": 2026,
+            "scoringPeriodId": 0,
+            "statSourceId": 1,
+            "statSplitTypeId": 2,
+            "appliedTotal": 0
+          },
+          {
+            "seasonId": 2026,
+            "scoringPeriodId": 0,
+            "statSourceId": 1,
+            "statSplitTypeId": 0,
+            "appliedTotal": 39.38125798
           }
         ]
       }
@@ -19464,14 +19464,14 @@
             "scoringPeriodId": 0,
             "statSourceId": 0,
             "statSplitTypeId": 0,
-            "appliedTotal": 64
+            "appliedTotal": 67
           },
           {
             "seasonId": 2026,
             "scoringPeriodId": 13,
             "statSourceId": 0,
             "statSplitTypeId": 1,
-            "appliedTotal": 0
+            "appliedTotal": 3
           },
           {
             "seasonId": 2026,
@@ -19613,7 +19613,7 @@
             "scoringPeriodId": 0,
             "statSourceId": 0,
             "statSplitTypeId": 0,
-            "appliedTotal": 14.8
+            "appliedTotal": 19.5
           },
           {
             "seasonId": 2026,
@@ -19627,7 +19627,7 @@
             "scoringPeriodId": 13,
             "statSourceId": 0,
             "statSplitTypeId": 1,
-            "appliedTotal": 2.8
+            "appliedTotal": 7.5
           },
           {
             "seasonId": 2026,
@@ -19832,6 +19832,44 @@
       "percentOwned": 0,
       "percentStarted": 0,
       "player": {
+        "id": "3116407",
+        "name": "Mason Rudolph",
+        "position": "QB",
+        "proTeamId": 23,
+        "injuryStatus": "ACTIVE",
+        "injured": false,
+        "droppable": true,
+        "stats": [
+          {
+            "seasonId": 2026,
+            "scoringPeriodId": 13,
+            "statSourceId": 1,
+            "statSplitTypeId": 1,
+            "appliedTotal": 12.72643856
+          },
+          {
+            "seasonId": 2026,
+            "scoringPeriodId": 0,
+            "statSourceId": 0,
+            "statSplitTypeId": 0,
+            "appliedTotal": 10.76
+          },
+          {
+            "seasonId": 2026,
+            "scoringPeriodId": 0,
+            "statSourceId": 1,
+            "statSplitTypeId": 0,
+            "appliedTotal": 87.31596675
+          }
+        ]
+      }
+    },
+    {
+      "status": "FREEAGENT",
+      "onTeamId": 0,
+      "percentOwned": 0,
+      "percentStarted": 0,
+      "player": {
         "id": "4831959",
         "name": "Eli Raridon",
         "position": "TE",
@@ -19867,44 +19905,6 @@
             "statSourceId": 1,
             "statSplitTypeId": 0,
             "appliedTotal": 40.27826015
-          }
-        ]
-      }
-    },
-    {
-      "status": "FREEAGENT",
-      "onTeamId": 0,
-      "percentOwned": 0,
-      "percentStarted": 0,
-      "player": {
-        "id": "3116407",
-        "name": "Mason Rudolph",
-        "position": "QB",
-        "proTeamId": 23,
-        "injuryStatus": "ACTIVE",
-        "injured": false,
-        "droppable": true,
-        "stats": [
-          {
-            "seasonId": 2026,
-            "scoringPeriodId": 13,
-            "statSourceId": 1,
-            "statSplitTypeId": 1,
-            "appliedTotal": 12.72643856
-          },
-          {
-            "seasonId": 2026,
-            "scoringPeriodId": 0,
-            "statSourceId": 0,
-            "statSplitTypeId": 0,
-            "appliedTotal": 10.76
-          },
-          {
-            "seasonId": 2026,
-            "scoringPeriodId": 0,
-            "statSourceId": 1,
-            "statSplitTypeId": 0,
-            "appliedTotal": 87.31596675
           }
         ]
       }
@@ -20760,6 +20760,44 @@
       "percentOwned": 0,
       "percentStarted": 0,
       "player": {
+        "id": "4360739",
+        "name": "Simi Fehoko",
+        "position": "WR",
+        "proTeamId": 22,
+        "injuryStatus": "ACTIVE",
+        "injured": false,
+        "droppable": true,
+        "stats": [
+          {
+            "seasonId": 2026,
+            "scoringPeriodId": 13,
+            "statSourceId": 1,
+            "statSplitTypeId": 1,
+            "appliedTotal": 8.43469282
+          },
+          {
+            "seasonId": 2026,
+            "scoringPeriodId": 0,
+            "statSourceId": 0,
+            "statSplitTypeId": 0,
+            "appliedTotal": 22.6
+          },
+          {
+            "seasonId": 2026,
+            "scoringPeriodId": 0,
+            "statSourceId": 1,
+            "statSplitTypeId": 0,
+            "appliedTotal": 41.81357964
+          }
+        ]
+      }
+    },
+    {
+      "status": "FREEAGENT",
+      "onTeamId": 0,
+      "percentOwned": 0,
+      "percentStarted": 0,
+      "player": {
         "id": "-16015",
         "name": "Dolphins D/ST",
         "position": "D/ST",
@@ -20795,44 +20833,6 @@
             "statSourceId": 1,
             "statSplitTypeId": 0,
             "appliedTotal": 29.12876625
-          }
-        ]
-      }
-    },
-    {
-      "status": "FREEAGENT",
-      "onTeamId": 0,
-      "percentOwned": 0,
-      "percentStarted": 0,
-      "player": {
-        "id": "4360739",
-        "name": "Simi Fehoko",
-        "position": "WR",
-        "proTeamId": 22,
-        "injuryStatus": "ACTIVE",
-        "injured": false,
-        "droppable": true,
-        "stats": [
-          {
-            "seasonId": 2026,
-            "scoringPeriodId": 13,
-            "statSourceId": 1,
-            "statSplitTypeId": 1,
-            "appliedTotal": 8.43469282
-          },
-          {
-            "seasonId": 2026,
-            "scoringPeriodId": 0,
-            "statSourceId": 0,
-            "statSplitTypeId": 0,
-            "appliedTotal": 22.6
-          },
-          {
-            "seasonId": 2026,
-            "scoringPeriodId": 0,
-            "statSourceId": 1,
-            "statSplitTypeId": 0,
-            "appliedTotal": 41.81357964
           }
         ]
       }
@@ -20984,14 +20984,14 @@
             "scoringPeriodId": 0,
             "statSourceId": 0,
             "statSplitTypeId": 0,
-            "appliedTotal": 33
+            "appliedTotal": 30
           },
           {
             "seasonId": 2026,
             "scoringPeriodId": 13,
             "statSourceId": 0,
             "statSplitTypeId": 1,
-            "appliedTotal": 12
+            "appliedTotal": 9
           },
           {
             "seasonId": 2026,
@@ -21462,14 +21462,14 @@
             "scoringPeriodId": 0,
             "statSourceId": 0,
             "statSplitTypeId": 0,
-            "appliedTotal": 38.9
+            "appliedTotal": 40.6
           },
           {
             "seasonId": 2026,
             "scoringPeriodId": 13,
             "statSourceId": 0,
             "statSplitTypeId": 1,
-            "appliedTotal": 0
+            "appliedTotal": 1.7
           },
           {
             "seasonId": 2026,
@@ -21753,7 +21753,7 @@
             "scoringPeriodId": 0,
             "statSourceId": 0,
             "statSplitTypeId": 0,
-            "appliedTotal": 41.1
+            "appliedTotal": 42.4
           },
           {
             "seasonId": 2026,
@@ -21774,7 +21774,7 @@
             "scoringPeriodId": 13,
             "statSourceId": 0,
             "statSplitTypeId": 1,
-            "appliedTotal": 5.6
+            "appliedTotal": 6.9
           }
         ]
       }
@@ -21843,14 +21843,14 @@
             "scoringPeriodId": 0,
             "statSourceId": 0,
             "statSplitTypeId": 0,
-            "appliedTotal": 6.58
+            "appliedTotal": 7.58
           },
           {
             "seasonId": 2026,
             "scoringPeriodId": 13,
             "statSourceId": 0,
             "statSplitTypeId": 1,
-            "appliedTotal": 6.58
+            "appliedTotal": 7.58
           },
           {
             "seasonId": 2026,
@@ -21858,44 +21858,6 @@
             "statSourceId": 1,
             "statSplitTypeId": 0,
             "appliedTotal": 82.12103718
-          }
-        ]
-      }
-    },
-    {
-      "status": "FREEAGENT",
-      "onTeamId": 0,
-      "percentOwned": 0,
-      "percentStarted": 0,
-      "player": {
-        "id": "4249836",
-        "name": "Pierre Strong Jr.",
-        "position": "RB",
-        "proTeamId": 0,
-        "injuryStatus": "ACTIVE",
-        "injured": false,
-        "droppable": true,
-        "stats": [
-          {
-            "seasonId": 2026,
-            "scoringPeriodId": 13,
-            "statSourceId": 1,
-            "statSplitTypeId": 1,
-            "appliedTotal": 0
-          },
-          {
-            "seasonId": 2026,
-            "scoringPeriodId": 0,
-            "statSourceId": 0,
-            "statSplitTypeId": 0,
-            "appliedTotal": 22
-          },
-          {
-            "seasonId": 2026,
-            "scoringPeriodId": 0,
-            "statSourceId": 1,
-            "statSplitTypeId": 0,
-            "appliedTotal": 0
           }
         ]
       }
@@ -21978,6 +21940,44 @@
             "scoringPeriodId": 13,
             "statSourceId": 0,
             "statSplitTypeId": 1,
+            "appliedTotal": 0
+          }
+        ]
+      }
+    },
+    {
+      "status": "FREEAGENT",
+      "onTeamId": 0,
+      "percentOwned": 0,
+      "percentStarted": 0,
+      "player": {
+        "id": "4249836",
+        "name": "Pierre Strong Jr.",
+        "position": "RB",
+        "proTeamId": 0,
+        "injuryStatus": "ACTIVE",
+        "injured": false,
+        "droppable": true,
+        "stats": [
+          {
+            "seasonId": 2026,
+            "scoringPeriodId": 13,
+            "statSourceId": 1,
+            "statSplitTypeId": 1,
+            "appliedTotal": 0
+          },
+          {
+            "seasonId": 2026,
+            "scoringPeriodId": 0,
+            "statSourceId": 0,
+            "statSplitTypeId": 0,
+            "appliedTotal": 22
+          },
+          {
+            "seasonId": 2026,
+            "scoringPeriodId": 0,
+            "statSourceId": 1,
+            "statSplitTypeId": 0,
             "appliedTotal": 0
           }
         ]
@@ -22490,14 +22490,14 @@
             "scoringPeriodId": 0,
             "statSourceId": 0,
             "statSplitTypeId": 0,
-            "appliedTotal": 40.1
+            "appliedTotal": 43
           },
           {
             "seasonId": 2026,
             "scoringPeriodId": 13,
             "statSourceId": 0,
             "statSplitTypeId": 1,
-            "appliedTotal": 0
+            "appliedTotal": 2.9
           },
           {
             "seasonId": 2026,
@@ -22632,14 +22632,14 @@
             "scoringPeriodId": 0,
             "statSourceId": 0,
             "statSplitTypeId": 0,
-            "appliedTotal": 37.9
+            "appliedTotal": 42.14
           },
           {
             "seasonId": 2026,
             "scoringPeriodId": 13,
             "statSourceId": 0,
             "statSplitTypeId": 1,
-            "appliedTotal": 3.7
+            "appliedTotal": 7.94
           },
           {
             "seasonId": 2026,
@@ -22677,14 +22677,14 @@
             "scoringPeriodId": 0,
             "statSourceId": 0,
             "statSplitTypeId": 0,
-            "appliedTotal": 32
+            "appliedTotal": 35
           },
           {
             "seasonId": 2026,
             "scoringPeriodId": 13,
             "statSourceId": 0,
             "statSplitTypeId": 1,
-            "appliedTotal": 1
+            "appliedTotal": 4
           },
           {
             "seasonId": 2026,
@@ -23109,51 +23109,6 @@
       }
     },
     {
-      "status": "FREEAGENT",
-      "onTeamId": 0,
-      "percentOwned": 0,
-      "percentStarted": 0,
-      "player": {
-        "id": "2573079",
-        "name": "Carson Wentz",
-        "position": "QB",
-        "proTeamId": 16,
-        "injuryStatus": "ACTIVE",
-        "injured": false,
-        "droppable": true,
-        "stats": [
-          {
-            "seasonId": 2026,
-            "scoringPeriodId": 13,
-            "statSourceId": 1,
-            "statSplitTypeId": 1,
-            "appliedTotal": 0
-          },
-          {
-            "seasonId": 2026,
-            "scoringPeriodId": 0,
-            "statSourceId": 0,
-            "statSplitTypeId": 0,
-            "appliedTotal": 23.94
-          },
-          {
-            "seasonId": 2026,
-            "scoringPeriodId": 0,
-            "statSourceId": 1,
-            "statSplitTypeId": 2,
-            "appliedTotal": 0
-          },
-          {
-            "seasonId": 2026,
-            "scoringPeriodId": 0,
-            "statSourceId": 1,
-            "statSplitTypeId": 0,
-            "appliedTotal": 0
-          }
-        ]
-      }
-    },
-    {
       "status": "WAIVERS",
       "onTeamId": 0,
       "percentOwned": 0,
@@ -23231,6 +23186,51 @@
             "scoringPeriodId": 13,
             "statSourceId": 0,
             "statSplitTypeId": 1,
+            "appliedTotal": 0
+          },
+          {
+            "seasonId": 2026,
+            "scoringPeriodId": 0,
+            "statSourceId": 1,
+            "statSplitTypeId": 0,
+            "appliedTotal": 0
+          }
+        ]
+      }
+    },
+    {
+      "status": "FREEAGENT",
+      "onTeamId": 0,
+      "percentOwned": 0,
+      "percentStarted": 0,
+      "player": {
+        "id": "2573079",
+        "name": "Carson Wentz",
+        "position": "QB",
+        "proTeamId": 16,
+        "injuryStatus": "ACTIVE",
+        "injured": false,
+        "droppable": true,
+        "stats": [
+          {
+            "seasonId": 2026,
+            "scoringPeriodId": 13,
+            "statSourceId": 1,
+            "statSplitTypeId": 1,
+            "appliedTotal": 0
+          },
+          {
+            "seasonId": 2026,
+            "scoringPeriodId": 0,
+            "statSourceId": 0,
+            "statSplitTypeId": 0,
+            "appliedTotal": 23.94
+          },
+          {
+            "seasonId": 2026,
+            "scoringPeriodId": 0,
+            "statSourceId": 1,
+            "statSplitTypeId": 2,
             "appliedTotal": 0
           },
           {
@@ -23539,14 +23539,14 @@
             "scoringPeriodId": 0,
             "statSourceId": 0,
             "statSplitTypeId": 0,
-            "appliedTotal": -1.16
+            "appliedTotal": 0.88
           },
           {
             "seasonId": 2026,
             "scoringPeriodId": 13,
             "statSourceId": 0,
             "statSplitTypeId": 1,
-            "appliedTotal": 0.84
+            "appliedTotal": 2.88
           },
           {
             "seasonId": 2026,
@@ -23554,6 +23554,44 @@
             "statSourceId": 1,
             "statSplitTypeId": 0,
             "appliedTotal": 0
+          }
+        ]
+      }
+    },
+    {
+      "status": "FREEAGENT",
+      "onTeamId": 0,
+      "percentOwned": 0,
+      "percentStarted": 0,
+      "player": {
+        "id": "4699354",
+        "name": "Harrison Wallace III",
+        "position": "WR",
+        "proTeamId": 22,
+        "injuryStatus": "ACTIVE",
+        "injured": false,
+        "droppable": true,
+        "stats": [
+          {
+            "seasonId": 2026,
+            "scoringPeriodId": 13,
+            "statSourceId": 1,
+            "statSplitTypeId": 1,
+            "appliedTotal": 7.85851502
+          },
+          {
+            "seasonId": 2026,
+            "scoringPeriodId": 0,
+            "statSourceId": 0,
+            "statSplitTypeId": 0,
+            "appliedTotal": 17.5
+          },
+          {
+            "seasonId": 2026,
+            "scoringPeriodId": 0,
+            "statSourceId": 1,
+            "statSplitTypeId": 0,
+            "appliedTotal": 38.94898404
           }
         ]
       }
@@ -23606,44 +23644,6 @@
             "statSourceId": 0,
             "statSplitTypeId": 1,
             "appliedTotal": 0
-          }
-        ]
-      }
-    },
-    {
-      "status": "FREEAGENT",
-      "onTeamId": 0,
-      "percentOwned": 0,
-      "percentStarted": 0,
-      "player": {
-        "id": "4699354",
-        "name": "Harrison Wallace III",
-        "position": "WR",
-        "proTeamId": 22,
-        "injuryStatus": "ACTIVE",
-        "injured": false,
-        "droppable": true,
-        "stats": [
-          {
-            "seasonId": 2026,
-            "scoringPeriodId": 13,
-            "statSourceId": 1,
-            "statSplitTypeId": 1,
-            "appliedTotal": 7.85851502
-          },
-          {
-            "seasonId": 2026,
-            "scoringPeriodId": 0,
-            "statSourceId": 0,
-            "statSplitTypeId": 0,
-            "appliedTotal": 17.5
-          },
-          {
-            "seasonId": 2026,
-            "scoringPeriodId": 0,
-            "statSourceId": 1,
-            "statSplitTypeId": 0,
-            "appliedTotal": 38.94898404
           }
         ]
       }
@@ -24367,6 +24367,51 @@
       "percentOwned": 0,
       "percentStarted": 0,
       "player": {
+        "id": "4683243",
+        "name": "Mitchell Evans",
+        "position": "TE",
+        "proTeamId": 29,
+        "injuryStatus": "ACTIVE",
+        "injured": false,
+        "droppable": true,
+        "stats": [
+          {
+            "seasonId": 2026,
+            "scoringPeriodId": 13,
+            "statSourceId": 1,
+            "statSplitTypeId": 1,
+            "appliedTotal": 4.38811608
+          },
+          {
+            "seasonId": 2026,
+            "scoringPeriodId": 0,
+            "statSourceId": 0,
+            "statSplitTypeId": 0,
+            "appliedTotal": 53.1
+          },
+          {
+            "seasonId": 2026,
+            "scoringPeriodId": 0,
+            "statSourceId": 1,
+            "statSplitTypeId": 2,
+            "appliedTotal": 24.95830919
+          },
+          {
+            "seasonId": 2026,
+            "scoringPeriodId": 0,
+            "statSourceId": 1,
+            "statSplitTypeId": 0,
+            "appliedTotal": 26.53680863
+          }
+        ]
+      }
+    },
+    {
+      "status": "FREEAGENT",
+      "onTeamId": 0,
+      "percentOwned": 0,
+      "percentStarted": 0,
+      "player": {
         "id": "4249417",
         "name": "Jalen Tolbert",
         "position": "WR",
@@ -24582,51 +24627,6 @@
             "statSourceId": 1,
             "statSplitTypeId": 0,
             "appliedTotal": 0
-          }
-        ]
-      }
-    },
-    {
-      "status": "FREEAGENT",
-      "onTeamId": 0,
-      "percentOwned": 0,
-      "percentStarted": 0,
-      "player": {
-        "id": "4683243",
-        "name": "Mitchell Evans",
-        "position": "TE",
-        "proTeamId": 29,
-        "injuryStatus": "ACTIVE",
-        "injured": false,
-        "droppable": true,
-        "stats": [
-          {
-            "seasonId": 2026,
-            "scoringPeriodId": 13,
-            "statSourceId": 1,
-            "statSplitTypeId": 1,
-            "appliedTotal": 4.38811608
-          },
-          {
-            "seasonId": 2026,
-            "scoringPeriodId": 0,
-            "statSourceId": 0,
-            "statSplitTypeId": 0,
-            "appliedTotal": 53.1
-          },
-          {
-            "seasonId": 2026,
-            "scoringPeriodId": 0,
-            "statSourceId": 1,
-            "statSplitTypeId": 2,
-            "appliedTotal": 24.95830919
-          },
-          {
-            "seasonId": 2026,
-            "scoringPeriodId": 0,
-            "statSourceId": 1,
-            "statSplitTypeId": 0,
-            "appliedTotal": 26.53680863
           }
         ]
       }
@@ -25806,7 +25806,7 @@
             "scoringPeriodId": 0,
             "statSourceId": 0,
             "statSplitTypeId": 0,
-            "appliedTotal": 22.7
+            "appliedTotal": 23.9
           },
           {
             "seasonId": 2026,
@@ -25820,7 +25820,7 @@
             "scoringPeriodId": 13,
             "statSourceId": 0,
             "statSplitTypeId": 1,
-            "appliedTotal": 0
+            "appliedTotal": 1.2
           },
           {
             "seasonId": 2026,
@@ -26820,14 +26820,14 @@
             "scoringPeriodId": 0,
             "statSourceId": 0,
             "statSplitTypeId": 0,
-            "appliedTotal": 16.8
+            "appliedTotal": 20.5
           },
           {
             "seasonId": 2026,
             "scoringPeriodId": 13,
             "statSourceId": 0,
             "statSplitTypeId": 1,
-            "appliedTotal": 0
+            "appliedTotal": 3.7
           },
           {
             "seasonId": 2026,
@@ -27435,30 +27435,6 @@
       }
     },
     {
-      "status": "FREEAGENT",
-      "onTeamId": 0,
-      "percentOwned": 0,
-      "percentStarted": 0,
-      "player": {
-        "id": "3128720",
-        "name": "Nick Chubb",
-        "position": "RB",
-        "proTeamId": 0,
-        "injuryStatus": "ACTIVE",
-        "injured": false,
-        "droppable": true,
-        "stats": [
-          {
-            "seasonId": 2026,
-            "scoringPeriodId": 0,
-            "statSourceId": 0,
-            "statSplitTypeId": 0,
-            "appliedTotal": 0
-          }
-        ]
-      }
-    },
-    {
       "status": "WAIVERS",
       "onTeamId": 0,
       "percentOwned": 0,
@@ -27818,6 +27794,30 @@
         "name": "Jalen Milroe",
         "position": "QB",
         "proTeamId": 26,
+        "injuryStatus": "ACTIVE",
+        "injured": false,
+        "droppable": true,
+        "stats": [
+          {
+            "seasonId": 2026,
+            "scoringPeriodId": 0,
+            "statSourceId": 0,
+            "statSplitTypeId": 0,
+            "appliedTotal": 0
+          }
+        ]
+      }
+    },
+    {
+      "status": "FREEAGENT",
+      "onTeamId": 0,
+      "percentOwned": 0,
+      "percentStarted": 0,
+      "player": {
+        "id": "3128720",
+        "name": "Nick Chubb",
+        "position": "RB",
+        "proTeamId": 0,
         "injuryStatus": "ACTIVE",
         "injured": false,
         "droppable": true,
@@ -28482,8 +28482,8 @@
         "name": "Lil'Jordan Humphrey",
         "position": "WR",
         "proTeamId": 7,
-        "injuryStatus": "ACTIVE",
-        "injured": false,
+        "injuryStatus": "OUT",
+        "injured": true,
         "droppable": true,
         "stats": [
           {
@@ -28513,6 +28513,44 @@
             "statSourceId": 1,
             "statSplitTypeId": 0,
             "appliedTotal": 0
+          }
+        ]
+      }
+    },
+    {
+      "status": "FREEAGENT",
+      "onTeamId": 0,
+      "percentOwned": 0,
+      "percentStarted": 0,
+      "player": {
+        "id": "4808759",
+        "name": "Camden Brown",
+        "position": "WR",
+        "proTeamId": 6,
+        "injuryStatus": "ACTIVE",
+        "injured": false,
+        "droppable": true,
+        "stats": [
+          {
+            "seasonId": 2026,
+            "scoringPeriodId": 13,
+            "statSourceId": 1,
+            "statSplitTypeId": 1,
+            "appliedTotal": 2.87246223
+          },
+          {
+            "seasonId": 2026,
+            "scoringPeriodId": 0,
+            "statSourceId": 0,
+            "statSplitTypeId": 0,
+            "appliedTotal": 2.9
+          },
+          {
+            "seasonId": 2026,
+            "scoringPeriodId": 0,
+            "statSourceId": 1,
+            "statSplitTypeId": 0,
+            "appliedTotal": 2.87245783
           }
         ]
       }
@@ -28572,7 +28610,7 @@
         "name": "CJ Donaldson",
         "position": "RB",
         "proTeamId": 18,
-        "injuryStatus": "ACTIVE",
+        "injuryStatus": "QUESTIONABLE",
         "injured": false,
         "droppable": true,
         "stats": [
@@ -28669,7 +28707,7 @@
         "name": "Austin Hooper",
         "position": "TE",
         "proTeamId": 1,
-        "injuryStatus": "ACTIVE",
+        "injuryStatus": "QUESTIONABLE",
         "injured": false,
         "droppable": true,
         "stats": [
@@ -28685,14 +28723,14 @@
             "scoringPeriodId": 0,
             "statSourceId": 0,
             "statSplitTypeId": 0,
-            "appliedTotal": 24.4
+            "appliedTotal": 26
           },
           {
             "seasonId": 2026,
             "scoringPeriodId": 13,
             "statSourceId": 0,
             "statSplitTypeId": 1,
-            "appliedTotal": 0
+            "appliedTotal": 1.6
           },
           {
             "seasonId": 2026,
@@ -29122,44 +29160,6 @@
       "percentOwned": 0,
       "percentStarted": 0,
       "player": {
-        "id": "4808759",
-        "name": "Camden Brown",
-        "position": "WR",
-        "proTeamId": 6,
-        "injuryStatus": "ACTIVE",
-        "injured": false,
-        "droppable": true,
-        "stats": [
-          {
-            "seasonId": 2026,
-            "scoringPeriodId": 13,
-            "statSourceId": 1,
-            "statSplitTypeId": 1,
-            "appliedTotal": 2.87246223
-          },
-          {
-            "seasonId": 2026,
-            "scoringPeriodId": 0,
-            "statSourceId": 0,
-            "statSplitTypeId": 0,
-            "appliedTotal": 2.9
-          },
-          {
-            "seasonId": 2026,
-            "scoringPeriodId": 0,
-            "statSourceId": 1,
-            "statSplitTypeId": 0,
-            "appliedTotal": 2.87245783
-          }
-        ]
-      }
-    },
-    {
-      "status": "FREEAGENT",
-      "onTeamId": 0,
-      "percentOwned": 0,
-      "percentStarted": 0,
-      "player": {
         "id": "2983509",
         "name": "Dare Ogunbowale",
         "position": "RB",
@@ -29512,14 +29512,14 @@
             "scoringPeriodId": 0,
             "statSourceId": 0,
             "statSplitTypeId": 0,
-            "appliedTotal": 15.8
+            "appliedTotal": 17.9
           },
           {
             "seasonId": 2026,
             "scoringPeriodId": 13,
             "statSourceId": 0,
             "statSplitTypeId": 1,
-            "appliedTotal": 0
+            "appliedTotal": 2.1
           },
           {
             "seasonId": 2026,
@@ -31215,14 +31215,14 @@
             "scoringPeriodId": 0,
             "statSourceId": 0,
             "statSplitTypeId": 0,
-            "appliedTotal": 5
+            "appliedTotal": 6.5
           },
           {
             "seasonId": 2026,
             "scoringPeriodId": 13,
             "statSourceId": 0,
             "statSplitTypeId": 1,
-            "appliedTotal": 0
+            "appliedTotal": 1.5
           },
           {
             "seasonId": 2026,
@@ -31298,14 +31298,14 @@
             "scoringPeriodId": 0,
             "statSourceId": 0,
             "statSplitTypeId": 0,
-            "appliedTotal": 10.4
+            "appliedTotal": 12.4
           },
           {
             "seasonId": 2026,
             "scoringPeriodId": 13,
             "statSourceId": 0,
             "statSplitTypeId": 1,
-            "appliedTotal": 1.1
+            "appliedTotal": 3.1
           },
           {
             "seasonId": 2026,
@@ -33942,7 +33942,7 @@
             "scoringPeriodId": 0,
             "statSourceId": 0,
             "statSplitTypeId": 0,
-            "appliedTotal": 0
+            "appliedTotal": 1.3
           },
           {
             "seasonId": 2026,
@@ -33956,7 +33956,7 @@
             "scoringPeriodId": 13,
             "statSourceId": 0,
             "statSplitTypeId": 1,
-            "appliedTotal": 0
+            "appliedTotal": 1.3
           }
         ]
       }
@@ -34874,7 +34874,7 @@
         "name": "Beaux Collins",
         "position": "WR",
         "proTeamId": 1,
-        "injuryStatus": "ACTIVE",
+        "injuryStatus": "QUESTIONABLE",
         "injured": false,
         "droppable": true,
         "stats": [
@@ -35233,8 +35233,8 @@
         "name": "Cole Payton",
         "position": "QB",
         "proTeamId": 21,
-        "injuryStatus": "ACTIVE",
-        "injured": false,
+        "injuryStatus": "OUT",
+        "injured": true,
         "droppable": true,
         "stats": [
           {
