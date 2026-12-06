@@ -1,7 +1,7 @@
 {
   "feedVersion": 3,
   "purpose": "Read-only sanitized Charros league state for fantasy-football analysis",
-  "generatedAt": "2026-12-06T18:41:19.899Z",
+  "generatedAt": "2026-12-06T18:41:36.766Z",
   "fingerprint": "fecbdc5b",
   "leagueId": 1780066782,
   "seasonId": 2026,
@@ -10807,7 +10807,7 @@
         "teamId": 4,
         "totalPoints": 0,
         "totalPointsLive": 49.6,
-        "totalProjectedPointsLive": 117.01499423
+        "totalProjectedPointsLive": 116.96539117
       },
       "away": {
         "teamId": 1,
@@ -10843,13 +10843,13 @@
         "teamId": 6,
         "totalPoints": 0,
         "totalPointsLive": 18,
-        "totalProjectedPointsLive": 122.09439447
+        "totalProjectedPointsLive": 122.00147765
       },
       "away": {
         "teamId": 10,
         "totalPoints": 0,
         "totalPointsLive": 20,
-        "totalProjectedPointsLive": 137.74038505
+        "totalProjectedPointsLive": 137.62139301
       }
     },
     {
@@ -10861,7 +10861,7 @@
         "teamId": 5,
         "totalPoints": 0,
         "totalPointsLive": 2.2,
-        "totalProjectedPointsLive": 109.78110112
+        "totalProjectedPointsLive": 109.64097084
       },
       "away": {
         "teamId": 7,
