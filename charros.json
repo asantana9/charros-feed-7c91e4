@@ -1,7 +1,7 @@
 {
   "feedVersion": 3,
   "purpose": "Read-only sanitized Charros league state for fantasy-football analysis",
-  "generatedAt": "2026-12-06T18:20:07.371Z",
+  "generatedAt": "2026-12-06T18:20:14.871Z",
   "fingerprint": "76eb6384",
   "leagueId": 1780066782,
   "seasonId": 2026,
@@ -10789,13 +10789,13 @@
         "teamId": 3,
         "totalPoints": 0,
         "totalPointsLive": 0,
-        "totalProjectedPointsLive": 117.73401117
+        "totalProjectedPointsLive": 117.71019477
       },
       "away": {
         "teamId": 9,
         "totalPoints": 0,
         "totalPointsLive": 3,
-        "totalProjectedPointsLive": 109.93096467
+        "totalProjectedPointsLive": 109.89102013
       }
     },
     {
@@ -10807,13 +10807,13 @@
         "teamId": 4,
         "totalPoints": 0,
         "totalPointsLive": 49.18,
-        "totalProjectedPointsLive": 122.45735846
+        "totalProjectedPointsLive": 122.46734699
       },
       "away": {
         "teamId": 1,
         "totalPoints": 0,
         "totalPointsLive": 21.6,
-        "totalProjectedPointsLive": 92.66621392
+        "totalProjectedPointsLive": 92.64410913
       }
     },
     {
@@ -10831,7 +10831,7 @@
         "teamId": 2,
         "totalPoints": 0,
         "totalPointsLive": 16.34,
-        "totalProjectedPointsLive": 136.62626388
+        "totalProjectedPointsLive": 136.46769198
       }
     },
     {
@@ -10849,7 +10849,7 @@
         "teamId": 10,
         "totalPoints": 0,
         "totalPointsLive": 12.4,
-        "totalProjectedPointsLive": 140.20593346
+        "totalProjectedPointsLive": 140.1809704
       }
     },
     {
@@ -10867,7 +10867,7 @@
         "teamId": 7,
         "totalPoints": 0,
         "totalPointsLive": 32.1,
-        "totalProjectedPointsLive": 95.21862541
+        "totalProjectedPointsLive": 95.22846948
       }
     }
   ],
@@ -13697,14 +13697,14 @@
             "scoringPeriodId": 0,
             "statSourceId": 0,
             "statSplitTypeId": 0,
-            "appliedTotal": 83
+            "appliedTotal": 87
           },
           {
             "seasonId": 2026,
             "scoringPeriodId": 13,
             "statSourceId": 0,
             "statSplitTypeId": 1,
-            "appliedTotal": 0
+            "appliedTotal": 4
           },
           {
             "seasonId": 2026,
@@ -21843,14 +21843,14 @@
             "scoringPeriodId": 0,
             "statSourceId": 0,
             "statSplitTypeId": 0,
-            "appliedTotal": -2
+            "appliedTotal": 0
           },
           {
             "seasonId": 2026,
             "scoringPeriodId": 13,
             "statSourceId": 0,
             "statSplitTypeId": 1,
-            "appliedTotal": -2
+            "appliedTotal": 0
           },
           {
             "seasonId": 2026,
