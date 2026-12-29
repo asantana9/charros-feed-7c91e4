@@ -1,8 +1,8 @@
 {
   "feedVersion": 3,
   "purpose": "Read-only sanitized Charros league state for fantasy-football analysis",
-  "generatedAt": "2026-12-29T21:26:20.101Z",
-  "fingerprint": "cf51a013",
+  "generatedAt": "2026-12-29T21:30:22.527Z",
+  "fingerprint": "4e84d325",
   "leagueId": 1780066782,
   "seasonId": 2026,
   "selfTeamId": 3,
@@ -13507,51 +13507,6 @@
       "percentOwned": 0,
       "percentStarted": 0,
       "player": {
-        "id": "-16024",
-        "name": "Chargers D/ST",
-        "position": "D/ST",
-        "proTeamId": 24,
-        "injuryStatus": "ACTIVE",
-        "injured": false,
-        "droppable": true,
-        "stats": [
-          {
-            "seasonId": 2026,
-            "scoringPeriodId": 0,
-            "statSourceId": 0,
-            "statSplitTypeId": 0,
-            "appliedTotal": 69
-          },
-          {
-            "seasonId": 2026,
-            "scoringPeriodId": 17,
-            "statSourceId": 1,
-            "statSplitTypeId": 1,
-            "appliedTotal": 3.72613857
-          },
-          {
-            "seasonId": 2026,
-            "scoringPeriodId": 0,
-            "statSourceId": 1,
-            "statSplitTypeId": 2,
-            "appliedTotal": 83.97086047
-          },
-          {
-            "seasonId": 2026,
-            "scoringPeriodId": 0,
-            "statSourceId": 1,
-            "statSplitTypeId": 0,
-            "appliedTotal": 7.68963036
-          }
-        ]
-      }
-    },
-    {
-      "status": "WAIVERS",
-      "onTeamId": 0,
-      "percentOwned": 0,
-      "percentStarted": 0,
-      "player": {
         "id": "3150744",
         "name": "Chase McLaughlin",
         "position": "K",
@@ -13587,6 +13542,51 @@
             "statSourceId": 1,
             "statSplitTypeId": 0,
             "appliedTotal": 17.17972408
+          }
+        ]
+      }
+    },
+    {
+      "status": "WAIVERS",
+      "onTeamId": 0,
+      "percentOwned": 0,
+      "percentStarted": 0,
+      "player": {
+        "id": "-16024",
+        "name": "Chargers D/ST",
+        "position": "D/ST",
+        "proTeamId": 24,
+        "injuryStatus": "ACTIVE",
+        "injured": false,
+        "droppable": true,
+        "stats": [
+          {
+            "seasonId": 2026,
+            "scoringPeriodId": 0,
+            "statSourceId": 0,
+            "statSplitTypeId": 0,
+            "appliedTotal": 69
+          },
+          {
+            "seasonId": 2026,
+            "scoringPeriodId": 17,
+            "statSourceId": 1,
+            "statSplitTypeId": 1,
+            "appliedTotal": 3.72613857
+          },
+          {
+            "seasonId": 2026,
+            "scoringPeriodId": 0,
+            "statSourceId": 1,
+            "statSplitTypeId": 2,
+            "appliedTotal": 83.97086047
+          },
+          {
+            "seasonId": 2026,
+            "scoringPeriodId": 0,
+            "statSourceId": 1,
+            "statSplitTypeId": 0,
+            "appliedTotal": 7.68963036
           }
         ]
       }
