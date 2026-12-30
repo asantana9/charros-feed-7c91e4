@@ -1,8 +1,8 @@
 {
   "feedVersion": 3,
   "purpose": "Read-only sanitized Charros league state for fantasy-football analysis",
-  "generatedAt": "2026-12-29T21:37:27.111Z",
-  "fingerprint": "3fc72ed2",
+  "generatedAt": "2026-12-30T04:14:58.280Z",
+  "fingerprint": "569d96aa",
   "leagueId": 1780066782,
   "seasonId": 2026,
   "selfTeamId": 3,
@@ -391,7 +391,7 @@
                 "scoringPeriodId": 17,
                 "statSourceId": 1,
                 "statSplitTypeId": 1,
-                "appliedTotal": 13.04785386
+                "appliedTotal": 13.04614261
               },
               {
                 "seasonId": 2026,
@@ -419,7 +419,7 @@
                 "scoringPeriodId": 0,
                 "statSourceId": 1,
                 "statSplitTypeId": 0,
-                "appliedTotal": 26.22581202
+                "appliedTotal": 26.22410669
               }
             ]
           }
@@ -509,7 +509,7 @@
                 "scoringPeriodId": 17,
                 "statSourceId": 1,
                 "statSplitTypeId": 1,
-                "appliedTotal": 12.22565062
+                "appliedTotal": 12.22565152
               },
               {
                 "seasonId": 2026,
@@ -596,7 +596,7 @@
                 "scoringPeriodId": 0,
                 "statSourceId": 1,
                 "statSplitTypeId": 0,
-                "appliedTotal": 20.01079469
+                "appliedTotal": 20.01315486
               }
             ]
           }
@@ -745,7 +745,7 @@
                 "scoringPeriodId": 17,
                 "statSourceId": 1,
                 "statSplitTypeId": 1,
-                "appliedTotal": 8.99252244
+                "appliedTotal": 8.99344503
               },
               {
                 "seasonId": 2026,
@@ -773,7 +773,7 @@
                 "scoringPeriodId": 0,
                 "statSourceId": 1,
                 "statSplitTypeId": 0,
-                "appliedTotal": 18.03734449
+                "appliedTotal": 18.03826708
               }
             ]
           }
@@ -804,7 +804,7 @@
                 "scoringPeriodId": 17,
                 "statSourceId": 1,
                 "statSplitTypeId": 1,
-                "appliedTotal": 7.62236963
+                "appliedTotal": 7.62671914
               },
               {
                 "seasonId": 2026,
@@ -832,7 +832,7 @@
                 "scoringPeriodId": 0,
                 "statSourceId": 1,
                 "statSplitTypeId": 0,
-                "appliedTotal": 15.59643833
+                "appliedTotal": 15.60079384
               }
             ]
           }
@@ -922,7 +922,7 @@
                 "scoringPeriodId": 17,
                 "statSourceId": 1,
                 "statSplitTypeId": 1,
-                "appliedTotal": 10.26469984
+                "appliedTotal": 10.26469737
               },
               {
                 "seasonId": 2026,
@@ -981,7 +981,7 @@
                 "scoringPeriodId": 17,
                 "statSourceId": 1,
                 "statSplitTypeId": 1,
-                "appliedTotal": 9.61243595
+                "appliedTotal": 9.61236512
               },
               {
                 "seasonId": 2026,
@@ -1009,7 +1009,7 @@
                 "scoringPeriodId": 0,
                 "statSourceId": 1,
                 "statSplitTypeId": 0,
-                "appliedTotal": 17.53499655
+                "appliedTotal": 17.53385483
               }
             ]
           }
@@ -1099,7 +1099,7 @@
                 "scoringPeriodId": 17,
                 "statSourceId": 1,
                 "statSplitTypeId": 1,
-                "appliedTotal": 7.63860495
+                "appliedTotal": 7.63860023
               },
               {
                 "seasonId": 2026,
@@ -1127,7 +1127,7 @@
                 "scoringPeriodId": 0,
                 "statSourceId": 1,
                 "statSplitTypeId": 0,
-                "appliedTotal": 14.4691475
+                "appliedTotal": 14.46751893
               }
             ]
           }
@@ -1158,7 +1158,7 @@
                 "scoringPeriodId": 17,
                 "statSourceId": 1,
                 "statSplitTypeId": 1,
-                "appliedTotal": 4.12961476
+                "appliedTotal": 4.12961178
               },
               {
                 "seasonId": 2026,
@@ -1361,7 +1361,7 @@
                 "scoringPeriodId": 17,
                 "statSourceId": 1,
                 "statSplitTypeId": 1,
-                "appliedTotal": 18.15271545
+                "appliedTotal": 18.15269402
               },
               {
                 "seasonId": 2026,
@@ -1389,7 +1389,7 @@
                 "scoringPeriodId": 0,
                 "statSourceId": 1,
                 "statSplitTypeId": 0,
-                "appliedTotal": 35.30320345
+                "appliedTotal": 35.30312148
               }
             ]
           }
@@ -1448,7 +1448,7 @@
                 "scoringPeriodId": 0,
                 "statSourceId": 1,
                 "statSplitTypeId": 0,
-                "appliedTotal": 24.61403005
+                "appliedTotal": 24.61408296
               }
             ]
           }
@@ -1479,7 +1479,7 @@
                 "scoringPeriodId": 17,
                 "statSourceId": 1,
                 "statSplitTypeId": 1,
-                "appliedTotal": 16.75070702
+                "appliedTotal": 17.46208783
               },
               {
                 "seasonId": 2026,
@@ -1507,7 +1507,7 @@
                 "scoringPeriodId": 0,
                 "statSourceId": 1,
                 "statSplitTypeId": 0,
-                "appliedTotal": 30.66185628
+                "appliedTotal": 31.99736443
               }
             ]
           }
@@ -1715,7 +1715,7 @@
                 "scoringPeriodId": 17,
                 "statSourceId": 1,
                 "statSplitTypeId": 1,
-                "appliedTotal": 7.74007819
+                "appliedTotal": 8.18578281
               },
               {
                 "seasonId": 2026,
@@ -1743,7 +1743,7 @@
                 "scoringPeriodId": 0,
                 "statSourceId": 1,
                 "statSplitTypeId": 0,
-                "appliedTotal": 15.79415056
+                "appliedTotal": 16.704801
               }
             ]
           }
@@ -1774,7 +1774,7 @@
                 "scoringPeriodId": 17,
                 "statSourceId": 1,
                 "statSplitTypeId": 1,
-                "appliedTotal": 14.8991049
+                "appliedTotal": 14.89611277
               },
               {
                 "seasonId": 2026,
@@ -1802,7 +1802,7 @@
                 "scoringPeriodId": 0,
                 "statSourceId": 1,
                 "statSplitTypeId": 0,
-                "appliedTotal": 30.86955352
+                "appliedTotal": 30.86656219
               }
             ]
           }
@@ -1833,7 +1833,7 @@
                 "scoringPeriodId": 17,
                 "statSourceId": 1,
                 "statSplitTypeId": 1,
-                "appliedTotal": 16.84763403
+                "appliedTotal": 16.84579469
               },
               {
                 "seasonId": 2026,
@@ -1861,7 +1861,7 @@
                 "scoringPeriodId": 0,
                 "statSourceId": 1,
                 "statSplitTypeId": 0,
-                "appliedTotal": 35.11541121
+                "appliedTotal": 35.11357784
               }
             ]
           }
@@ -1979,7 +1979,7 @@
                 "scoringPeriodId": 0,
                 "statSourceId": 1,
                 "statSplitTypeId": 0,
-                "appliedTotal": 16.96247849
+                "appliedTotal": 16.96344176
               }
             ]
           }
@@ -2069,7 +2069,7 @@
                 "scoringPeriodId": 17,
                 "statSourceId": 1,
                 "statSplitTypeId": 1,
-                "appliedTotal": 13.78405124
+                "appliedTotal": 13.7840363
               },
               {
                 "seasonId": 2026,
@@ -2097,7 +2097,7 @@
                 "scoringPeriodId": 0,
                 "statSourceId": 1,
                 "statSplitTypeId": 0,
-                "appliedTotal": 28.00726532
+                "appliedTotal": 28.01304599
               }
             ]
           }
@@ -2331,7 +2331,7 @@
                 "scoringPeriodId": 17,
                 "statSourceId": 1,
                 "statSplitTypeId": 1,
-                "appliedTotal": 21.40456367
+                "appliedTotal": 21.40456432
               },
               {
                 "seasonId": 2026,
@@ -2390,7 +2390,7 @@
                 "scoringPeriodId": 17,
                 "statSourceId": 1,
                 "statSplitTypeId": 1,
-                "appliedTotal": 12.62655063
+                "appliedTotal": 12.62664846
               },
               {
                 "seasonId": 2026,
@@ -2418,7 +2418,7 @@
                 "scoringPeriodId": 0,
                 "statSourceId": 1,
                 "statSplitTypeId": 0,
-                "appliedTotal": 22.65108191
+                "appliedTotal": 22.65125343
               }
             ]
           }
@@ -2567,7 +2567,7 @@
                 "scoringPeriodId": 17,
                 "statSourceId": 1,
                 "statSplitTypeId": 1,
-                "appliedTotal": 9.85166576
+                "appliedTotal": 9.85170554
               },
               {
                 "seasonId": 2026,
@@ -2772,7 +2772,7 @@
                 "scoringPeriodId": 0,
                 "statSourceId": 1,
                 "statSplitTypeId": 0,
-                "appliedTotal": 34.5139766
+                "appliedTotal": 34.51398347
               }
             ]
           }
@@ -2890,7 +2890,7 @@
                 "scoringPeriodId": 0,
                 "statSourceId": 1,
                 "statSplitTypeId": 0,
-                "appliedTotal": 25.78886173
+                "appliedTotal": 25.79114345
               }
             ]
           }
@@ -3008,7 +3008,7 @@
                 "scoringPeriodId": 0,
                 "statSourceId": 1,
                 "statSplitTypeId": 0,
-                "appliedTotal": 27.78130218
+                "appliedTotal": 27.78132767
               }
             ]
           }
@@ -3067,7 +3067,7 @@
                 "scoringPeriodId": 0,
                 "statSourceId": 1,
                 "statSplitTypeId": 0,
-                "appliedTotal": 28.09389949
+                "appliedTotal": 28.10173068
               }
             ]
           }
@@ -3216,7 +3216,7 @@
                 "scoringPeriodId": 17,
                 "statSourceId": 1,
                 "statSplitTypeId": 1,
-                "appliedTotal": 8.25724265
+                "appliedTotal": 8.25727878
               },
               {
                 "seasonId": 2026,
@@ -3360,7 +3360,7 @@
                 "scoringPeriodId": 17,
                 "statSourceId": 1,
                 "statSplitTypeId": 1,
-                "appliedTotal": 21.22699787
+                "appliedTotal": 21.23117526
               },
               {
                 "seasonId": 2026,
@@ -3388,7 +3388,7 @@
                 "scoringPeriodId": 0,
                 "statSourceId": 1,
                 "statSplitTypeId": 0,
-                "appliedTotal": 44.90352888
+                "appliedTotal": 44.90770626
               }
             ]
           }
@@ -3419,7 +3419,7 @@
                 "scoringPeriodId": 17,
                 "statSourceId": 1,
                 "statSplitTypeId": 1,
-                "appliedTotal": 13.46979742
+                "appliedTotal": 13.47117886
               },
               {
                 "seasonId": 2026,
@@ -3447,7 +3447,7 @@
                 "scoringPeriodId": 0,
                 "statSourceId": 1,
                 "statSplitTypeId": 0,
-                "appliedTotal": 27.01874483
+                "appliedTotal": 27.02012627
               }
             ]
           }
@@ -3596,7 +3596,7 @@
                 "scoringPeriodId": 17,
                 "statSourceId": 1,
                 "statSplitTypeId": 1,
-                "appliedTotal": 18.09918782
+                "appliedTotal": 18.09918145
               },
               {
                 "seasonId": 2026,
@@ -3624,7 +3624,7 @@
                 "scoringPeriodId": 0,
                 "statSourceId": 1,
                 "statSplitTypeId": 0,
-                "appliedTotal": 34.18127047
+                "appliedTotal": 34.1812735
               }
             ]
           }
@@ -3655,7 +3655,7 @@
                 "scoringPeriodId": 17,
                 "statSourceId": 1,
                 "statSplitTypeId": 1,
-                "appliedTotal": 10.58573656
+                "appliedTotal": 10.59210894
               },
               {
                 "seasonId": 2026,
@@ -3683,7 +3683,7 @@
                 "scoringPeriodId": 0,
                 "statSourceId": 1,
                 "statSplitTypeId": 0,
-                "appliedTotal": 21.58726606
+                "appliedTotal": 21.59363232
               }
             ]
           }
@@ -3714,7 +3714,7 @@
                 "scoringPeriodId": 17,
                 "statSourceId": 1,
                 "statSplitTypeId": 1,
-                "appliedTotal": 12.59453507
+                "appliedTotal": 12.59458587
               },
               {
                 "seasonId": 2026,
@@ -3742,7 +3742,7 @@
                 "scoringPeriodId": 0,
                 "statSourceId": 1,
                 "statSplitTypeId": 0,
-                "appliedTotal": 23.22255053
+                "appliedTotal": 23.22262999
               }
             ]
           }
@@ -3773,7 +3773,7 @@
                 "scoringPeriodId": 17,
                 "statSourceId": 1,
                 "statSplitTypeId": 1,
-                "appliedTotal": 20.48782591
+                "appliedTotal": 20.47606958
               },
               {
                 "seasonId": 2026,
@@ -3801,7 +3801,7 @@
                 "scoringPeriodId": 0,
                 "statSourceId": 1,
                 "statSplitTypeId": 0,
-                "appliedTotal": 39.63755099
+                "appliedTotal": 39.62578715
               }
             ]
           }
@@ -3832,7 +3832,7 @@
                 "scoringPeriodId": 17,
                 "statSourceId": 1,
                 "statSplitTypeId": 1,
-                "appliedTotal": 18.67014597
+                "appliedTotal": 18.67014684
               },
               {
                 "seasonId": 2026,
@@ -4009,7 +4009,7 @@
                 "scoringPeriodId": 17,
                 "statSourceId": 1,
                 "statSplitTypeId": 1,
-                "appliedTotal": 11.1131283
+                "appliedTotal": 11.11313195
               },
               {
                 "seasonId": 2026,
@@ -4068,7 +4068,7 @@
                 "scoringPeriodId": 17,
                 "statSourceId": 1,
                 "statSplitTypeId": 1,
-                "appliedTotal": 10.52874585
+                "appliedTotal": 10.52879934
               },
               {
                 "seasonId": 2026,
@@ -4127,7 +4127,7 @@
                 "scoringPeriodId": 17,
                 "statSourceId": 1,
                 "statSplitTypeId": 1,
-                "appliedTotal": 10.29390375
+                "appliedTotal": 10.29385005
               },
               {
                 "seasonId": 2026,
@@ -4207,7 +4207,7 @@
                 "scoringPeriodId": 0,
                 "statSourceId": 1,
                 "statSplitTypeId": 0,
-                "appliedTotal": 29.22222751
+                "appliedTotal": 29.22831787
               }
             ]
           }
@@ -4238,7 +4238,7 @@
                 "scoringPeriodId": 17,
                 "statSourceId": 1,
                 "statSplitTypeId": 1,
-                "appliedTotal": 4.86268615
+                "appliedTotal": 4.88559495
               },
               {
                 "seasonId": 2026,
@@ -4266,7 +4266,7 @@
                 "scoringPeriodId": 0,
                 "statSourceId": 1,
                 "statSplitTypeId": 0,
-                "appliedTotal": 11.67669899
+                "appliedTotal": 11.69960779
               }
             ]
           }
@@ -4323,7 +4323,7 @@
                 "scoringPeriodId": 17,
                 "statSourceId": 1,
                 "statSplitTypeId": 1,
-                "appliedTotal": 14.72305258
+                "appliedTotal": 14.72304965
               },
               {
                 "seasonId": 2026,
@@ -4351,7 +4351,7 @@
                 "scoringPeriodId": 0,
                 "statSourceId": 1,
                 "statSplitTypeId": 0,
-                "appliedTotal": 28.32325442
+                "appliedTotal": 28.32460755
               }
             ]
           }
@@ -4469,7 +4469,7 @@
                 "scoringPeriodId": 0,
                 "statSourceId": 1,
                 "statSplitTypeId": 0,
-                "appliedTotal": 23.51463134
+                "appliedTotal": 23.51462938
               }
             ]
           }
@@ -4500,7 +4500,7 @@
                 "scoringPeriodId": 17,
                 "statSourceId": 1,
                 "statSplitTypeId": 1,
-                "appliedTotal": 15.01450285
+                "appliedTotal": 15.01436834
               },
               {
                 "seasonId": 2026,
@@ -4528,7 +4528,7 @@
                 "scoringPeriodId": 0,
                 "statSourceId": 1,
                 "statSplitTypeId": 0,
-                "appliedTotal": 28.18567357
+                "appliedTotal": 28.18540208
               }
             ]
           }
@@ -4618,7 +4618,7 @@
                 "scoringPeriodId": 17,
                 "statSourceId": 1,
                 "statSplitTypeId": 1,
-                "appliedTotal": 15.96563006
+                "appliedTotal": 15.96562014
               },
               {
                 "seasonId": 2026,
@@ -4661,7 +4661,7 @@
             "name": "Stefon Diggs",
             "position": "WR",
             "proTeamId": 28,
-            "injuryStatus": "ACTIVE",
+            "injuryStatus": "QUESTIONABLE",
             "injured": false,
             "droppable": true,
             "stats": [
@@ -4677,7 +4677,7 @@
                 "scoringPeriodId": 17,
                 "statSourceId": 1,
                 "statSplitTypeId": 1,
-                "appliedTotal": 9.14768227
+                "appliedTotal": 9.14978879
               },
               {
                 "seasonId": 2026,
@@ -4705,7 +4705,7 @@
                 "scoringPeriodId": 0,
                 "statSourceId": 1,
                 "statSplitTypeId": 0,
-                "appliedTotal": 20.53633653
+                "appliedTotal": 20.53844305
               }
             ]
           }
@@ -4854,7 +4854,7 @@
                 "scoringPeriodId": 17,
                 "statSourceId": 1,
                 "statSplitTypeId": 1,
-                "appliedTotal": 6.63989268
+                "appliedTotal": 6.63883566
               },
               {
                 "seasonId": 2026,
@@ -4882,7 +4882,7 @@
                 "scoringPeriodId": 0,
                 "statSourceId": 1,
                 "statSplitTypeId": 0,
-                "appliedTotal": 12.93015044
+                "appliedTotal": 12.92909342
               }
             ]
           }
@@ -4941,7 +4941,7 @@
                 "scoringPeriodId": 0,
                 "statSourceId": 1,
                 "statSplitTypeId": 0,
-                "appliedTotal": 14.1285768
+                "appliedTotal": 14.1285724
               }
             ]
           }
@@ -5170,7 +5170,7 @@
                 "scoringPeriodId": 0,
                 "statSourceId": 1,
                 "statSplitTypeId": 0,
-                "appliedTotal": 7.69469148
+                "appliedTotal": 7.69474405
               }
             ]
           }
@@ -5201,7 +5201,7 @@
                 "scoringPeriodId": 17,
                 "statSourceId": 1,
                 "statSplitTypeId": 1,
-                "appliedTotal": 9.57616763
+                "appliedTotal": 9.57672805
               },
               {
                 "seasonId": 2026,
@@ -5229,7 +5229,7 @@
                 "scoringPeriodId": 0,
                 "statSourceId": 1,
                 "statSplitTypeId": 0,
-                "appliedTotal": 25.65840005
+                "appliedTotal": 25.65896047
               }
             ]
           }
@@ -5397,7 +5397,7 @@
                 "scoringPeriodId": 17,
                 "statSourceId": 1,
                 "statSplitTypeId": 1,
-                "appliedTotal": 17.07341751
+                "appliedTotal": 17.07374561
               },
               {
                 "seasonId": 2026,
@@ -5425,7 +5425,7 @@
                 "scoringPeriodId": 0,
                 "statSourceId": 1,
                 "statSplitTypeId": 0,
-                "appliedTotal": 33.73644363
+                "appliedTotal": 33.73677111
               }
             ]
           }
@@ -5456,7 +5456,7 @@
                 "scoringPeriodId": 17,
                 "statSourceId": 1,
                 "statSplitTypeId": 1,
-                "appliedTotal": 12.41647152
+                "appliedTotal": 12.41647236
               },
               {
                 "seasonId": 2026,
@@ -5543,7 +5543,7 @@
                 "scoringPeriodId": 0,
                 "statSourceId": 1,
                 "statSplitTypeId": 0,
-                "appliedTotal": 26.09709561
+                "appliedTotal": 26.09708743
               }
             ]
           }
@@ -5692,7 +5692,7 @@
                 "scoringPeriodId": 17,
                 "statSourceId": 1,
                 "statSplitTypeId": 1,
-                "appliedTotal": 16.04830198
+                "appliedTotal": 16.0596571
               },
               {
                 "seasonId": 2026,
@@ -5720,7 +5720,7 @@
                 "scoringPeriodId": 0,
                 "statSourceId": 1,
                 "statSplitTypeId": 0,
-                "appliedTotal": 32.94740867
+                "appliedTotal": 32.95876379
               }
             ]
           }
@@ -5810,7 +5810,7 @@
                 "scoringPeriodId": 17,
                 "statSourceId": 1,
                 "statSplitTypeId": 1,
-                "appliedTotal": 16.37147598
+                "appliedTotal": 16.37148482
               },
               {
                 "seasonId": 2026,
@@ -5869,7 +5869,7 @@
                 "scoringPeriodId": 17,
                 "statSourceId": 1,
                 "statSplitTypeId": 1,
-                "appliedTotal": 6.29135348
+                "appliedTotal": 6.29132044
               },
               {
                 "seasonId": 2026,
@@ -5897,7 +5897,7 @@
                 "scoringPeriodId": 0,
                 "statSourceId": 1,
                 "statSplitTypeId": 0,
-                "appliedTotal": 12.18916649
+                "appliedTotal": 12.18914877
               }
             ]
           }
@@ -5912,8 +5912,8 @@
             "name": "Michael Mayer",
             "position": "TE",
             "proTeamId": 13,
-            "injuryStatus": "QUESTIONABLE",
-            "injured": false,
+            "injuryStatus": "INJURY_RESERVE",
+            "injured": true,
             "droppable": true,
             "stats": [
               {
@@ -5928,7 +5928,7 @@
                 "scoringPeriodId": 17,
                 "statSourceId": 1,
                 "statSplitTypeId": 1,
-                "appliedTotal": 8.34101485
+                "appliedTotal": 0
               },
               {
                 "seasonId": 2026,
@@ -5949,14 +5949,14 @@
                 "scoringPeriodId": 0,
                 "statSourceId": 1,
                 "statSplitTypeId": 2,
-                "appliedTotal": 96.64930248
+                "appliedTotal": 0
               },
               {
                 "seasonId": 2026,
                 "scoringPeriodId": 0,
                 "statSourceId": 1,
                 "statSplitTypeId": 0,
-                "appliedTotal": 15.19413099
+                "appliedTotal": 0
               }
             ]
           }
@@ -5987,7 +5987,7 @@
                 "scoringPeriodId": 17,
                 "statSourceId": 1,
                 "statSplitTypeId": 1,
-                "appliedTotal": 19.24994063
+                "appliedTotal": 19.24992673
               },
               {
                 "seasonId": 2026,
@@ -6282,7 +6282,7 @@
                 "scoringPeriodId": 17,
                 "statSourceId": 1,
                 "statSplitTypeId": 1,
-                "appliedTotal": 12.2428862
+                "appliedTotal": 12.24278794
               },
               {
                 "seasonId": 2026,
@@ -6426,7 +6426,7 @@
                 "scoringPeriodId": 17,
                 "statSourceId": 1,
                 "statSplitTypeId": 1,
-                "appliedTotal": 11.03655061
+                "appliedTotal": 11.03655395
               },
               {
                 "seasonId": 2026,
@@ -6485,7 +6485,7 @@
                 "scoringPeriodId": 17,
                 "statSourceId": 1,
                 "statSplitTypeId": 1,
-                "appliedTotal": 13.87079732
+                "appliedTotal": 13.87898975
               },
               {
                 "seasonId": 2026,
@@ -6513,7 +6513,7 @@
                 "scoringPeriodId": 0,
                 "statSourceId": 1,
                 "statSplitTypeId": 0,
-                "appliedTotal": 28.19979346
+                "appliedTotal": 28.20798588
               }
             ]
           }
@@ -6690,7 +6690,7 @@
                 "scoringPeriodId": 0,
                 "statSourceId": 1,
                 "statSplitTypeId": 0,
-                "appliedTotal": 43.82328982
+                "appliedTotal": 43.82319399
               }
             ]
           }
@@ -6721,7 +6721,7 @@
                 "scoringPeriodId": 17,
                 "statSourceId": 1,
                 "statSplitTypeId": 1,
-                "appliedTotal": 16.82300354
+                "appliedTotal": 16.83070564
               },
               {
                 "seasonId": 2026,
@@ -6749,7 +6749,7 @@
                 "scoringPeriodId": 0,
                 "statSourceId": 1,
                 "statSplitTypeId": 0,
-                "appliedTotal": 35.68120878
+                "appliedTotal": 35.68891089
               }
             ]
           }
@@ -6780,7 +6780,7 @@
                 "scoringPeriodId": 17,
                 "statSourceId": 1,
                 "statSplitTypeId": 1,
-                "appliedTotal": 15.2993037
+                "appliedTotal": 15.29807758
               },
               {
                 "seasonId": 2026,
@@ -6808,7 +6808,7 @@
                 "scoringPeriodId": 0,
                 "statSourceId": 1,
                 "statSplitTypeId": 0,
-                "appliedTotal": 30.85419974
+                "appliedTotal": 30.85297362
               }
             ]
           }
@@ -6926,7 +6926,7 @@
                 "scoringPeriodId": 0,
                 "statSourceId": 1,
                 "statSplitTypeId": 0,
-                "appliedTotal": 24.02934311
+                "appliedTotal": 24.02933448
               }
             ]
           }
@@ -7280,7 +7280,7 @@
                 "scoringPeriodId": 0,
                 "statSourceId": 1,
                 "statSplitTypeId": 0,
-                "appliedTotal": 15.6860908
+                "appliedTotal": 15.68698117
               }
             ]
           }
@@ -7483,7 +7483,7 @@
                 "scoringPeriodId": 0,
                 "statSourceId": 1,
                 "statSplitTypeId": 0,
-                "appliedTotal": 22.26390912
+                "appliedTotal": 22.26144389
               }
             ]
           }
@@ -7542,7 +7542,7 @@
                 "scoringPeriodId": 0,
                 "statSourceId": 1,
                 "statSplitTypeId": 0,
-                "appliedTotal": 14.85201976
+                "appliedTotal": 14.85200157
               }
             ]
           }
@@ -7632,7 +7632,7 @@
                 "scoringPeriodId": 17,
                 "statSourceId": 1,
                 "statSplitTypeId": 1,
-                "appliedTotal": 4.74863871
+                "appliedTotal": 4.75106345
               },
               {
                 "seasonId": 2026,
@@ -7660,7 +7660,7 @@
                 "scoringPeriodId": 0,
                 "statSourceId": 1,
                 "statSplitTypeId": 0,
-                "appliedTotal": 9.73879501
+                "appliedTotal": 9.74121825
               }
             ]
           }
@@ -7719,7 +7719,7 @@
                 "scoringPeriodId": 0,
                 "statSourceId": 1,
                 "statSplitTypeId": 0,
-                "appliedTotal": 24.85225708
+                "appliedTotal": 24.85100812
               }
             ]
           }
@@ -7750,7 +7750,7 @@
                 "scoringPeriodId": 17,
                 "statSourceId": 1,
                 "statSplitTypeId": 1,
-                "appliedTotal": 9.60238385
+                "appliedTotal": 9.60238319
               },
               {
                 "seasonId": 2026,
@@ -7778,7 +7778,7 @@
                 "scoringPeriodId": 0,
                 "statSourceId": 1,
                 "statSplitTypeId": 0,
-                "appliedTotal": 19.67422489
+                "appliedTotal": 19.67955983
               }
             ]
           }
@@ -7809,7 +7809,7 @@
                 "scoringPeriodId": 17,
                 "statSourceId": 1,
                 "statSplitTypeId": 1,
-                "appliedTotal": 14.43026607
+                "appliedTotal": 14.43164766
               },
               {
                 "seasonId": 2026,
@@ -7837,7 +7837,7 @@
                 "scoringPeriodId": 0,
                 "statSourceId": 1,
                 "statSplitTypeId": 0,
-                "appliedTotal": 28.93828653
+                "appliedTotal": 28.93966556
               }
             ]
           }
@@ -7927,7 +7927,7 @@
                 "scoringPeriodId": 17,
                 "statSourceId": 1,
                 "statSplitTypeId": 1,
-                "appliedTotal": 13.54941364
+                "appliedTotal": 13.54940962
               },
               {
                 "seasonId": 2026,
@@ -8045,7 +8045,7 @@
                 "scoringPeriodId": 17,
                 "statSourceId": 1,
                 "statSplitTypeId": 1,
-                "appliedTotal": 23.38577151
+                "appliedTotal": 23.38943983
               },
               {
                 "seasonId": 2026,
@@ -8073,7 +8073,7 @@
                 "scoringPeriodId": 0,
                 "statSourceId": 1,
                 "statSplitTypeId": 0,
-                "appliedTotal": 46.40730422
+                "appliedTotal": 46.41097254
               }
             ]
           }
@@ -8163,7 +8163,7 @@
                 "scoringPeriodId": 17,
                 "statSourceId": 1,
                 "statSplitTypeId": 1,
-                "appliedTotal": 7.74410583
+                "appliedTotal": 7.74410556
               },
               {
                 "seasonId": 2026,
@@ -8191,7 +8191,7 @@
                 "scoringPeriodId": 0,
                 "statSourceId": 1,
                 "statSplitTypeId": 0,
-                "appliedTotal": 14.84344846
+                "appliedTotal": 14.84338516
               }
             ]
           }
@@ -8425,7 +8425,7 @@
                 "scoringPeriodId": 17,
                 "statSourceId": 1,
                 "statSplitTypeId": 1,
-                "appliedTotal": 19.38761733
+                "appliedTotal": 19.44125144
               },
               {
                 "seasonId": 2026,
@@ -8453,7 +8453,7 @@
                 "scoringPeriodId": 0,
                 "statSourceId": 1,
                 "statSplitTypeId": 0,
-                "appliedTotal": 34.53974732
+                "appliedTotal": 34.65839566
               }
             ]
           }
@@ -8484,7 +8484,7 @@
                 "scoringPeriodId": 17,
                 "statSourceId": 1,
                 "statSplitTypeId": 1,
-                "appliedTotal": 14.98938545
+                "appliedTotal": 14.4817838
               },
               {
                 "seasonId": 2026,
@@ -8512,7 +8512,7 @@
                 "scoringPeriodId": 0,
                 "statSourceId": 1,
                 "statSplitTypeId": 0,
-                "appliedTotal": 30.52858033
+                "appliedTotal": 29.49492895
               }
             ]
           }
@@ -8543,7 +8543,7 @@
                 "scoringPeriodId": 17,
                 "statSourceId": 1,
                 "statSplitTypeId": 1,
-                "appliedTotal": 14.26766797
+                "appliedTotal": 14.26486127
               },
               {
                 "seasonId": 2026,
@@ -8571,7 +8571,7 @@
                 "scoringPeriodId": 0,
                 "statSourceId": 1,
                 "statSplitTypeId": 0,
-                "appliedTotal": 27.70377618
+                "appliedTotal": 27.70096949
               }
             ]
           }
@@ -8779,7 +8779,7 @@
                 "scoringPeriodId": 17,
                 "statSourceId": 1,
                 "statSplitTypeId": 1,
-                "appliedTotal": 21.20511642
+                "appliedTotal": 21.20505149
               },
               {
                 "seasonId": 2026,
@@ -8956,7 +8956,7 @@
                 "scoringPeriodId": 17,
                 "statSourceId": 1,
                 "statSplitTypeId": 1,
-                "appliedTotal": 9.93088454
+                "appliedTotal": 9.93089284
               },
               {
                 "seasonId": 2026,
@@ -8984,7 +8984,7 @@
                 "scoringPeriodId": 0,
                 "statSourceId": 1,
                 "statSplitTypeId": 0,
-                "appliedTotal": 21.50868801
+                "appliedTotal": 21.50868511
               }
             ]
           }
@@ -9015,7 +9015,7 @@
                 "scoringPeriodId": 17,
                 "statSourceId": 1,
                 "statSplitTypeId": 1,
-                "appliedTotal": 8.10353879
+                "appliedTotal": 8.10350959
               },
               {
                 "seasonId": 2026,
@@ -9043,7 +9043,7 @@
                 "scoringPeriodId": 0,
                 "statSourceId": 1,
                 "statSplitTypeId": 0,
-                "appliedTotal": 15.28079682
+                "appliedTotal": 15.27893553
               }
             ]
           }
@@ -9336,7 +9336,7 @@
                 "scoringPeriodId": 17,
                 "statSourceId": 1,
                 "statSplitTypeId": 1,
-                "appliedTotal": 20.95214009
+                "appliedTotal": 20.9479549
               },
               {
                 "seasonId": 2026,
@@ -9364,7 +9364,7 @@
                 "scoringPeriodId": 0,
                 "statSourceId": 1,
                 "statSplitTypeId": 0,
-                "appliedTotal": 40.72564927
+                "appliedTotal": 40.72146408
               }
             ]
           }
@@ -9541,7 +9541,7 @@
                 "scoringPeriodId": 0,
                 "statSourceId": 1,
                 "statSplitTypeId": 0,
-                "appliedTotal": 31.97737916
+                "appliedTotal": 31.97734692
               }
             ]
           }
@@ -9631,7 +9631,7 @@
                 "scoringPeriodId": 17,
                 "statSourceId": 1,
                 "statSplitTypeId": 1,
-                "appliedTotal": 13.14425541
+                "appliedTotal": 13.15069034
               },
               {
                 "seasonId": 2026,
@@ -9659,7 +9659,7 @@
                 "scoringPeriodId": 0,
                 "statSourceId": 1,
                 "statSplitTypeId": 0,
-                "appliedTotal": 33.56001905
+                "appliedTotal": 33.56645398
               }
             ]
           }
@@ -9690,7 +9690,7 @@
                 "scoringPeriodId": 17,
                 "statSourceId": 1,
                 "statSplitTypeId": 1,
-                "appliedTotal": 15.66575046
+                "appliedTotal": 15.66575795
               },
               {
                 "seasonId": 2026,
@@ -9718,7 +9718,7 @@
                 "scoringPeriodId": 0,
                 "statSourceId": 1,
                 "statSplitTypeId": 0,
-                "appliedTotal": 32.16375499
+                "appliedTotal": 32.16473388
               }
             ]
           }
@@ -9749,7 +9749,7 @@
                 "scoringPeriodId": 17,
                 "statSourceId": 1,
                 "statSplitTypeId": 1,
-                "appliedTotal": 15.25626123
+                "appliedTotal": 14.71357053
               },
               {
                 "seasonId": 2026,
@@ -9777,7 +9777,7 @@
                 "scoringPeriodId": 0,
                 "statSourceId": 1,
                 "statSplitTypeId": 0,
-                "appliedTotal": 30.92635758
+                "appliedTotal": 30.38370889
               }
             ]
           }
@@ -9808,7 +9808,7 @@
                 "scoringPeriodId": 17,
                 "statSourceId": 1,
                 "statSplitTypeId": 1,
-                "appliedTotal": 14.65289922
+                "appliedTotal": 14.64974772
               },
               {
                 "seasonId": 2026,
@@ -9836,7 +9836,7 @@
                 "scoringPeriodId": 0,
                 "statSourceId": 1,
                 "statSplitTypeId": 0,
-                "appliedTotal": 30.40400179
+                "appliedTotal": 30.40085028
               }
             ]
           }
@@ -9895,7 +9895,7 @@
                 "scoringPeriodId": 0,
                 "statSourceId": 1,
                 "statSplitTypeId": 0,
-                "appliedTotal": 20.87124613
+                "appliedTotal": 20.8712471
               }
             ]
           }
@@ -9926,7 +9926,7 @@
                 "scoringPeriodId": 17,
                 "statSourceId": 1,
                 "statSplitTypeId": 1,
-                "appliedTotal": 10.72422943
+                "appliedTotal": 10.72423967
               },
               {
                 "seasonId": 2026,
@@ -10044,7 +10044,7 @@
                 "scoringPeriodId": 17,
                 "statSourceId": 1,
                 "statSplitTypeId": 1,
-                "appliedTotal": 5.22689044
+                "appliedTotal": 5.22902708
               },
               {
                 "seasonId": 2026,
@@ -10072,7 +10072,7 @@
                 "scoringPeriodId": 0,
                 "statSourceId": 1,
                 "statSplitTypeId": 0,
-                "appliedTotal": 10.77208327
+                "appliedTotal": 10.77421991
               }
             ]
           }
@@ -10249,7 +10249,7 @@
                 "scoringPeriodId": 0,
                 "statSourceId": 1,
                 "statSplitTypeId": 0,
-                "appliedTotal": 2.67382171
+                "appliedTotal": 2.67383038
               }
             ]
           }
@@ -10267,13 +10267,13 @@
         "teamId": 9,
         "totalPoints": 0,
         "totalPointsLive": 0,
-        "totalProjectedPointsLive": 136.40385163
+        "totalProjectedPointsLive": 136.45461413
       },
       "away": {
         "teamId": 3,
         "totalPoints": 0,
         "totalPointsLive": 0,
-        "totalProjectedPointsLive": 122.2011575
+        "totalProjectedPointsLive": 122.20115816
       }
     },
     {
@@ -10285,13 +10285,13 @@
         "teamId": 6,
         "totalPoints": 0,
         "totalPointsLive": 0,
-        "totalProjectedPointsLive": 123.5599735
+        "totalProjectedPointsLive": 123.57163337
       },
       "away": {
         "teamId": 2,
         "totalPoints": 0,
         "totalPointsLive": 0,
-        "totalProjectedPointsLive": 129.85425132
+        "totalProjectedPointsLive": 130.56077922
       }
     },
     {
@@ -10303,13 +10303,13 @@
         "teamId": 10,
         "totalPoints": 0,
         "totalPointsLive": 0,
-        "totalProjectedPointsLive": 114.82415834
+        "totalProjectedPointsLive": 114.27413096
       },
       "away": {
         "teamId": 4,
         "totalPoints": 0,
         "totalPointsLive": 0,
-        "totalProjectedPointsLive": 122.00150889
+        "totalProjectedPointsLive": 121.99530589
       }
     },
     {
@@ -10321,13 +10321,13 @@
         "teamId": 5,
         "totalPoints": 0,
         "totalPointsLive": 0,
-        "totalProjectedPointsLive": 88.28505555
+        "totalProjectedPointsLive": 88.28758504
       },
       "away": {
         "teamId": 7,
         "totalPoints": 0,
         "totalPointsLive": 0,
-        "totalProjectedPointsLive": 112.55722727
+        "totalProjectedPointsLive": 112.57312514
       }
     },
     {
@@ -10339,13 +10339,13 @@
         "teamId": 1,
         "totalPoints": 0,
         "totalPointsLive": 0,
-        "totalProjectedPointsLive": 93.96040126
+        "totalProjectedPointsLive": 93.95868754
       },
       "away": {
         "teamId": 8,
         "totalPoints": 0,
         "totalPointsLive": 0,
-        "totalProjectedPointsLive": 96.33168051
+        "totalProjectedPointsLive": 96.33306184
       }
     }
   ],
@@ -11149,7 +11149,7 @@
             "scoringPeriodId": 17,
             "statSourceId": 1,
             "statSplitTypeId": 1,
-            "appliedTotal": 13.14771879
+            "appliedTotal": 13.1477149
           },
           {
             "seasonId": 2026,
@@ -11163,7 +11163,7 @@
             "scoringPeriodId": 0,
             "statSourceId": 1,
             "statSplitTypeId": 0,
-            "appliedTotal": 26.58265558
+            "appliedTotal": 26.58260079
           }
         ]
       }
@@ -11208,7 +11208,7 @@
             "scoringPeriodId": 0,
             "statSourceId": 1,
             "statSplitTypeId": 0,
-            "appliedTotal": 35.2360761
+            "appliedTotal": 35.24314421
           }
         ]
       }
@@ -11464,7 +11464,7 @@
             "scoringPeriodId": 17,
             "statSourceId": 1,
             "statSplitTypeId": 1,
-            "appliedTotal": 7.37587114
+            "appliedTotal": 7.3539345
           },
           {
             "seasonId": 2026,
@@ -11478,7 +11478,7 @@
             "scoringPeriodId": 0,
             "statSourceId": 1,
             "statSplitTypeId": 0,
-            "appliedTotal": 14.70085379
+            "appliedTotal": 14.65704037
           }
         ]
       }
@@ -11568,7 +11568,7 @@
             "scoringPeriodId": 0,
             "statSourceId": 1,
             "statSplitTypeId": 0,
-            "appliedTotal": 17.98333504
+            "appliedTotal": 17.98686238
           }
         ]
       }
@@ -11644,7 +11644,7 @@
             "scoringPeriodId": 17,
             "statSourceId": 1,
             "statSplitTypeId": 1,
-            "appliedTotal": 6.61642575
+            "appliedTotal": 6.62386565
           },
           {
             "seasonId": 2026,
@@ -11658,7 +11658,7 @@
             "scoringPeriodId": 0,
             "statSourceId": 1,
             "statSplitTypeId": 0,
-            "appliedTotal": 13.39861397
+            "appliedTotal": 13.41616551
           }
         ]
       }
@@ -11838,7 +11838,7 @@
             "scoringPeriodId": 0,
             "statSourceId": 1,
             "statSplitTypeId": 0,
-            "appliedTotal": 9.44381117
+            "appliedTotal": 9.44598063
           }
         ]
       }
@@ -11928,7 +11928,7 @@
             "scoringPeriodId": 0,
             "statSourceId": 1,
             "statSplitTypeId": 0,
-            "appliedTotal": 17.76430366
+            "appliedTotal": 17.76430429
           }
         ]
       }
@@ -12004,7 +12004,7 @@
             "scoringPeriodId": 17,
             "statSourceId": 1,
             "statSplitTypeId": 1,
-            "appliedTotal": 5.13743982
+            "appliedTotal": 5.13863317
           },
           {
             "seasonId": 2026,
@@ -12018,7 +12018,7 @@
             "scoringPeriodId": 0,
             "statSourceId": 1,
             "statSplitTypeId": 0,
-            "appliedTotal": 11.44924347
+            "appliedTotal": 11.45043682
           }
         ]
       }
@@ -12049,7 +12049,7 @@
             "scoringPeriodId": 17,
             "statSourceId": 1,
             "statSplitTypeId": 1,
-            "appliedTotal": 6.8913973
+            "appliedTotal": 6.90650675
           },
           {
             "seasonId": 2026,
@@ -12063,7 +12063,7 @@
             "scoringPeriodId": 0,
             "statSourceId": 1,
             "statSplitTypeId": 0,
-            "appliedTotal": 13.97758725
+            "appliedTotal": 13.9926967
           }
         ]
       }
@@ -12094,7 +12094,7 @@
             "scoringPeriodId": 17,
             "statSourceId": 1,
             "statSplitTypeId": 1,
-            "appliedTotal": 6.83306672
+            "appliedTotal": 6.83306209
           },
           {
             "seasonId": 2026,
@@ -12139,7 +12139,7 @@
             "scoringPeriodId": 17,
             "statSourceId": 1,
             "statSplitTypeId": 1,
-            "appliedTotal": 5.89013176
+            "appliedTotal": 5.89007623
           },
           {
             "seasonId": 2026,
@@ -12153,7 +12153,7 @@
             "scoringPeriodId": 0,
             "statSourceId": 1,
             "statSplitTypeId": 0,
-            "appliedTotal": 10.98948315
+            "appliedTotal": 10.98937182
           }
         ]
       }
@@ -12319,7 +12319,7 @@
             "scoringPeriodId": 17,
             "statSourceId": 1,
             "statSplitTypeId": 1,
-            "appliedTotal": 3.73677142
+            "appliedTotal": 3.78904779
           },
           {
             "seasonId": 2026,
@@ -12333,7 +12333,7 @@
             "scoringPeriodId": 0,
             "statSourceId": 1,
             "statSplitTypeId": 0,
-            "appliedTotal": 12.30521301
+            "appliedTotal": 12.4097479
           }
         ]
       }
@@ -12409,7 +12409,7 @@
             "scoringPeriodId": 17,
             "statSourceId": 1,
             "statSplitTypeId": 1,
-            "appliedTotal": 7.90267961
+            "appliedTotal": 8.50509962
           },
           {
             "seasonId": 2026,
@@ -12423,7 +12423,7 @@
             "scoringPeriodId": 0,
             "statSourceId": 1,
             "statSplitTypeId": 0,
-            "appliedTotal": 14.14653497
+            "appliedTotal": 15.23885682
           }
         ]
       }
@@ -12544,7 +12544,7 @@
             "scoringPeriodId": 17,
             "statSourceId": 1,
             "statSplitTypeId": 1,
-            "appliedTotal": 8.71701163
+            "appliedTotal": 8.71628246
           },
           {
             "seasonId": 2026,
@@ -12558,7 +12558,7 @@
             "scoringPeriodId": 0,
             "statSourceId": 1,
             "statSplitTypeId": 0,
-            "appliedTotal": 17.55400157
+            "appliedTotal": 17.55326291
           }
         ]
       }
@@ -12589,7 +12589,7 @@
             "scoringPeriodId": 17,
             "statSourceId": 1,
             "statSplitTypeId": 1,
-            "appliedTotal": 7.8227487
+            "appliedTotal": 7.82274893
           },
           {
             "seasonId": 2026,
@@ -12627,7 +12627,7 @@
             "scoringPeriodId": 17,
             "statSourceId": 1,
             "statSplitTypeId": 1,
-            "appliedTotal": 3.39056346
+            "appliedTotal": 3.39117197
           },
           {
             "seasonId": 2026,
@@ -12641,7 +12641,7 @@
             "scoringPeriodId": 0,
             "statSourceId": 1,
             "statSplitTypeId": 0,
-            "appliedTotal": 7.44614576
+            "appliedTotal": 7.44675428
           }
         ]
       }
@@ -12776,7 +12776,7 @@
             "scoringPeriodId": 0,
             "statSourceId": 1,
             "statSplitTypeId": 0,
-            "appliedTotal": 16.73179437
+            "appliedTotal": 16.73270639
           }
         ]
       }
@@ -12897,7 +12897,7 @@
             "scoringPeriodId": 17,
             "statSourceId": 1,
             "statSplitTypeId": 1,
-            "appliedTotal": 7.37165706
+            "appliedTotal": 7.37165733
           },
           {
             "seasonId": 2026,
@@ -12911,7 +12911,7 @@
             "scoringPeriodId": 0,
             "statSourceId": 1,
             "statSplitTypeId": 0,
-            "appliedTotal": 15.07749348
+            "appliedTotal": 15.07749399
           }
         ]
       }
@@ -13001,7 +13001,7 @@
             "scoringPeriodId": 0,
             "statSourceId": 1,
             "statSplitTypeId": 0,
-            "appliedTotal": 13.20334084
+            "appliedTotal": 13.20332333
           }
         ]
       }
@@ -13361,7 +13361,7 @@
             "scoringPeriodId": 0,
             "statSourceId": 1,
             "statSplitTypeId": 0,
-            "appliedTotal": 4.80199767
+            "appliedTotal": 4.80139434
           }
         ]
       }
@@ -13451,7 +13451,7 @@
             "scoringPeriodId": 0,
             "statSourceId": 1,
             "statSplitTypeId": 0,
-            "appliedTotal": 12.99387411
+            "appliedTotal": 12.99379034
           }
         ]
       }
@@ -13482,7 +13482,7 @@
             "scoringPeriodId": 17,
             "statSourceId": 1,
             "statSplitTypeId": 1,
-            "appliedTotal": 9.02442096
+            "appliedTotal": 9.02442152
           },
           {
             "seasonId": 2026,
@@ -13496,7 +13496,7 @@
             "scoringPeriodId": 0,
             "statSourceId": 1,
             "statSplitTypeId": 0,
-            "appliedTotal": 17.77173482
+            "appliedTotal": 17.77173538
           }
         ]
       }
@@ -13572,7 +13572,7 @@
             "scoringPeriodId": 17,
             "statSourceId": 1,
             "statSplitTypeId": 1,
-            "appliedTotal": 3.72613857
+            "appliedTotal": 3.68607387
           },
           {
             "seasonId": 2026,
@@ -13586,7 +13586,7 @@
             "scoringPeriodId": 0,
             "statSourceId": 1,
             "statSplitTypeId": 0,
-            "appliedTotal": 7.68963036
+            "appliedTotal": 7.61499491
           }
         ]
       }
@@ -13646,7 +13646,7 @@
         "name": "Chris Rodriguez Jr.",
         "position": "RB",
         "proTeamId": 30,
-        "injuryStatus": "ACTIVE",
+        "injuryStatus": "QUESTIONABLE",
         "injured": false,
         "droppable": true,
         "stats": [
@@ -13676,7 +13676,7 @@
             "scoringPeriodId": 0,
             "statSourceId": 1,
             "statSplitTypeId": 0,
-            "appliedTotal": 3.02399917
+            "appliedTotal": 3.02399088
           }
         ]
       }
@@ -13790,7 +13790,7 @@
             "scoringPeriodId": 17,
             "statSourceId": 1,
             "statSplitTypeId": 1,
-            "appliedTotal": 6.29961372
+            "appliedTotal": 6.31372858
           },
           {
             "seasonId": 2026,
@@ -13804,7 +13804,7 @@
             "scoringPeriodId": 0,
             "statSourceId": 1,
             "statSplitTypeId": 0,
-            "appliedTotal": 12.78956387
+            "appliedTotal": 12.80367873
           }
         ]
       }
@@ -13894,7 +13894,7 @@
             "scoringPeriodId": 0,
             "statSourceId": 1,
             "statSplitTypeId": 0,
-            "appliedTotal": 31.78663857
+            "appliedTotal": 31.78663851
           }
         ]
       }
@@ -13925,7 +13925,7 @@
             "scoringPeriodId": 17,
             "statSourceId": 1,
             "statSplitTypeId": 1,
-            "appliedTotal": 7.82051901
+            "appliedTotal": 7.82051898
           },
           {
             "seasonId": 2026,
@@ -14067,7 +14067,7 @@
             "scoringPeriodId": 0,
             "statSourceId": 1,
             "statSplitTypeId": 0,
-            "appliedTotal": 10.22599093
+            "appliedTotal": 10.22599097
           }
         ]
       }
@@ -14188,7 +14188,7 @@
             "scoringPeriodId": 17,
             "statSourceId": 1,
             "statSplitTypeId": 1,
-            "appliedTotal": 5.3701621
+            "appliedTotal": 5.37211986
           },
           {
             "seasonId": 2026,
@@ -14202,7 +14202,7 @@
             "scoringPeriodId": 0,
             "statSourceId": 1,
             "statSplitTypeId": 0,
-            "appliedTotal": 12.3386605
+            "appliedTotal": 12.34251184
           }
         ]
       }
@@ -14233,7 +14233,7 @@
             "scoringPeriodId": 17,
             "statSourceId": 1,
             "statSplitTypeId": 1,
-            "appliedTotal": 10.77165966
+            "appliedTotal": 10.77415204
           },
           {
             "seasonId": 2026,
@@ -14247,7 +14247,7 @@
             "scoringPeriodId": 0,
             "statSourceId": 1,
             "statSplitTypeId": 0,
-            "appliedTotal": 23.94869267
+            "appliedTotal": 23.95118505
           }
         ]
       }
@@ -14791,51 +14791,6 @@
       "percentOwned": 0,
       "percentStarted": 0,
       "player": {
-        "id": "4682745",
-        "name": "Jaylen Wright",
-        "position": "RB",
-        "proTeamId": 15,
-        "injuryStatus": "ACTIVE",
-        "injured": false,
-        "droppable": true,
-        "stats": [
-          {
-            "seasonId": 2026,
-            "scoringPeriodId": 0,
-            "statSourceId": 0,
-            "statSplitTypeId": 0,
-            "appliedTotal": 31.7
-          },
-          {
-            "seasonId": 2026,
-            "scoringPeriodId": 17,
-            "statSourceId": 1,
-            "statSplitTypeId": 1,
-            "appliedTotal": 2.80935036
-          },
-          {
-            "seasonId": 2026,
-            "scoringPeriodId": 0,
-            "statSourceId": 1,
-            "statSplitTypeId": 2,
-            "appliedTotal": 33.97049274
-          },
-          {
-            "seasonId": 2026,
-            "scoringPeriodId": 0,
-            "statSourceId": 1,
-            "statSplitTypeId": 0,
-            "appliedTotal": 5.63174393
-          }
-        ]
-      }
-    },
-    {
-      "status": "WAIVERS",
-      "onTeamId": 0,
-      "percentOwned": 0,
-      "percentStarted": 0,
-      "player": {
         "id": "4362249",
         "name": "Jayden Reed",
         "position": "WR",
@@ -14881,6 +14836,51 @@
       "percentOwned": 0,
       "percentStarted": 0,
       "player": {
+        "id": "4682745",
+        "name": "Jaylen Wright",
+        "position": "RB",
+        "proTeamId": 15,
+        "injuryStatus": "ACTIVE",
+        "injured": false,
+        "droppable": true,
+        "stats": [
+          {
+            "seasonId": 2026,
+            "scoringPeriodId": 0,
+            "statSourceId": 0,
+            "statSplitTypeId": 0,
+            "appliedTotal": 31.7
+          },
+          {
+            "seasonId": 2026,
+            "scoringPeriodId": 17,
+            "statSourceId": 1,
+            "statSplitTypeId": 1,
+            "appliedTotal": 2.80934279
+          },
+          {
+            "seasonId": 2026,
+            "scoringPeriodId": 0,
+            "statSourceId": 1,
+            "statSplitTypeId": 2,
+            "appliedTotal": 33.97049274
+          },
+          {
+            "seasonId": 2026,
+            "scoringPeriodId": 0,
+            "statSourceId": 1,
+            "statSplitTypeId": 0,
+            "appliedTotal": 5.63173912
+          }
+        ]
+      }
+    },
+    {
+      "status": "WAIVERS",
+      "onTeamId": 0,
+      "percentOwned": 0,
+      "percentStarted": 0,
+      "player": {
         "id": "4032473",
         "name": "Rashid Shaheed",
         "position": "WR",
@@ -14915,7 +14915,7 @@
             "scoringPeriodId": 0,
             "statSourceId": 1,
             "statSplitTypeId": 0,
-            "appliedTotal": 11.749918
+            "appliedTotal": 11.74991265
           }
         ]
       }
@@ -14991,14 +14991,14 @@
             "scoringPeriodId": 17,
             "statSourceId": 1,
             "statSplitTypeId": 1,
-            "appliedTotal": 5.58537256
+            "appliedTotal": 5.58613418
           },
           {
             "seasonId": 2026,
             "scoringPeriodId": 0,
             "statSourceId": 1,
             "statSplitTypeId": 0,
-            "appliedTotal": 13.25126719
+            "appliedTotal": 13.25202882
           }
         ]
       }
@@ -15029,7 +15029,7 @@
             "scoringPeriodId": 17,
             "statSourceId": 1,
             "statSplitTypeId": 1,
-            "appliedTotal": 8.07620817
+            "appliedTotal": 8.07653115
           },
           {
             "seasonId": 2026,
@@ -15043,7 +15043,7 @@
             "scoringPeriodId": 0,
             "statSourceId": 1,
             "statSplitTypeId": 0,
-            "appliedTotal": 15.77111127
+            "appliedTotal": 15.77175188
           }
         ]
       }
@@ -15074,7 +15074,7 @@
             "scoringPeriodId": 17,
             "statSourceId": 1,
             "statSplitTypeId": 1,
-            "appliedTotal": 10.53114307
+            "appliedTotal": 10.53119517
           },
           {
             "seasonId": 2026,
@@ -15112,14 +15112,14 @@
             "scoringPeriodId": 17,
             "statSourceId": 1,
             "statSplitTypeId": 1,
-            "appliedTotal": 8.39935664
+            "appliedTotal": 8.41994222
           },
           {
             "seasonId": 2026,
             "scoringPeriodId": 0,
             "statSourceId": 1,
             "statSplitTypeId": 0,
-            "appliedTotal": 17.09839661
+            "appliedTotal": 17.11897619
           }
         ]
       }
@@ -15254,7 +15254,7 @@
             "scoringPeriodId": 0,
             "statSourceId": 1,
             "statSplitTypeId": 0,
-            "appliedTotal": 16.93592251
+            "appliedTotal": 16.93690026
           }
         ]
       }
@@ -15330,7 +15330,7 @@
             "scoringPeriodId": 17,
             "statSourceId": 1,
             "statSplitTypeId": 1,
-            "appliedTotal": 7.10452184
+            "appliedTotal": 7.10923525
           },
           {
             "seasonId": 2026,
@@ -15344,7 +15344,7 @@
             "scoringPeriodId": 0,
             "statSourceId": 1,
             "statSplitTypeId": 0,
-            "appliedTotal": 11.77967333
+            "appliedTotal": 11.78981221
           }
         ]
       }
@@ -15683,7 +15683,7 @@
             "scoringPeriodId": 17,
             "statSourceId": 1,
             "statSplitTypeId": 1,
-            "appliedTotal": 6.54708198
+            "appliedTotal": 6.54770056
           },
           {
             "seasonId": 2026,
@@ -15697,7 +15697,7 @@
             "scoringPeriodId": 0,
             "statSourceId": 1,
             "statSplitTypeId": 0,
-            "appliedTotal": 13.10376368
+            "appliedTotal": 13.10438226
           }
         ]
       }
@@ -15766,7 +15766,7 @@
             "scoringPeriodId": 17,
             "statSourceId": 1,
             "statSplitTypeId": 1,
-            "appliedTotal": 12.88124151
+            "appliedTotal": 12.88121546
           },
           {
             "seasonId": 2026,
@@ -15780,7 +15780,7 @@
             "scoringPeriodId": 0,
             "statSourceId": 1,
             "statSplitTypeId": 0,
-            "appliedTotal": 23.00548253
+            "appliedTotal": 23.00543863
           }
         ]
       }
@@ -15946,7 +15946,7 @@
             "scoringPeriodId": 17,
             "statSourceId": 1,
             "statSplitTypeId": 1,
-            "appliedTotal": 5.56887208
+            "appliedTotal": 5.56886874
           },
           {
             "seasonId": 2026,
@@ -16029,7 +16029,7 @@
             "scoringPeriodId": 17,
             "statSourceId": 1,
             "statSplitTypeId": 1,
-            "appliedTotal": 15.96168805
+            "appliedTotal": 15.96169086
           },
           {
             "seasonId": 2026,
@@ -16351,7 +16351,7 @@
             "scoringPeriodId": 0,
             "statSourceId": 1,
             "statSplitTypeId": 0,
-            "appliedTotal": 18.99167126
+            "appliedTotal": 18.99174446
           }
         ]
       }
@@ -16427,14 +16427,59 @@
             "scoringPeriodId": 17,
             "statSourceId": 1,
             "statSplitTypeId": 1,
-            "appliedTotal": 6.6628695
+            "appliedTotal": 6.697059
           },
           {
             "seasonId": 2026,
             "scoringPeriodId": 0,
             "statSourceId": 1,
             "statSplitTypeId": 0,
-            "appliedTotal": 13.64538224
+            "appliedTotal": 13.70951911
+          }
+        ]
+      }
+    },
+    {
+      "status": "WAIVERS",
+      "onTeamId": 0,
+      "percentOwned": 0,
+      "percentStarted": 0,
+      "player": {
+        "id": "4831959",
+        "name": "Eli Raridon",
+        "position": "TE",
+        "proTeamId": 17,
+        "injuryStatus": "ACTIVE",
+        "injured": false,
+        "droppable": true,
+        "stats": [
+          {
+            "seasonId": 2026,
+            "scoringPeriodId": 0,
+            "statSourceId": 0,
+            "statSplitTypeId": 0,
+            "appliedTotal": 92.6
+          },
+          {
+            "seasonId": 2026,
+            "scoringPeriodId": 17,
+            "statSourceId": 1,
+            "statSplitTypeId": 1,
+            "appliedTotal": 6.88715578
+          },
+          {
+            "seasonId": 2026,
+            "scoringPeriodId": 0,
+            "statSourceId": 1,
+            "statSplitTypeId": 2,
+            "appliedTotal": 47.7298374
+          },
+          {
+            "seasonId": 2026,
+            "scoringPeriodId": 0,
+            "statSourceId": 1,
+            "statSplitTypeId": 0,
+            "appliedTotal": 14.36790179
           }
         ]
       }
@@ -16490,51 +16535,6 @@
       "percentOwned": 0,
       "percentStarted": 0,
       "player": {
-        "id": "4831959",
-        "name": "Eli Raridon",
-        "position": "TE",
-        "proTeamId": 17,
-        "injuryStatus": "ACTIVE",
-        "injured": false,
-        "droppable": true,
-        "stats": [
-          {
-            "seasonId": 2026,
-            "scoringPeriodId": 0,
-            "statSourceId": 0,
-            "statSplitTypeId": 0,
-            "appliedTotal": 92.6
-          },
-          {
-            "seasonId": 2026,
-            "scoringPeriodId": 17,
-            "statSourceId": 1,
-            "statSplitTypeId": 1,
-            "appliedTotal": 6.88715578
-          },
-          {
-            "seasonId": 2026,
-            "scoringPeriodId": 0,
-            "statSourceId": 1,
-            "statSplitTypeId": 2,
-            "appliedTotal": 47.7298374
-          },
-          {
-            "seasonId": 2026,
-            "scoringPeriodId": 0,
-            "statSourceId": 1,
-            "statSplitTypeId": 0,
-            "appliedTotal": 14.36720693
-          }
-        ]
-      }
-    },
-    {
-      "status": "WAIVERS",
-      "onTeamId": 0,
-      "percentOwned": 0,
-      "percentStarted": 0,
-      "player": {
         "id": "4242512",
         "name": "Malik Willis",
         "position": "QB",
@@ -16570,51 +16570,6 @@
             "statSourceId": 1,
             "statSplitTypeId": 0,
             "appliedTotal": 0
-          }
-        ]
-      }
-    },
-    {
-      "status": "WAIVERS",
-      "onTeamId": 0,
-      "percentOwned": 0,
-      "percentStarted": 0,
-      "player": {
-        "id": "4430968",
-        "name": "Kimani Vidal",
-        "position": "RB",
-        "proTeamId": 24,
-        "injuryStatus": "ACTIVE",
-        "injured": false,
-        "droppable": true,
-        "stats": [
-          {
-            "seasonId": 2026,
-            "scoringPeriodId": 0,
-            "statSourceId": 0,
-            "statSplitTypeId": 0,
-            "appliedTotal": 61.5
-          },
-          {
-            "seasonId": 2026,
-            "scoringPeriodId": 17,
-            "statSourceId": 1,
-            "statSplitTypeId": 1,
-            "appliedTotal": 2.96257618
-          },
-          {
-            "seasonId": 2026,
-            "scoringPeriodId": 0,
-            "statSourceId": 1,
-            "statSplitTypeId": 2,
-            "appliedTotal": 22.28094775
-          },
-          {
-            "seasonId": 2026,
-            "scoringPeriodId": 0,
-            "statSourceId": 1,
-            "statSplitTypeId": 0,
-            "appliedTotal": 6.14638952
           }
         ]
       }
@@ -16670,6 +16625,51 @@
       "percentOwned": 0,
       "percentStarted": 0,
       "player": {
+        "id": "4430968",
+        "name": "Kimani Vidal",
+        "position": "RB",
+        "proTeamId": 24,
+        "injuryStatus": "ACTIVE",
+        "injured": false,
+        "droppable": true,
+        "stats": [
+          {
+            "seasonId": 2026,
+            "scoringPeriodId": 0,
+            "statSourceId": 0,
+            "statSplitTypeId": 0,
+            "appliedTotal": 61.5
+          },
+          {
+            "seasonId": 2026,
+            "scoringPeriodId": 17,
+            "statSourceId": 1,
+            "statSplitTypeId": 1,
+            "appliedTotal": 2.96256996
+          },
+          {
+            "seasonId": 2026,
+            "scoringPeriodId": 0,
+            "statSourceId": 1,
+            "statSplitTypeId": 2,
+            "appliedTotal": 22.28094775
+          },
+          {
+            "seasonId": 2026,
+            "scoringPeriodId": 0,
+            "statSourceId": 1,
+            "statSplitTypeId": 0,
+            "appliedTotal": 6.14639119
+          }
+        ]
+      }
+    },
+    {
+      "status": "WAIVERS",
+      "onTeamId": 0,
+      "percentOwned": 0,
+      "percentStarted": 0,
+      "player": {
         "id": "2973405",
         "name": "Kalif Raymond",
         "position": "WR",
@@ -16690,7 +16690,7 @@
             "scoringPeriodId": 17,
             "statSourceId": 1,
             "statSplitTypeId": 1,
-            "appliedTotal": 7.39631467
+            "appliedTotal": 7.39632108
           },
           {
             "seasonId": 2026,
@@ -16735,14 +16735,14 @@
             "scoringPeriodId": 17,
             "statSourceId": 1,
             "statSplitTypeId": 1,
-            "appliedTotal": 5.40830177
+            "appliedTotal": 5.40932304
           },
           {
             "seasonId": 2026,
             "scoringPeriodId": 0,
             "statSourceId": 1,
             "statSplitTypeId": 0,
-            "appliedTotal": 12.06386152
+            "appliedTotal": 12.06488279
           }
         ]
       }
@@ -16908,7 +16908,7 @@
             "scoringPeriodId": 17,
             "statSourceId": 1,
             "statSplitTypeId": 1,
-            "appliedTotal": 7.76626697
+            "appliedTotal": 7.76624819
           },
           {
             "seasonId": 2026,
@@ -17074,7 +17074,7 @@
             "scoringPeriodId": 17,
             "statSourceId": 1,
             "statSplitTypeId": 1,
-            "appliedTotal": 4.49553705
+            "appliedTotal": 4.49553978
           },
           {
             "seasonId": 2026,
@@ -17088,7 +17088,7 @@
             "scoringPeriodId": 0,
             "statSourceId": 1,
             "statSplitTypeId": 0,
-            "appliedTotal": 8.54505356
+            "appliedTotal": 8.5453298
           }
         ]
       }
@@ -17119,7 +17119,7 @@
             "scoringPeriodId": 17,
             "statSourceId": 1,
             "statSplitTypeId": 1,
-            "appliedTotal": 3.18463321
+            "appliedTotal": 3.66016923
           },
           {
             "seasonId": 2026,
@@ -17133,7 +17133,7 @@
             "scoringPeriodId": 0,
             "statSourceId": 1,
             "statSplitTypeId": 0,
-            "appliedTotal": 6.4984467
+            "appliedTotal": 6.97397973
           }
         ]
       }
@@ -17254,7 +17254,7 @@
             "scoringPeriodId": 0,
             "statSourceId": 1,
             "statSplitTypeId": 0,
-            "appliedTotal": 7.69428477
+            "appliedTotal": 7.69351799
           }
         ]
       }
@@ -17285,7 +17285,7 @@
             "scoringPeriodId": 17,
             "statSourceId": 1,
             "statSplitTypeId": 1,
-            "appliedTotal": 10.18112084
+            "appliedTotal": 10.18104785
           },
           {
             "seasonId": 2026,
@@ -17299,7 +17299,7 @@
             "scoringPeriodId": 0,
             "statSourceId": 1,
             "statSplitTypeId": 0,
-            "appliedTotal": 19.16051193
+            "appliedTotal": 19.160367
           }
         ]
       }
@@ -17631,7 +17631,7 @@
             "scoringPeriodId": 0,
             "statSourceId": 1,
             "statSplitTypeId": 0,
-            "appliedTotal": 4.67549862
+            "appliedTotal": 4.67500312
           }
         ]
       }
@@ -17662,7 +17662,7 @@
             "scoringPeriodId": 17,
             "statSourceId": 1,
             "statSplitTypeId": 1,
-            "appliedTotal": 2.18328752
+            "appliedTotal": 2.18328691
           },
           {
             "seasonId": 2026,
@@ -17700,7 +17700,7 @@
             "scoringPeriodId": 17,
             "statSourceId": 1,
             "statSplitTypeId": 1,
-            "appliedTotal": 5.99479698
+            "appliedTotal": 5.995401
           },
           {
             "seasonId": 2026,
@@ -17714,7 +17714,7 @@
             "scoringPeriodId": 0,
             "statSourceId": 1,
             "statSplitTypeId": 0,
-            "appliedTotal": 12.0275844
+            "appliedTotal": 12.02819104
           }
         ]
       }
@@ -17790,7 +17790,7 @@
             "scoringPeriodId": 17,
             "statSourceId": 1,
             "statSplitTypeId": 1,
-            "appliedTotal": 6.20773901
+            "appliedTotal": 6.21368772
           },
           {
             "seasonId": 2026,
@@ -17804,7 +17804,7 @@
             "scoringPeriodId": 0,
             "statSourceId": 1,
             "statSplitTypeId": 0,
-            "appliedTotal": 13.46069836
+            "appliedTotal": 13.47232562
           }
         ]
       }
@@ -18008,7 +18008,7 @@
             "scoringPeriodId": 17,
             "statSourceId": 1,
             "statSplitTypeId": 1,
-            "appliedTotal": 3.47949707
+            "appliedTotal": 3.47979729
           },
           {
             "seasonId": 2026,
@@ -18022,7 +18022,7 @@
             "scoringPeriodId": 0,
             "statSourceId": 1,
             "statSplitTypeId": 0,
-            "appliedTotal": 6.95645186
+            "appliedTotal": 6.95675209
           }
         ]
       }
@@ -18053,7 +18053,7 @@
             "scoringPeriodId": 17,
             "statSourceId": 1,
             "statSplitTypeId": 1,
-            "appliedTotal": 4.75398644
+            "appliedTotal": 5.31938246
           },
           {
             "seasonId": 2026,
@@ -18067,7 +18067,7 @@
             "scoringPeriodId": 0,
             "statSourceId": 1,
             "statSplitTypeId": 0,
-            "appliedTotal": 8.36243822
+            "appliedTotal": 9.37175854
           }
         ]
       }
@@ -18143,7 +18143,7 @@
             "scoringPeriodId": 17,
             "statSourceId": 1,
             "statSplitTypeId": 1,
-            "appliedTotal": 2.8520571
+            "appliedTotal": 2.8394171
           },
           {
             "seasonId": 2026,
@@ -18157,7 +18157,7 @@
             "scoringPeriodId": 0,
             "statSourceId": 1,
             "statSplitTypeId": 0,
-            "appliedTotal": 6.47669986
+            "appliedTotal": 6.43730041
           }
         ]
       }
@@ -18278,7 +18278,7 @@
             "scoringPeriodId": 0,
             "statSourceId": 1,
             "statSplitTypeId": 0,
-            "appliedTotal": 8.54295921
+            "appliedTotal": 8.54515213
           }
         ]
       }
@@ -18309,7 +18309,7 @@
             "scoringPeriodId": 17,
             "statSourceId": 1,
             "statSplitTypeId": 1,
-            "appliedTotal": 1.81431315
+            "appliedTotal": 1.81442006
           },
           {
             "seasonId": 2026,
@@ -18323,7 +18323,7 @@
             "scoringPeriodId": 0,
             "statSourceId": 1,
             "statSplitTypeId": 0,
-            "appliedTotal": 3.62869628
+            "appliedTotal": 3.62880165
           }
         ]
       }
@@ -18520,7 +18520,7 @@
             "scoringPeriodId": 17,
             "statSourceId": 1,
             "statSplitTypeId": 1,
-            "appliedTotal": 2.90104859
+            "appliedTotal": 2.90051436
           },
           {
             "seasonId": 2026,
@@ -18534,7 +18534,7 @@
             "scoringPeriodId": 0,
             "statSourceId": 1,
             "statSplitTypeId": 0,
-            "appliedTotal": 5.60048762
+            "appliedTotal": 5.59996096
           }
         ]
       }
@@ -18859,7 +18859,7 @@
             "scoringPeriodId": 17,
             "statSourceId": 1,
             "statSplitTypeId": 1,
-            "appliedTotal": 2.834243
+            "appliedTotal": 2.83379199
           },
           {
             "seasonId": 2026,
@@ -18873,7 +18873,7 @@
             "scoringPeriodId": 0,
             "statSourceId": 1,
             "statSplitTypeId": 0,
-            "appliedTotal": 5.5678916
+            "appliedTotal": 5.56744087
           }
         ]
       }
@@ -18904,7 +18904,7 @@
             "scoringPeriodId": 17,
             "statSourceId": 1,
             "statSplitTypeId": 1,
-            "appliedTotal": 4.90079477
+            "appliedTotal": 4.89995443
           },
           {
             "seasonId": 2026,
@@ -18918,7 +18918,7 @@
             "scoringPeriodId": 0,
             "statSourceId": 1,
             "statSplitTypeId": 0,
-            "appliedTotal": 9.96334949
+            "appliedTotal": 9.96250566
           }
         ]
       }
@@ -19084,7 +19084,7 @@
             "scoringPeriodId": 17,
             "statSourceId": 1,
             "statSplitTypeId": 1,
-            "appliedTotal": 3.13347494
+            "appliedTotal": 3.68241993
           },
           {
             "seasonId": 2026,
@@ -19098,7 +19098,7 @@
             "scoringPeriodId": 0,
             "statSourceId": 1,
             "statSplitTypeId": 0,
-            "appliedTotal": 5.59547576
+            "appliedTotal": 6.58141517
           }
         ]
       }
@@ -19129,7 +19129,7 @@
             "scoringPeriodId": 17,
             "statSourceId": 1,
             "statSplitTypeId": 1,
-            "appliedTotal": 2.31458928
+            "appliedTotal": 2.31459479
           },
           {
             "seasonId": 2026,
@@ -19219,7 +19219,7 @@
             "scoringPeriodId": 17,
             "statSourceId": 1,
             "statSplitTypeId": 1,
-            "appliedTotal": 2.41126764
+            "appliedTotal": 2.41126771
           },
           {
             "seasonId": 2026,
@@ -19323,7 +19323,7 @@
             "scoringPeriodId": 0,
             "statSourceId": 1,
             "statSplitTypeId": 0,
-            "appliedTotal": 11.81962006
+            "appliedTotal": 11.81961973
           }
         ]
       }
@@ -19430,7 +19430,7 @@
             "scoringPeriodId": 17,
             "statSourceId": 1,
             "statSplitTypeId": 1,
-            "appliedTotal": 10.29072999
+            "appliedTotal": 10.28862649
           },
           {
             "seasonId": 2026,
@@ -19444,7 +19444,7 @@
             "scoringPeriodId": 0,
             "statSourceId": 1,
             "statSplitTypeId": 0,
-            "appliedTotal": 21.28309634
+            "appliedTotal": 21.28098784
           }
         ]
       }
@@ -19489,7 +19489,7 @@
             "scoringPeriodId": 0,
             "statSourceId": 1,
             "statSplitTypeId": 0,
-            "appliedTotal": 15.27415567
+            "appliedTotal": 15.27416091
           }
         ]
       }
@@ -19610,14 +19610,14 @@
             "scoringPeriodId": 17,
             "statSourceId": 1,
             "statSplitTypeId": 1,
-            "appliedTotal": 2.44945478
+            "appliedTotal": 2.44945518
           },
           {
             "seasonId": 2026,
             "scoringPeriodId": 0,
             "statSourceId": 1,
             "statSplitTypeId": 0,
-            "appliedTotal": 4.75703639
+            "appliedTotal": 4.75703604
           }
         ]
       }
@@ -19648,7 +19648,7 @@
             "scoringPeriodId": 17,
             "statSourceId": 1,
             "statSplitTypeId": 1,
-            "appliedTotal": 2.36592847
+            "appliedTotal": 2.36591982
           },
           {
             "seasonId": 2026,
@@ -19662,7 +19662,7 @@
             "scoringPeriodId": 0,
             "statSourceId": 1,
             "statSplitTypeId": 0,
-            "appliedTotal": 4.89283388
+            "appliedTotal": 4.89278037
           }
         ]
       }
@@ -19731,7 +19731,7 @@
             "scoringPeriodId": 17,
             "statSourceId": 1,
             "statSplitTypeId": 1,
-            "appliedTotal": 6.25859609
+            "appliedTotal": 6.25859611
           },
           {
             "seasonId": 2026,
@@ -19759,7 +19759,7 @@
         "id": "3123052",
         "name": "Michael Badgley",
         "position": "K",
-        "proTeamId": 23,
+        "proTeamId": 0,
         "injuryStatus": "ACTIVE",
         "injured": false,
         "droppable": true,
@@ -19859,7 +19859,7 @@
             "scoringPeriodId": 0,
             "statSourceId": 1,
             "statSplitTypeId": 0,
-            "appliedTotal": 24.57582273
+            "appliedTotal": 24.5758262
           }
         ]
       }
@@ -19890,14 +19890,14 @@
             "scoringPeriodId": 17,
             "statSourceId": 1,
             "statSplitTypeId": 1,
-            "appliedTotal": 1.313405
+            "appliedTotal": 1.31340125
           },
           {
             "seasonId": 2026,
             "scoringPeriodId": 0,
             "statSourceId": 1,
             "statSplitTypeId": 0,
-            "appliedTotal": 2.88605648
+            "appliedTotal": 2.88621394
           }
         ]
       }
@@ -19928,7 +19928,7 @@
             "scoringPeriodId": 17,
             "statSourceId": 1,
             "statSplitTypeId": 1,
-            "appliedTotal": 10.09013729
+            "appliedTotal": 10.0901457
           },
           {
             "seasonId": 2026,
@@ -20004,14 +20004,14 @@
             "scoringPeriodId": 17,
             "statSourceId": 1,
             "statSplitTypeId": 1,
-            "appliedTotal": 5.43076427
+            "appliedTotal": 5.43076381
           },
           {
             "seasonId": 2026,
             "scoringPeriodId": 0,
             "statSourceId": 1,
             "statSplitTypeId": 0,
-            "appliedTotal": 9.80189192
+            "appliedTotal": 9.80189238
           }
         ]
       }
@@ -20277,7 +20277,7 @@
             "scoringPeriodId": 17,
             "statSourceId": 1,
             "statSplitTypeId": 1,
-            "appliedTotal": 4.64071289
+            "appliedTotal": 4.64306627
           },
           {
             "seasonId": 2026,
@@ -20291,7 +20291,7 @@
             "scoringPeriodId": 0,
             "statSourceId": 1,
             "statSplitTypeId": 0,
-            "appliedTotal": 9.51655777
+            "appliedTotal": 9.51891114
           }
         ]
       }
@@ -20322,7 +20322,7 @@
             "scoringPeriodId": 17,
             "statSourceId": 1,
             "statSplitTypeId": 1,
-            "appliedTotal": 6.72035441
+            "appliedTotal": 6.71884131
           },
           {
             "seasonId": 2026,
@@ -20336,7 +20336,7 @@
             "scoringPeriodId": 0,
             "statSourceId": 1,
             "statSplitTypeId": 0,
-            "appliedTotal": 13.91653153
+            "appliedTotal": 13.91501243
           }
         ]
       }
@@ -20367,7 +20367,7 @@
             "scoringPeriodId": 17,
             "statSourceId": 1,
             "statSplitTypeId": 1,
-            "appliedTotal": 11.89147442
+            "appliedTotal": 11.89147087
           },
           {
             "seasonId": 2026,
@@ -20592,7 +20592,7 @@
             "scoringPeriodId": 0,
             "statSourceId": 1,
             "statSplitTypeId": 0,
-            "appliedTotal": 12.23842494
+            "appliedTotal": 12.23971337
           }
         ]
       }
@@ -20637,7 +20637,7 @@
             "scoringPeriodId": 0,
             "statSourceId": 1,
             "statSplitTypeId": 0,
-            "appliedTotal": 4.69999756
+            "appliedTotal": 4.70089828
           }
         ]
       }
@@ -20668,14 +20668,14 @@
             "scoringPeriodId": 17,
             "statSourceId": 1,
             "statSplitTypeId": 1,
-            "appliedTotal": 7.46941973
+            "appliedTotal": 7.46941981
           },
           {
             "seasonId": 2026,
             "scoringPeriodId": 0,
             "statSourceId": 1,
             "statSplitTypeId": 0,
-            "appliedTotal": 15.02217711
+            "appliedTotal": 15.0237909
           }
         ]
       }
@@ -20796,14 +20796,14 @@
             "scoringPeriodId": 17,
             "statSourceId": 1,
             "statSplitTypeId": 1,
-            "appliedTotal": 0.94030734
+            "appliedTotal": 0.9412573
           },
           {
             "seasonId": 2026,
             "scoringPeriodId": 0,
             "statSourceId": 1,
             "statSplitTypeId": 0,
-            "appliedTotal": 1.92569622
+            "appliedTotal": 1.92664604
           }
         ]
       }
@@ -20924,7 +20924,7 @@
             "scoringPeriodId": 0,
             "statSourceId": 1,
             "statSplitTypeId": 0,
-            "appliedTotal": 4.25528168
+            "appliedTotal": 4.25527459
           }
         ]
       }
@@ -21070,44 +21070,6 @@
       "percentOwned": 0,
       "percentStarted": 0,
       "player": {
-        "id": "4035886",
-        "name": "Khalil Herbert",
-        "position": "RB",
-        "proTeamId": 1,
-        "injuryStatus": "ACTIVE",
-        "injured": false,
-        "droppable": true,
-        "stats": [
-          {
-            "seasonId": 2026,
-            "scoringPeriodId": 0,
-            "statSourceId": 0,
-            "statSplitTypeId": 0,
-            "appliedTotal": 24.9
-          },
-          {
-            "seasonId": 2026,
-            "scoringPeriodId": 17,
-            "statSourceId": 1,
-            "statSplitTypeId": 1,
-            "appliedTotal": 0.03924971
-          },
-          {
-            "seasonId": 2026,
-            "scoringPeriodId": 0,
-            "statSourceId": 1,
-            "statSplitTypeId": 0,
-            "appliedTotal": 0.0839041
-          }
-        ]
-      }
-    },
-    {
-      "status": "WAIVERS",
-      "onTeamId": 0,
-      "percentOwned": 0,
-      "percentStarted": 0,
-      "player": {
         "id": "4243371",
         "name": "Riley Patterson",
         "position": "K",
@@ -21181,6 +21143,44 @@
             "statSourceId": 1,
             "statSplitTypeId": 0,
             "appliedTotal": 0
+          }
+        ]
+      }
+    },
+    {
+      "status": "WAIVERS",
+      "onTeamId": 0,
+      "percentOwned": 0,
+      "percentStarted": 0,
+      "player": {
+        "id": "4035886",
+        "name": "Khalil Herbert",
+        "position": "RB",
+        "proTeamId": 1,
+        "injuryStatus": "ACTIVE",
+        "injured": false,
+        "droppable": true,
+        "stats": [
+          {
+            "seasonId": 2026,
+            "scoringPeriodId": 0,
+            "statSourceId": 0,
+            "statSplitTypeId": 0,
+            "appliedTotal": 24.9
+          },
+          {
+            "seasonId": 2026,
+            "scoringPeriodId": 17,
+            "statSourceId": 1,
+            "statSplitTypeId": 1,
+            "appliedTotal": 0.03924971
+          },
+          {
+            "seasonId": 2026,
+            "scoringPeriodId": 0,
+            "statSourceId": 1,
+            "statSplitTypeId": 0,
+            "appliedTotal": 0.0839041
           }
         ]
       }
@@ -21312,44 +21312,6 @@
       "percentOwned": 0,
       "percentStarted": 0,
       "player": {
-        "id": "4694237",
-        "name": "Max Hurleman",
-        "position": "WR",
-        "proTeamId": 23,
-        "injuryStatus": "ACTIVE",
-        "injured": false,
-        "droppable": true,
-        "stats": [
-          {
-            "seasonId": 2026,
-            "scoringPeriodId": 0,
-            "statSourceId": 0,
-            "statSplitTypeId": 0,
-            "appliedTotal": 27.6
-          },
-          {
-            "seasonId": 2026,
-            "scoringPeriodId": 17,
-            "statSourceId": 1,
-            "statSplitTypeId": 1,
-            "appliedTotal": 2.39245788
-          },
-          {
-            "seasonId": 2026,
-            "scoringPeriodId": 0,
-            "statSourceId": 1,
-            "statSplitTypeId": 0,
-            "appliedTotal": 4.55504307
-          }
-        ]
-      }
-    },
-    {
-      "status": "WAIVERS",
-      "onTeamId": 0,
-      "percentOwned": 0,
-      "percentStarted": 0,
-      "player": {
         "id": "4240603",
         "name": "Malik Davis",
         "position": "RB",
@@ -21422,7 +21384,45 @@
             "scoringPeriodId": 0,
             "statSourceId": 1,
             "statSplitTypeId": 0,
-            "appliedTotal": 4.30213911
+            "appliedTotal": 4.30233884
+          }
+        ]
+      }
+    },
+    {
+      "status": "WAIVERS",
+      "onTeamId": 0,
+      "percentOwned": 0,
+      "percentStarted": 0,
+      "player": {
+        "id": "4694237",
+        "name": "Max Hurleman",
+        "position": "WR",
+        "proTeamId": 23,
+        "injuryStatus": "ACTIVE",
+        "injured": false,
+        "droppable": true,
+        "stats": [
+          {
+            "seasonId": 2026,
+            "scoringPeriodId": 0,
+            "statSourceId": 0,
+            "statSplitTypeId": 0,
+            "appliedTotal": 27.6
+          },
+          {
+            "seasonId": 2026,
+            "scoringPeriodId": 17,
+            "statSourceId": 1,
+            "statSplitTypeId": 1,
+            "appliedTotal": 2.39245788
+          },
+          {
+            "seasonId": 2026,
+            "scoringPeriodId": 0,
+            "statSourceId": 1,
+            "statSplitTypeId": 0,
+            "appliedTotal": 4.55454834
           }
         ]
       }
@@ -21588,7 +21588,7 @@
             "scoringPeriodId": 17,
             "statSourceId": 1,
             "statSplitTypeId": 1,
-            "appliedTotal": 6.10651319
+            "appliedTotal": 6.10655193
           },
           {
             "seasonId": 2026,
@@ -21754,7 +21754,7 @@
             "scoringPeriodId": 17,
             "statSourceId": 1,
             "statSplitTypeId": 1,
-            "appliedTotal": 4.41692329
+            "appliedTotal": 4.4195769
           },
           {
             "seasonId": 2026,
@@ -21768,7 +21768,7 @@
             "scoringPeriodId": 0,
             "statSourceId": 1,
             "statSplitTypeId": 0,
-            "appliedTotal": 8.97915664
+            "appliedTotal": 8.98180965
           }
         ]
       }
@@ -21799,7 +21799,7 @@
             "scoringPeriodId": 17,
             "statSourceId": 1,
             "statSplitTypeId": 1,
-            "appliedTotal": 1.2111107
+            "appliedTotal": 1.21110404
           },
           {
             "seasonId": 2026,
@@ -21813,7 +21813,7 @@
             "scoringPeriodId": 0,
             "statSourceId": 1,
             "statSplitTypeId": 0,
-            "appliedTotal": 2.54476903
+            "appliedTotal": 2.54476141
           }
         ]
       }
@@ -21979,7 +21979,7 @@
             "scoringPeriodId": 0,
             "statSourceId": 1,
             "statSplitTypeId": 0,
-            "appliedTotal": 12.86806702
+            "appliedTotal": 12.86806328
           }
         ]
       }
@@ -22086,14 +22086,14 @@
             "scoringPeriodId": 17,
             "statSourceId": 1,
             "statSplitTypeId": 1,
-            "appliedTotal": 0.88772101
+            "appliedTotal": 0.89061047
           },
           {
             "seasonId": 2026,
             "scoringPeriodId": 0,
             "statSourceId": 1,
             "statSplitTypeId": 0,
-            "appliedTotal": 1.81555495
+            "appliedTotal": 1.82114463
           }
         ]
       }
@@ -22124,14 +22124,14 @@
             "scoringPeriodId": 17,
             "statSourceId": 1,
             "statSplitTypeId": 1,
-            "appliedTotal": 4.85505192
+            "appliedTotal": 4.85503274
           },
           {
             "seasonId": 2026,
             "scoringPeriodId": 0,
             "statSourceId": 1,
             "statSplitTypeId": 0,
-            "appliedTotal": 9.03035036
+            "appliedTotal": 9.0303301
           }
         ]
       }
@@ -22176,7 +22176,7 @@
             "scoringPeriodId": 0,
             "statSourceId": 1,
             "statSplitTypeId": 0,
-            "appliedTotal": 8.39079821
+            "appliedTotal": 8.39275692
           }
         ]
       }
@@ -22290,59 +22290,14 @@
             "scoringPeriodId": 17,
             "statSourceId": 1,
             "statSplitTypeId": 1,
-            "appliedTotal": 4.83343444
+            "appliedTotal": 4.83657578
           },
           {
             "seasonId": 2026,
             "scoringPeriodId": 0,
             "statSourceId": 1,
             "statSplitTypeId": 0,
-            "appliedTotal": 10.80658081
-          }
-        ]
-      }
-    },
-    {
-      "status": "WAIVERS",
-      "onTeamId": 0,
-      "percentOwned": 0,
-      "percentStarted": 0,
-      "player": {
-        "id": "4429299",
-        "name": "Tahj Brooks",
-        "position": "RB",
-        "proTeamId": 4,
-        "injuryStatus": "ACTIVE",
-        "injured": false,
-        "droppable": true,
-        "stats": [
-          {
-            "seasonId": 2026,
-            "scoringPeriodId": 0,
-            "statSourceId": 0,
-            "statSplitTypeId": 0,
-            "appliedTotal": 7.4
-          },
-          {
-            "seasonId": 2026,
-            "scoringPeriodId": 17,
-            "statSourceId": 1,
-            "statSplitTypeId": 1,
-            "appliedTotal": 0
-          },
-          {
-            "seasonId": 2026,
-            "scoringPeriodId": 0,
-            "statSourceId": 1,
-            "statSplitTypeId": 2,
-            "appliedTotal": 0
-          },
-          {
-            "seasonId": 2026,
-            "scoringPeriodId": 0,
-            "statSourceId": 1,
-            "statSplitTypeId": 0,
-            "appliedTotal": 0
+            "appliedTotal": 10.81264774
           }
         ]
       }
@@ -22494,14 +22449,59 @@
             "scoringPeriodId": 17,
             "statSourceId": 1,
             "statSplitTypeId": 1,
-            "appliedTotal": 2.21702925
+            "appliedTotal": 2.2196171
           },
           {
             "seasonId": 2026,
             "scoringPeriodId": 0,
             "statSourceId": 1,
             "statSplitTypeId": 0,
-            "appliedTotal": 4.50286322
+            "appliedTotal": 4.50903799
+          }
+        ]
+      }
+    },
+    {
+      "status": "WAIVERS",
+      "onTeamId": 0,
+      "percentOwned": 0,
+      "percentStarted": 0,
+      "player": {
+        "id": "4429299",
+        "name": "Tahj Brooks",
+        "position": "RB",
+        "proTeamId": 4,
+        "injuryStatus": "ACTIVE",
+        "injured": false,
+        "droppable": true,
+        "stats": [
+          {
+            "seasonId": 2026,
+            "scoringPeriodId": 0,
+            "statSourceId": 0,
+            "statSplitTypeId": 0,
+            "appliedTotal": 7.4
+          },
+          {
+            "seasonId": 2026,
+            "scoringPeriodId": 17,
+            "statSourceId": 1,
+            "statSplitTypeId": 1,
+            "appliedTotal": 0
+          },
+          {
+            "seasonId": 2026,
+            "scoringPeriodId": 0,
+            "statSourceId": 1,
+            "statSplitTypeId": 2,
+            "appliedTotal": 0
+          },
+          {
+            "seasonId": 2026,
+            "scoringPeriodId": 0,
+            "statSourceId": 1,
+            "statSplitTypeId": 0,
+            "appliedTotal": 0
           }
         ]
       }
@@ -22940,7 +22940,7 @@
             "scoringPeriodId": 17,
             "statSourceId": 1,
             "statSplitTypeId": 1,
-            "appliedTotal": 4.18295074
+            "appliedTotal": 4.18295108
           },
           {
             "seasonId": 2026,
@@ -22985,7 +22985,7 @@
             "scoringPeriodId": 17,
             "statSourceId": 1,
             "statSplitTypeId": 1,
-            "appliedTotal": 5.30057949
+            "appliedTotal": 5.30057807
           },
           {
             "seasonId": 2026,
@@ -22999,7 +22999,7 @@
             "scoringPeriodId": 0,
             "statSourceId": 1,
             "statSplitTypeId": 0,
-            "appliedTotal": 10.61491151
+            "appliedTotal": 10.61583235
           }
         ]
       }
@@ -23248,7 +23248,7 @@
             "scoringPeriodId": 0,
             "statSourceId": 1,
             "statSplitTypeId": 0,
-            "appliedTotal": 25.40444041
+            "appliedTotal": 25.39361981
           }
         ]
       }
@@ -23386,7 +23386,7 @@
             "scoringPeriodId": 17,
             "statSourceId": 1,
             "statSplitTypeId": 1,
-            "appliedTotal": 0.6925132
+            "appliedTotal": 0.69252066
           },
           {
             "seasonId": 2026,
@@ -23469,7 +23469,7 @@
             "scoringPeriodId": 17,
             "statSourceId": 1,
             "statSplitTypeId": 1,
-            "appliedTotal": 2.32247083
+            "appliedTotal": 2.32197946
           },
           {
             "seasonId": 2026,
@@ -23483,7 +23483,7 @@
             "scoringPeriodId": 0,
             "statSourceId": 1,
             "statSplitTypeId": 0,
-            "appliedTotal": 4.49111432
+            "appliedTotal": 4.49062354
           }
         ]
       }
@@ -23577,51 +23577,6 @@
       "percentOwned": 0,
       "percentStarted": 0,
       "player": {
-        "id": "4567096",
-        "name": "John Metchie III",
-        "position": "WR",
-        "proTeamId": 29,
-        "injuryStatus": "ACTIVE",
-        "injured": false,
-        "droppable": true,
-        "stats": [
-          {
-            "seasonId": 2026,
-            "scoringPeriodId": 0,
-            "statSourceId": 0,
-            "statSplitTypeId": 0,
-            "appliedTotal": 61.3
-          },
-          {
-            "seasonId": 2026,
-            "scoringPeriodId": 17,
-            "statSourceId": 1,
-            "statSplitTypeId": 1,
-            "appliedTotal": 3.55184069
-          },
-          {
-            "seasonId": 2026,
-            "scoringPeriodId": 0,
-            "statSourceId": 1,
-            "statSplitTypeId": 2,
-            "appliedTotal": 9.39083352
-          },
-          {
-            "seasonId": 2026,
-            "scoringPeriodId": 0,
-            "statSourceId": 1,
-            "statSplitTypeId": 0,
-            "appliedTotal": 7.59530569
-          }
-        ]
-      }
-    },
-    {
-      "status": "WAIVERS",
-      "onTeamId": 0,
-      "percentOwned": 0,
-      "percentStarted": 0,
-      "player": {
         "id": "4683243",
         "name": "Mitchell Evans",
         "position": "TE",
@@ -23642,7 +23597,7 @@
             "scoringPeriodId": 17,
             "statSourceId": 1,
             "statSplitTypeId": 1,
-            "appliedTotal": 3.18613123
+            "appliedTotal": 3.18613826
           },
           {
             "seasonId": 2026,
@@ -23801,7 +23756,7 @@
             "scoringPeriodId": 17,
             "statSourceId": 1,
             "statSplitTypeId": 1,
-            "appliedTotal": 0.78028075
+            "appliedTotal": 0.78027823
           },
           {
             "seasonId": 2026,
@@ -23909,6 +23864,51 @@
       "percentOwned": 0,
       "percentStarted": 0,
       "player": {
+        "id": "4567096",
+        "name": "John Metchie III",
+        "position": "WR",
+        "proTeamId": 29,
+        "injuryStatus": "ACTIVE",
+        "injured": false,
+        "droppable": true,
+        "stats": [
+          {
+            "seasonId": 2026,
+            "scoringPeriodId": 0,
+            "statSourceId": 0,
+            "statSplitTypeId": 0,
+            "appliedTotal": 61.3
+          },
+          {
+            "seasonId": 2026,
+            "scoringPeriodId": 17,
+            "statSourceId": 1,
+            "statSplitTypeId": 1,
+            "appliedTotal": 3.55184069
+          },
+          {
+            "seasonId": 2026,
+            "scoringPeriodId": 0,
+            "statSourceId": 1,
+            "statSplitTypeId": 2,
+            "appliedTotal": 9.39083352
+          },
+          {
+            "seasonId": 2026,
+            "scoringPeriodId": 0,
+            "statSourceId": 1,
+            "statSplitTypeId": 0,
+            "appliedTotal": 7.59537308
+          }
+        ]
+      }
+    },
+    {
+      "status": "WAIVERS",
+      "onTeamId": 0,
+      "percentOwned": 0,
+      "percentStarted": 0,
+      "player": {
         "id": "3926231",
         "name": "Britain Covey",
         "position": "WR",
@@ -23929,7 +23929,7 @@
             "scoringPeriodId": 17,
             "statSourceId": 1,
             "statSplitTypeId": 1,
-            "appliedTotal": 0.69737764
+            "appliedTotal": 0.69860129
           },
           {
             "seasonId": 2026,
@@ -23943,7 +23943,7 @@
             "scoringPeriodId": 0,
             "statSourceId": 1,
             "statSplitTypeId": 0,
-            "appliedTotal": 1.49227236
+            "appliedTotal": 1.49476155
           }
         ]
       }
@@ -24126,7 +24126,7 @@
             "scoringPeriodId": 17,
             "statSourceId": 1,
             "statSplitTypeId": 1,
-            "appliedTotal": 0.85605602
+            "appliedTotal": 0.8560505
           },
           {
             "seasonId": 2026,
@@ -24465,7 +24465,7 @@
             "scoringPeriodId": 17,
             "statSourceId": 1,
             "statSplitTypeId": 1,
-            "appliedTotal": 1.99229503
+            "appliedTotal": 1.99197563
           },
           {
             "seasonId": 2026,
@@ -24479,7 +24479,7 @@
             "scoringPeriodId": 0,
             "statSourceId": 1,
             "statSplitTypeId": 0,
-            "appliedTotal": 4.06654567
+            "appliedTotal": 4.06622627
           }
         ]
       }
@@ -24714,7 +24714,7 @@
             "scoringPeriodId": 17,
             "statSourceId": 1,
             "statSplitTypeId": 1,
-            "appliedTotal": 2.44391616
+            "appliedTotal": 2.44389668
           },
           {
             "seasonId": 2026,
@@ -24728,7 +24728,7 @@
             "scoringPeriodId": 0,
             "statSourceId": 1,
             "statSplitTypeId": 0,
-            "appliedTotal": 4.57018964
+            "appliedTotal": 4.57015078
           }
         ]
       }
@@ -25040,51 +25040,6 @@
       "percentOwned": 0,
       "percentStarted": 0,
       "player": {
-        "id": "4241263",
-        "name": "Charlie Kolar",
-        "position": "TE",
-        "proTeamId": 24,
-        "injuryStatus": "ACTIVE",
-        "injured": false,
-        "droppable": true,
-        "stats": [
-          {
-            "seasonId": 2026,
-            "scoringPeriodId": 0,
-            "statSourceId": 0,
-            "statSplitTypeId": 0,
-            "appliedTotal": 56.6
-          },
-          {
-            "seasonId": 2026,
-            "scoringPeriodId": 17,
-            "statSourceId": 1,
-            "statSplitTypeId": 1,
-            "appliedTotal": 3.78244392
-          },
-          {
-            "seasonId": 2026,
-            "scoringPeriodId": 0,
-            "statSourceId": 1,
-            "statSplitTypeId": 2,
-            "appliedTotal": 0
-          },
-          {
-            "seasonId": 2026,
-            "scoringPeriodId": 0,
-            "statSourceId": 1,
-            "statSplitTypeId": 0,
-            "appliedTotal": 7.86110638
-          }
-        ]
-      }
-    },
-    {
-      "status": "WAIVERS",
-      "onTeamId": 0,
-      "percentOwned": 0,
-      "percentStarted": 0,
-      "player": {
         "id": "4808839",
         "name": "Isaiah Bond",
         "position": "WR",
@@ -25385,7 +25340,52 @@
             "scoringPeriodId": 0,
             "statSourceId": 1,
             "statSplitTypeId": 0,
-            "appliedTotal": 5.61179384
+            "appliedTotal": 5.61321319
+          }
+        ]
+      }
+    },
+    {
+      "status": "WAIVERS",
+      "onTeamId": 0,
+      "percentOwned": 0,
+      "percentStarted": 0,
+      "player": {
+        "id": "4241263",
+        "name": "Charlie Kolar",
+        "position": "TE",
+        "proTeamId": 24,
+        "injuryStatus": "ACTIVE",
+        "injured": false,
+        "droppable": true,
+        "stats": [
+          {
+            "seasonId": 2026,
+            "scoringPeriodId": 0,
+            "statSourceId": 0,
+            "statSplitTypeId": 0,
+            "appliedTotal": 56.6
+          },
+          {
+            "seasonId": 2026,
+            "scoringPeriodId": 17,
+            "statSourceId": 1,
+            "statSplitTypeId": 1,
+            "appliedTotal": 3.78244392
+          },
+          {
+            "seasonId": 2026,
+            "scoringPeriodId": 0,
+            "statSourceId": 1,
+            "statSplitTypeId": 2,
+            "appliedTotal": 0
+          },
+          {
+            "seasonId": 2026,
+            "scoringPeriodId": 0,
+            "statSourceId": 1,
+            "statSplitTypeId": 0,
+            "appliedTotal": 7.86110638
           }
         ]
       }
@@ -25416,7 +25416,7 @@
             "scoringPeriodId": 17,
             "statSourceId": 1,
             "statSplitTypeId": 1,
-            "appliedTotal": 1.90164711
+            "appliedTotal": 1.90131401
           },
           {
             "seasonId": 2026,
@@ -25430,7 +25430,7 @@
             "scoringPeriodId": 0,
             "statSourceId": 1,
             "statSplitTypeId": 0,
-            "appliedTotal": 3.681878
+            "appliedTotal": 3.6815449
           }
         ]
       }
@@ -25703,7 +25703,7 @@
             "scoringPeriodId": 17,
             "statSourceId": 1,
             "statSplitTypeId": 1,
-            "appliedTotal": 3.66845428
+            "appliedTotal": 3.66773465
           },
           {
             "seasonId": 2026,
@@ -25717,7 +25717,7 @@
             "scoringPeriodId": 0,
             "statSourceId": 1,
             "statSplitTypeId": 0,
-            "appliedTotal": 7.1043376
+            "appliedTotal": 7.10361856
           }
         ]
       }
@@ -25793,14 +25793,14 @@
             "scoringPeriodId": 17,
             "statSourceId": 1,
             "statSplitTypeId": 1,
-            "appliedTotal": 0.80669019
+            "appliedTotal": 0.80685287
           },
           {
             "seasonId": 2026,
             "scoringPeriodId": 0,
             "statSourceId": 1,
             "statSplitTypeId": 0,
-            "appliedTotal": 1.81503231
+            "appliedTotal": 1.81519498
           }
         ]
       }
@@ -25876,7 +25876,7 @@
             "scoringPeriodId": 17,
             "statSourceId": 1,
             "statSplitTypeId": 1,
-            "appliedTotal": 0.51238215
+            "appliedTotal": 0.51243102
           },
           {
             "seasonId": 2026,
@@ -25890,7 +25890,7 @@
             "scoringPeriodId": 0,
             "statSourceId": 1,
             "statSplitTypeId": 0,
-            "appliedTotal": 1.02486691
+            "appliedTotal": 1.02491739
           }
         ]
       }
@@ -26042,7 +26042,7 @@
             "scoringPeriodId": 17,
             "statSourceId": 1,
             "statSplitTypeId": 1,
-            "appliedTotal": 2.81938161
+            "appliedTotal": 2.81936046
           },
           {
             "seasonId": 2026,
@@ -26056,7 +26056,7 @@
             "scoringPeriodId": 0,
             "statSourceId": 1,
             "statSplitTypeId": 0,
-            "appliedTotal": 5.30907139
+            "appliedTotal": 5.30902929
           }
         ]
       }
@@ -26087,7 +26087,7 @@
             "scoringPeriodId": 17,
             "statSourceId": 1,
             "statSplitTypeId": 1,
-            "appliedTotal": 4.4781582
+            "appliedTotal": 4.47812101
           },
           {
             "seasonId": 2026,
@@ -26101,7 +26101,7 @@
             "scoringPeriodId": 0,
             "statSourceId": 1,
             "statSplitTypeId": 0,
-            "appliedTotal": 8.41451144
+            "appliedTotal": 8.41443084
           }
         ]
       }
@@ -26467,7 +26467,7 @@
             "scoringPeriodId": 17,
             "statSourceId": 1,
             "statSplitTypeId": 1,
-            "appliedTotal": 3.17995795
+            "appliedTotal": 3.18062209
           },
           {
             "seasonId": 2026,
@@ -26481,7 +26481,7 @@
             "scoringPeriodId": 0,
             "statSourceId": 1,
             "statSplitTypeId": 0,
-            "appliedTotal": 7.04056506
+            "appliedTotal": 7.0412292
           }
         ]
       }
@@ -26647,7 +26647,7 @@
             "scoringPeriodId": 17,
             "statSourceId": 1,
             "statSplitTypeId": 1,
-            "appliedTotal": 1.11763478
+            "appliedTotal": 1.11762643
           },
           {
             "seasonId": 2026,
@@ -26661,7 +26661,7 @@
             "scoringPeriodId": 0,
             "statSourceId": 1,
             "statSplitTypeId": 0,
-            "appliedTotal": 2.32602413
+            "appliedTotal": 2.32602402
           }
         ]
       }
@@ -26858,14 +26858,14 @@
             "scoringPeriodId": 17,
             "statSourceId": 1,
             "statSplitTypeId": 1,
-            "appliedTotal": 0.77596403
+            "appliedTotal": 0.77662058
           },
           {
             "seasonId": 2026,
             "scoringPeriodId": 0,
             "statSourceId": 1,
             "statSplitTypeId": 0,
-            "appliedTotal": 1.59083866
+            "appliedTotal": 1.59275558
           }
         ]
       }
@@ -26920,14 +26920,14 @@
             "scoringPeriodId": 17,
             "statSourceId": 1,
             "statSplitTypeId": 1,
-            "appliedTotal": 1.07884278
+            "appliedTotal": 1.07894053
           },
           {
             "seasonId": 2026,
             "scoringPeriodId": 0,
             "statSourceId": 1,
             "statSplitTypeId": 0,
-            "appliedTotal": 2.16589423
+            "appliedTotal": 2.16599205
           }
         ]
       }
@@ -26965,7 +26965,7 @@
             "scoringPeriodId": 0,
             "statSourceId": 1,
             "statSplitTypeId": 0,
-            "appliedTotal": 3.14425447
+            "appliedTotal": 3.14458833
           }
         ]
       }
@@ -27165,7 +27165,7 @@
             "scoringPeriodId": 0,
             "statSourceId": 1,
             "statSplitTypeId": 0,
-            "appliedTotal": 0.78826796
+            "appliedTotal": 0.78826696
           }
         ]
       }
@@ -27279,7 +27279,7 @@
             "scoringPeriodId": 17,
             "statSourceId": 1,
             "statSplitTypeId": 1,
-            "appliedTotal": 2.19522219
+            "appliedTotal": 2.19522464
           },
           {
             "seasonId": 2026,
@@ -27369,7 +27369,7 @@
             "scoringPeriodId": 17,
             "statSourceId": 1,
             "statSplitTypeId": 1,
-            "appliedTotal": 2.5319323
+            "appliedTotal": 2.53793753
           },
           {
             "seasonId": 2026,
@@ -27383,7 +27383,7 @@
             "scoringPeriodId": 0,
             "statSourceId": 1,
             "statSplitTypeId": 0,
-            "appliedTotal": 5.15514888
+            "appliedTotal": 5.1611541
           }
         ]
       }
@@ -27518,7 +27518,7 @@
             "scoringPeriodId": 0,
             "statSourceId": 1,
             "statSplitTypeId": 0,
-            "appliedTotal": 3.31036453
+            "appliedTotal": 3.31117518
           }
         ]
       }
@@ -27594,7 +27594,7 @@
             "scoringPeriodId": 17,
             "statSourceId": 1,
             "statSplitTypeId": 1,
-            "appliedTotal": 1.26203261
+            "appliedTotal": 1.26721785
           },
           {
             "seasonId": 2026,
@@ -27608,7 +27608,7 @@
             "scoringPeriodId": 0,
             "statSourceId": 1,
             "statSplitTypeId": 0,
-            "appliedTotal": 2.27527911
+            "appliedTotal": 2.28651732
           }
         ]
       }
@@ -28510,7 +28510,7 @@
             "scoringPeriodId": 17,
             "statSourceId": 1,
             "statSplitTypeId": 1,
-            "appliedTotal": 0.77271963
+            "appliedTotal": 0.77272002
           },
           {
             "seasonId": 2026,
@@ -28524,7 +28524,7 @@
             "scoringPeriodId": 0,
             "statSourceId": 1,
             "statSplitTypeId": 0,
-            "appliedTotal": 1.57490975
+            "appliedTotal": 1.57518918
           }
         ]
       }
@@ -28638,7 +28638,7 @@
             "scoringPeriodId": 17,
             "statSourceId": 1,
             "statSplitTypeId": 1,
-            "appliedTotal": 1.57054925
+            "appliedTotal": 5.30292123
           },
           {
             "seasonId": 2026,
@@ -28652,7 +28652,7 @@
             "scoringPeriodId": 0,
             "statSourceId": 1,
             "statSplitTypeId": 0,
-            "appliedTotal": 2.85833793
+            "appliedTotal": 9.6683835
           }
         ]
       }
@@ -29380,7 +29380,7 @@
             "scoringPeriodId": 17,
             "statSourceId": 1,
             "statSplitTypeId": 1,
-            "appliedTotal": 0.92061532
+            "appliedTotal": 0.92079192
           },
           {
             "seasonId": 2026,
@@ -29394,7 +29394,7 @@
             "scoringPeriodId": 0,
             "statSourceId": 1,
             "statSplitTypeId": 0,
-            "appliedTotal": 2.04783759
+            "appliedTotal": 2.04801419
           }
         ]
       }
@@ -29605,7 +29605,7 @@
             "scoringPeriodId": 0,
             "statSourceId": 1,
             "statSplitTypeId": 0,
-            "appliedTotal": 2.20323245
+            "appliedTotal": 2.20346986
           }
         ]
       }
@@ -29636,7 +29636,7 @@
             "scoringPeriodId": 17,
             "statSourceId": 1,
             "statSplitTypeId": 1,
-            "appliedTotal": 0.34291327
+            "appliedTotal": 0.34292112
           },
           {
             "seasonId": 2026,
@@ -29712,7 +29712,7 @@
             "scoringPeriodId": 17,
             "statSourceId": 1,
             "statSplitTypeId": 1,
-            "appliedTotal": 0.53110514
+            "appliedTotal": 1.04325644
           },
           {
             "seasonId": 2026,
@@ -29726,7 +29726,7 @@
             "scoringPeriodId": 0,
             "statSourceId": 1,
             "statSplitTypeId": 0,
-            "appliedTotal": 0.96866788
+            "appliedTotal": 1.89322302
           }
         ]
       }
@@ -29757,7 +29757,7 @@
             "scoringPeriodId": 17,
             "statSourceId": 1,
             "statSplitTypeId": 1,
-            "appliedTotal": 1.57803724
+            "appliedTotal": 1.57803823
           },
           {
             "seasonId": 2026,
@@ -29989,7 +29989,7 @@
             "scoringPeriodId": 0,
             "statSourceId": 1,
             "statSplitTypeId": 0,
-            "appliedTotal": 1.72467599
+            "appliedTotal": 1.72447423
           }
         ]
       }
@@ -30627,7 +30627,7 @@
             "scoringPeriodId": 0,
             "statSourceId": 1,
             "statSplitTypeId": 0,
-            "appliedTotal": 0.03270757
+            "appliedTotal": 0.0327089
           }
         ]
       }
@@ -30844,14 +30844,14 @@
             "scoringPeriodId": 17,
             "statSourceId": 1,
             "statSplitTypeId": 1,
-            "appliedTotal": 2.65072135
+            "appliedTotal": 2.65015237
           },
           {
             "seasonId": 2026,
             "scoringPeriodId": 0,
             "statSourceId": 1,
             "statSplitTypeId": 0,
-            "appliedTotal": 5.49558164
+            "appliedTotal": 5.49501326
           }
         ]
       }
@@ -30882,14 +30882,14 @@
             "scoringPeriodId": 17,
             "statSourceId": 1,
             "statSplitTypeId": 1,
-            "appliedTotal": 0.54459821
+            "appliedTotal": 0.54488298
           },
           {
             "seasonId": 2026,
             "scoringPeriodId": 0,
             "statSourceId": 1,
             "statSplitTypeId": 0,
-            "appliedTotal": 1.11487213
+            "appliedTotal": 1.1151569
           }
         ]
       }
