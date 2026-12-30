@@ -1,8 +1,8 @@
 {
   "feedVersion": 3,
   "purpose": "Read-only sanitized Charros league state for fantasy-football analysis",
-  "generatedAt": "2026-12-30T04:14:58.280Z",
-  "fingerprint": "569d96aa",
+  "generatedAt": "2026-12-30T08:14:44.226Z",
+  "fingerprint": "99342b60",
   "leagueId": 1780066782,
   "seasonId": 2026,
   "selfTeamId": 3,
@@ -12524,6 +12524,44 @@
       "percentOwned": 0,
       "percentStarted": 0,
       "player": {
+        "id": "4366031",
+        "name": "Tank Dell",
+        "position": "WR",
+        "proTeamId": 34,
+        "injuryStatus": "QUESTIONABLE",
+        "injured": false,
+        "droppable": true,
+        "stats": [
+          {
+            "seasonId": 2026,
+            "scoringPeriodId": 0,
+            "statSourceId": 0,
+            "statSplitTypeId": 0,
+            "appliedTotal": 71.5
+          },
+          {
+            "seasonId": 2026,
+            "scoringPeriodId": 17,
+            "statSourceId": 1,
+            "statSplitTypeId": 1,
+            "appliedTotal": 7.82274893
+          },
+          {
+            "seasonId": 2026,
+            "scoringPeriodId": 0,
+            "statSourceId": 1,
+            "statSplitTypeId": 0,
+            "appliedTotal": 16.51168625
+          }
+        ]
+      }
+    },
+    {
+      "status": "WAIVERS",
+      "onTeamId": 0,
+      "percentOwned": 0,
+      "percentStarted": 0,
+      "player": {
         "id": "3116389",
         "name": "Samaje Perine",
         "position": "RB",
@@ -12559,44 +12597,6 @@
             "statSourceId": 1,
             "statSplitTypeId": 0,
             "appliedTotal": 17.55326291
-          }
-        ]
-      }
-    },
-    {
-      "status": "WAIVERS",
-      "onTeamId": 0,
-      "percentOwned": 0,
-      "percentStarted": 0,
-      "player": {
-        "id": "4366031",
-        "name": "Tank Dell",
-        "position": "WR",
-        "proTeamId": 34,
-        "injuryStatus": "QUESTIONABLE",
-        "injured": false,
-        "droppable": true,
-        "stats": [
-          {
-            "seasonId": 2026,
-            "scoringPeriodId": 0,
-            "statSourceId": 0,
-            "statSplitTypeId": 0,
-            "appliedTotal": 71.5
-          },
-          {
-            "seasonId": 2026,
-            "scoringPeriodId": 17,
-            "statSourceId": 1,
-            "statSplitTypeId": 1,
-            "appliedTotal": 7.82274893
-          },
-          {
-            "seasonId": 2026,
-            "scoringPeriodId": 0,
-            "statSourceId": 1,
-            "statSplitTypeId": 0,
-            "appliedTotal": 16.51168625
           }
         ]
       }
@@ -13417,51 +13417,6 @@
       "percentOwned": 0,
       "percentStarted": 0,
       "player": {
-        "id": "4372780",
-        "name": "Tommy Tremble",
-        "position": "TE",
-        "proTeamId": 29,
-        "injuryStatus": "ACTIVE",
-        "injured": false,
-        "droppable": true,
-        "stats": [
-          {
-            "seasonId": 2026,
-            "scoringPeriodId": 0,
-            "statSourceId": 0,
-            "statSplitTypeId": 0,
-            "appliedTotal": 120.6
-          },
-          {
-            "seasonId": 2026,
-            "scoringPeriodId": 17,
-            "statSourceId": 1,
-            "statSplitTypeId": 1,
-            "appliedTotal": 6.16775702
-          },
-          {
-            "seasonId": 2026,
-            "scoringPeriodId": 0,
-            "statSourceId": 1,
-            "statSplitTypeId": 2,
-            "appliedTotal": 66.08636056
-          },
-          {
-            "seasonId": 2026,
-            "scoringPeriodId": 0,
-            "statSourceId": 1,
-            "statSplitTypeId": 0,
-            "appliedTotal": 12.99379034
-          }
-        ]
-      }
-    },
-    {
-      "status": "WAIVERS",
-      "onTeamId": 0,
-      "percentOwned": 0,
-      "percentStarted": 0,
-      "player": {
         "id": "4360234",
         "name": "Evan McPherson",
         "position": "K",
@@ -13497,6 +13452,51 @@
             "statSourceId": 1,
             "statSplitTypeId": 0,
             "appliedTotal": 17.77173538
+          }
+        ]
+      }
+    },
+    {
+      "status": "WAIVERS",
+      "onTeamId": 0,
+      "percentOwned": 0,
+      "percentStarted": 0,
+      "player": {
+        "id": "4372780",
+        "name": "Tommy Tremble",
+        "position": "TE",
+        "proTeamId": 29,
+        "injuryStatus": "ACTIVE",
+        "injured": false,
+        "droppable": true,
+        "stats": [
+          {
+            "seasonId": 2026,
+            "scoringPeriodId": 0,
+            "statSourceId": 0,
+            "statSplitTypeId": 0,
+            "appliedTotal": 120.6
+          },
+          {
+            "seasonId": 2026,
+            "scoringPeriodId": 17,
+            "statSourceId": 1,
+            "statSplitTypeId": 1,
+            "appliedTotal": 6.16775702
+          },
+          {
+            "seasonId": 2026,
+            "scoringPeriodId": 0,
+            "statSourceId": 1,
+            "statSplitTypeId": 2,
+            "appliedTotal": 66.08636056
+          },
+          {
+            "seasonId": 2026,
+            "scoringPeriodId": 0,
+            "statSourceId": 1,
+            "statSplitTypeId": 0,
+            "appliedTotal": 12.99379034
           }
         ]
       }
@@ -15092,44 +15092,6 @@
       "percentOwned": 0,
       "percentStarted": 0,
       "player": {
-        "id": "4431353",
-        "name": "Xavier Restrepo",
-        "position": "WR",
-        "proTeamId": 10,
-        "injuryStatus": "ACTIVE",
-        "injured": false,
-        "droppable": true,
-        "stats": [
-          {
-            "seasonId": 2026,
-            "scoringPeriodId": 0,
-            "statSourceId": 0,
-            "statSplitTypeId": 0,
-            "appliedTotal": 48.7
-          },
-          {
-            "seasonId": 2026,
-            "scoringPeriodId": 17,
-            "statSourceId": 1,
-            "statSplitTypeId": 1,
-            "appliedTotal": 8.41994222
-          },
-          {
-            "seasonId": 2026,
-            "scoringPeriodId": 0,
-            "statSourceId": 1,
-            "statSplitTypeId": 0,
-            "appliedTotal": 17.11897619
-          }
-        ]
-      }
-    },
-    {
-      "status": "WAIVERS",
-      "onTeamId": 0,
-      "percentOwned": 0,
-      "percentStarted": 0,
-      "player": {
         "id": "4428557",
         "name": "Tyjae Spears",
         "position": "RB",
@@ -15210,6 +15172,44 @@
             "statSourceId": 1,
             "statSplitTypeId": 0,
             "appliedTotal": 19.02485891
+          }
+        ]
+      }
+    },
+    {
+      "status": "WAIVERS",
+      "onTeamId": 0,
+      "percentOwned": 0,
+      "percentStarted": 0,
+      "player": {
+        "id": "4431353",
+        "name": "Xavier Restrepo",
+        "position": "WR",
+        "proTeamId": 10,
+        "injuryStatus": "ACTIVE",
+        "injured": false,
+        "droppable": true,
+        "stats": [
+          {
+            "seasonId": 2026,
+            "scoringPeriodId": 0,
+            "statSourceId": 0,
+            "statSplitTypeId": 0,
+            "appliedTotal": 48.7
+          },
+          {
+            "seasonId": 2026,
+            "scoringPeriodId": 17,
+            "statSourceId": 1,
+            "statSplitTypeId": 1,
+            "appliedTotal": 8.41994222
+          },
+          {
+            "seasonId": 2026,
+            "scoringPeriodId": 0,
+            "statSourceId": 1,
+            "statSplitTypeId": 0,
+            "appliedTotal": 17.11897619
           }
         ]
       }
@@ -16933,44 +16933,6 @@
       "percentOwned": 0,
       "percentStarted": 0,
       "player": {
-        "id": "3116385",
-        "name": "Joe Mixon",
-        "position": "RB",
-        "proTeamId": 26,
-        "injuryStatus": "ACTIVE",
-        "injured": false,
-        "droppable": true,
-        "stats": [
-          {
-            "seasonId": 2026,
-            "scoringPeriodId": 0,
-            "statSourceId": 0,
-            "statSplitTypeId": 0,
-            "appliedTotal": 2.7
-          },
-          {
-            "seasonId": 2026,
-            "scoringPeriodId": 17,
-            "statSourceId": 1,
-            "statSplitTypeId": 1,
-            "appliedTotal": 0
-          },
-          {
-            "seasonId": 2026,
-            "scoringPeriodId": 0,
-            "statSourceId": 1,
-            "statSplitTypeId": 0,
-            "appliedTotal": 0
-          }
-        ]
-      }
-    },
-    {
-      "status": "WAIVERS",
-      "onTeamId": 0,
-      "percentOwned": 0,
-      "percentStarted": 0,
-      "player": {
         "id": "-16011",
         "name": "Colts D/ST",
         "position": "D/ST",
@@ -17006,6 +16968,44 @@
             "statSourceId": 1,
             "statSplitTypeId": 0,
             "appliedTotal": 8.01906134
+          }
+        ]
+      }
+    },
+    {
+      "status": "WAIVERS",
+      "onTeamId": 0,
+      "percentOwned": 0,
+      "percentStarted": 0,
+      "player": {
+        "id": "3116385",
+        "name": "Joe Mixon",
+        "position": "RB",
+        "proTeamId": 26,
+        "injuryStatus": "ACTIVE",
+        "injured": false,
+        "droppable": true,
+        "stats": [
+          {
+            "seasonId": 2026,
+            "scoringPeriodId": 0,
+            "statSourceId": 0,
+            "statSplitTypeId": 0,
+            "appliedTotal": 2.7
+          },
+          {
+            "seasonId": 2026,
+            "scoringPeriodId": 17,
+            "statSourceId": 1,
+            "statSplitTypeId": 1,
+            "appliedTotal": 0
+          },
+          {
+            "seasonId": 2026,
+            "scoringPeriodId": 0,
+            "statSourceId": 1,
+            "statSplitTypeId": 0,
+            "appliedTotal": 0
           }
         ]
       }
@@ -17642,44 +17642,6 @@
       "percentOwned": 0,
       "percentStarted": 0,
       "player": {
-        "id": "4431466",
-        "name": "Jordan Watkins",
-        "position": "WR",
-        "proTeamId": 25,
-        "injuryStatus": "ACTIVE",
-        "injured": false,
-        "droppable": true,
-        "stats": [
-          {
-            "seasonId": 2026,
-            "scoringPeriodId": 0,
-            "statSourceId": 0,
-            "statSplitTypeId": 0,
-            "appliedTotal": 56.5
-          },
-          {
-            "seasonId": 2026,
-            "scoringPeriodId": 17,
-            "statSourceId": 1,
-            "statSplitTypeId": 1,
-            "appliedTotal": 2.18328691
-          },
-          {
-            "seasonId": 2026,
-            "scoringPeriodId": 0,
-            "statSourceId": 1,
-            "statSplitTypeId": 0,
-            "appliedTotal": 4.4557303
-          }
-        ]
-      }
-    },
-    {
-      "status": "WAIVERS",
-      "onTeamId": 0,
-      "percentOwned": 0,
-      "percentStarted": 0,
-      "player": {
         "id": "3915411",
         "name": "Ty Johnson",
         "position": "RB",
@@ -17715,6 +17677,44 @@
             "statSourceId": 1,
             "statSplitTypeId": 0,
             "appliedTotal": 12.02819104
+          }
+        ]
+      }
+    },
+    {
+      "status": "WAIVERS",
+      "onTeamId": 0,
+      "percentOwned": 0,
+      "percentStarted": 0,
+      "player": {
+        "id": "4431466",
+        "name": "Jordan Watkins",
+        "position": "WR",
+        "proTeamId": 25,
+        "injuryStatus": "ACTIVE",
+        "injured": false,
+        "droppable": true,
+        "stats": [
+          {
+            "seasonId": 2026,
+            "scoringPeriodId": 0,
+            "statSourceId": 0,
+            "statSplitTypeId": 0,
+            "appliedTotal": 56.5
+          },
+          {
+            "seasonId": 2026,
+            "scoringPeriodId": 17,
+            "statSourceId": 1,
+            "statSplitTypeId": 1,
+            "appliedTotal": 2.18328691
+          },
+          {
+            "seasonId": 2026,
+            "scoringPeriodId": 0,
+            "statSourceId": 1,
+            "statSplitTypeId": 0,
+            "appliedTotal": 4.4557303
           }
         ]
       }
@@ -19372,44 +19372,6 @@
       "percentOwned": 0,
       "percentStarted": 0,
       "player": {
-        "id": "4428512",
-        "name": "Kedon Slovis",
-        "position": "QB",
-        "proTeamId": 22,
-        "injuryStatus": "QUESTIONABLE",
-        "injured": false,
-        "droppable": true,
-        "stats": [
-          {
-            "seasonId": 2026,
-            "scoringPeriodId": 0,
-            "statSourceId": 0,
-            "statSplitTypeId": 0,
-            "appliedTotal": 30.86
-          },
-          {
-            "seasonId": 2026,
-            "scoringPeriodId": 17,
-            "statSourceId": 1,
-            "statSplitTypeId": 1,
-            "appliedTotal": 0
-          },
-          {
-            "seasonId": 2026,
-            "scoringPeriodId": 0,
-            "statSourceId": 1,
-            "statSplitTypeId": 0,
-            "appliedTotal": 0
-          }
-        ]
-      }
-    },
-    {
-      "status": "WAIVERS",
-      "onTeamId": 0,
-      "percentOwned": 0,
-      "percentStarted": 0,
-      "player": {
         "id": "4431487",
         "name": "Savion Williams",
         "position": "WR",
@@ -19445,6 +19407,44 @@
             "statSourceId": 1,
             "statSplitTypeId": 0,
             "appliedTotal": 21.28098784
+          }
+        ]
+      }
+    },
+    {
+      "status": "WAIVERS",
+      "onTeamId": 0,
+      "percentOwned": 0,
+      "percentStarted": 0,
+      "player": {
+        "id": "4428512",
+        "name": "Kedon Slovis",
+        "position": "QB",
+        "proTeamId": 22,
+        "injuryStatus": "QUESTIONABLE",
+        "injured": false,
+        "droppable": true,
+        "stats": [
+          {
+            "seasonId": 2026,
+            "scoringPeriodId": 0,
+            "statSourceId": 0,
+            "statSplitTypeId": 0,
+            "appliedTotal": 30.86
+          },
+          {
+            "seasonId": 2026,
+            "scoringPeriodId": 17,
+            "statSourceId": 1,
+            "statSplitTypeId": 1,
+            "appliedTotal": 0
+          },
+          {
+            "seasonId": 2026,
+            "scoringPeriodId": 0,
+            "statSourceId": 1,
+            "statSplitTypeId": 0,
+            "appliedTotal": 0
           }
         ]
       }
@@ -20385,44 +20385,6 @@
       "percentOwned": 0,
       "percentStarted": 0,
       "player": {
-        "id": "14012",
-        "name": "Andy Dalton",
-        "position": "QB",
-        "proTeamId": 1,
-        "injuryStatus": "ACTIVE",
-        "injured": false,
-        "droppable": true,
-        "stats": [
-          {
-            "seasonId": 2026,
-            "scoringPeriodId": 0,
-            "statSourceId": 0,
-            "statSplitTypeId": 0,
-            "appliedTotal": 50.68
-          },
-          {
-            "seasonId": 2026,
-            "scoringPeriodId": 17,
-            "statSourceId": 1,
-            "statSplitTypeId": 1,
-            "appliedTotal": 0
-          },
-          {
-            "seasonId": 2026,
-            "scoringPeriodId": 0,
-            "statSourceId": 1,
-            "statSplitTypeId": 0,
-            "appliedTotal": 0
-          }
-        ]
-      }
-    },
-    {
-      "status": "WAIVERS",
-      "onTeamId": 0,
-      "percentOwned": 0,
-      "percentStarted": 0,
-      "player": {
         "id": "3051909",
         "name": "Daniel Carlson",
         "position": "K",
@@ -20458,6 +20420,44 @@
             "statSourceId": 1,
             "statSplitTypeId": 0,
             "appliedTotal": 14.81807038
+          }
+        ]
+      }
+    },
+    {
+      "status": "WAIVERS",
+      "onTeamId": 0,
+      "percentOwned": 0,
+      "percentStarted": 0,
+      "player": {
+        "id": "14012",
+        "name": "Andy Dalton",
+        "position": "QB",
+        "proTeamId": 1,
+        "injuryStatus": "ACTIVE",
+        "injured": false,
+        "droppable": true,
+        "stats": [
+          {
+            "seasonId": 2026,
+            "scoringPeriodId": 0,
+            "statSourceId": 0,
+            "statSplitTypeId": 0,
+            "appliedTotal": 50.68
+          },
+          {
+            "seasonId": 2026,
+            "scoringPeriodId": 17,
+            "statSourceId": 1,
+            "statSplitTypeId": 1,
+            "appliedTotal": 0
+          },
+          {
+            "seasonId": 2026,
+            "scoringPeriodId": 0,
+            "statSourceId": 1,
+            "statSplitTypeId": 0,
+            "appliedTotal": 0
           }
         ]
       }
